@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261129T151504950572Z",
- "generated_at": "2026-11-29T15:15:04.950572+00:00",
- "generated_local": "Sun 29 Nov 2026, 16:15",
- "source_checked_at": "2026-11-29T15:15:04.950572+00:00",
+ "edition_id": "ed-20261129T180129413282Z",
+ "generated_at": "2026-11-29T18:01:29.413282+00:00",
+ "generated_local": "Sun 29 Nov 2026, 19:01",
+ "source_checked_at": "2026-11-29T18:01:29.413282+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-11-29T15:15:04.950572+00:00"
+  "run-2026-11-29T18:01:29.413282+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-11-29T15:15:04.950572+00:00"
+  "completed_at": "2026-11-29T18:01:29.413282+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -33,10 +33,10 @@
    "name": "BBC World",
    "section": "news",
    "status": "ok",
-   "item_count": 24,
+   "item_count": 25,
    "reason": null,
    "failure": null,
-   "parsed_count": 24,
+   "parsed_count": 25,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -138,14 +138,19 @@
   {
    "name": "Topic: AI",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Topic: insurance industry",
@@ -162,23 +167,28 @@
   {
    "name": "Topic: Zurich Insurance",
    "section": "news",
-   "status": "ok",
-   "item_count": 57,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 57,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Topic: reinsurance",
    "section": "news",
    "status": "ok",
-   "item_count": 74,
+   "item_count": 70,
    "reason": null,
    "failure": null,
-   "parsed_count": 74,
+   "parsed_count": 70,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -210,14 +220,19 @@
   {
    "name": "Team: PSG",
    "section": "sport",
-   "status": "ok",
-   "item_count": 102,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 102,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Team: équipe de France football",
@@ -235,28 +250,16 @@
    "name": "Team: XV de France rugby",
    "section": "sport",
    "status": "ok",
-   "item_count": 92,
+   "item_count": 100,
    "reason": null,
    "failure": null,
-   "parsed_count": 92,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
   },
   {
    "name": "Team: Champions League",
-   "section": "sport",
-   "status": "ok",
-   "item_count": 104,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 104,
-   "dropped_future": 0,
-   "dropped_freshness": 0,
-   "cache": "refreshed"
-  },
-  {
-   "name": "Team: Team Vitality Counter-Strike",
    "section": "sport",
    "status": "ok",
    "item_count": 100,
@@ -266,6 +269,23 @@
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
+  },
+  {
+   "name": "Team: Team Vitality Counter-Strike",
+   "section": "sport",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "CulturePSG",
@@ -294,14 +314,19 @@
   {
    "name": "HLTV",
    "section": "sport",
-   "status": "ok",
-   "item_count": 10,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 10,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
+   }
   },
   {
    "name": "Zurich Insurance",
@@ -694,7 +719,7 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.002114,
+  "est_cost_usd": 0.002132,
   "est_month_usd": 0.19,
   "forecast_month_usd": 0.19,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
@@ -704,60 +729,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4782,
+    "latency_ms": 5979,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0c40fa1c887b7509016b0c41801e4887d181796e1a18fda3e9"
+     "resp_04dfa19155695aa0016b0c687fc1c087d0920eeb7c9b05ec1c"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3405,
-    "output_tokens": 501,
-    "reasoning_tokens": 150
+    "cache_write_tokens": 3662,
+    "output_tokens": 670,
+    "reasoning_tokens": 155
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 3660,
+    "latency_ms": 5753,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0a062aa5d81b7cb8016b0c4184537487d1b3439d4b445af2ba"
+     "resp_066378ff80ed78ab016b0c6885ee4887d099246c48569ce44b"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3662,
-    "output_tokens": 486,
-    "reasoning_tokens": 0
+    "cache_write_tokens": 3706,
+    "output_tokens": 572,
+    "reasoning_tokens": 260
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4723,
+    "latency_ms": 3206,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0ea6be85c85a7291016b0c4188044c87d1883a65f41da539c3"
+     "resp_0b3f7aea7a2ee87c016b0c688ae8c087d0900b4f697a22efb1"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3226,
-    "output_tokens": 667,
-    "reasoning_tokens": 193
+    "cache_write_tokens": 3181,
+    "output_tokens": 382,
+    "reasoning_tokens": 0
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 10293,
-  "output_tokens": 1654,
-  "reasoning_tokens": 343,
+  "cache_write_tokens": 10549,
+  "output_tokens": 1624,
+  "reasoning_tokens": 415,
   "recorded_month_to_date": {
    "month_utc": "2026-11",
-   "recorded_runs": 121,
-   "attempts": 363,
-   "known_cost_usd": 0.268312,
+   "recorded_runs": 122,
+   "attempts": 366,
+   "known_cost_usd": 0.270444,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -766,156 +791,202 @@
   "news": {
    "briefing": [
     {
-     "text": "Swiss voters appear to have backed easing arms-export restrictions, which would permit sales to 36 Western countries even when they are at war; opponents say the change risks Swiss neutrality.",
+     "text": "Spain’s election is drawing unusually high participation: turnout reached 67.71% by 18:00, nearly 15 points above the same point in 2023.",
      "sources": [
       {
-       "key": "6dead00c43de7b67",
-       "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
-       "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "Spain is voting in a closely watched election; turnout stood at 45.7% by 14:00, above the comparable 2023 figure reported by the interior ministry.",
-     "sources": [
-      {
-       "key": "281d5b5dbf5f2522",
-       "title": "EN DIRECT, élections en Espagne : 45,7 % de participation à 14 heures, selon le ministère de l’intérieur",
-       "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-45-7-de-participation-a-14-heures-selon-le-ministere-de-l-interieur_6816331_3210.html",
+       "key": "a3ad98b15cdb6356",
+       "title": "EN DIRECT, élections en Espagne : une participation record à 18 heures, à 67,71 %",
+       "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-une-participation-record-a-18-heures-a-67-71_6816331_3210.html",
        "source": "Le Monde",
        "via": null
       }
      ]
     },
     {
-     "text": "Israeli caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot have held talks but remain divided, with no further discussions planned, according to reports.",
+     "text": "The French XV are facing South Africa in the final of a new competition at Twickenham; the live report says France led before conceding an early second-half try.",
      "sources": [
       {
-       "key": "ed7d5a599c7f8148",
-       "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+       "key": "277f6b634ae5da5d",
+       "title": "EN DIRECT, France-Afrique du Sud : devant au tableau d’affichage, le XV de France concède un essai des Springboks dès l’entame de seconde période",
+       "url": "https://www.lemonde.fr/sport/live/2026/11/29/en-direct-france-afrique-du-sud-suivez-la-finale-du-championnat-des-nations-de-rugby_6816350_3242.html",
+       "source": "Le Monde",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Ukraine’s military says it struck three fuel tankers heading toward the front in the Luhansk region, according to Le Monde’s live coverage.",
+     "sources": [
+      {
+       "key": "a9bdfed80c13b6f4",
+       "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+       "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+       "source": "Le Monde",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Israel’s prosecution is seeking the death penalty for a Palestinian accused of killing a settler, in what reports describe as the first such case under a new law.",
+     "sources": [
+      {
+       "key": "f42ca5405747083d",
+       "title": "Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première",
+       "url": "https://www.lemonde.fr/international/article/2026/11/29/israel-la-justice-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-d-un-colon-une-premiere_6816356_3210.html",
+       "source": "Le Monde",
+       "via": null
+      },
+      {
+       "key": "f6651a36cd4548a5",
+       "title": "Israele, per la prima volta procura chiede pena di morte per un terrorista",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_707000fc-7459-4227-96f9-2eb5ae21cb77.html",
+       "source": "ANSA Top News",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Greece says roughly 2,000 migrants have arrived in Crete by boat since Friday, in what its migration minister calls the year’s most difficult influx.",
+     "sources": [
+      {
+       "key": "b817c72d072e260c",
+       "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+       "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
        "source": "BBC World",
        "via": null
       }
      ]
     },
     {
-     "text": "The International Criminal Court is due to begin the trial of former Philippine president Rodrigo Duterte on charges of crimes against humanity.",
+     "text": "Former ECB official Pablo Hernández de Cos is set to lead the central bank, according to a profile of the prospective appointment.",
      "sources": [
       {
-       "key": "9550c954aeba21e9",
-       "title": "Philippines : le procès de l’ex-président Rodrigo Duterte s’ouvre devant la CPI",
-       "url": "https://www.lemonde.fr/international/article/2026/11/29/philippines-le-proces-de-l-ex-president-rodrigo-duterte-s-ouvre-devant-la-cpi_6816348_3210.html",
-       "source": "Le Monde",
-       "via": null
+       "key": "4b075827521e8198",
+       "title": "Hernández de Cos: the diehard Atlético fan and deep technical thinker set to lead the ECB - Business Post",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTXB2MEVzUlFUQ293ZTU4Z0NvUUpRMFU2OE41T2VIRVlUTW1wUkFnd3Q4REVTTG1KM055dmFBM2RiT01TcS1wcnRHZmhOMllZczZNVFBkMnNQYzB4NkczSnlKQUgxYXhYVmh3UFhLZzRwVzFHWEgyYkxPZk4ySGJkM1F6bjRPQjV6OGdpUzdsbHFnUExHdGtVOHB1SDF6Y1c0LWdCSkRzanc5WFVOQXhYaVFVZEhRUjJ3TGNKNDMwaTZSUFE?oc=5",
+       "source": "Business Post",
+       "via": "Google News"
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "feed_name": "BBC World",
-     "via": null,
-     "published": "2026-11-29T14:09:46+00:00",
-     "new": true,
-     "key": "6dead00c43de7b67",
-     "title": "Swiss voters back easing arms-export rules, exit polls suggest",
-     "summary": "Exit polls suggest Swiss voters support allowing arms sales to 36 Western countries even when they are at war."
-    },
-    {
-     "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-45-7-de-participation-a-14-heures-selon-le-ministere-de-l-interieur_6816331_3210.html",
+     "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-une-participation-record-a-18-heures-a-67-71_6816331_3210.html",
      "source": "Le Monde",
      "feed_name": "Le Monde",
      "via": null,
-     "published": "2026-11-29T13:28:20+00:00",
+     "published": "2026-11-29T17:19:21+00:00",
      "new": true,
-     "key": "281d5b5dbf5f2522",
-     "title": "Spain election: turnout reaches 45.7% by 14:00",
-     "summary": "Turnout in Spain’s election stood at 45.7% by 14:00, according to the interior ministry."
+     "key": "a3ad98b15cdb6356",
+     "title": "Spain election turnout reaches record levels",
+     "summary": "Turnout in Spain reached 67.71% by 18:00, nearly 15 points above the same time in the 2023 election."
     },
     {
-     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "feed_name": "BBC World",
-     "via": null,
-     "published": "2026-11-29T14:47:03+00:00",
-     "new": true,
-     "key": "ed7d5a599c7f8148",
-     "title": "Israeli leaders remain divided after talks",
-     "summary": "Caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot discussed their differences, but no further talks are planned."
-    },
-    {
-     "url": "https://www.lemonde.fr/international/article/2026/11/29/philippines-le-proces-de-l-ex-president-rodrigo-duterte-s-ouvre-devant-la-cpi_6816348_3210.html",
+     "url": "https://www.lemonde.fr/sport/live/2026/11/29/en-direct-france-afrique-du-sud-suivez-la-finale-du-championnat-des-nations-de-rugby_6816350_3242.html",
      "source": "Le Monde",
      "feed_name": "Le Monde",
      "via": null,
-     "published": "2026-11-29T14:00:11+00:00",
+     "published": "2026-11-29T14:40:09+00:00",
      "new": true,
-     "key": "9550c954aeba21e9",
-     "title": "Duterte trial opens at the International Criminal Court",
-     "summary": "Former Philippine president Rodrigo Duterte is due to face trial at the ICC on charges of crimes against humanity."
+     "key": "277f6b634ae5da5d",
+     "title": "France face South Africa in rugby final",
+     "summary": "France are playing South Africa in a final at Twickenham, with the live report describing France’s lead and a South African try."
+    },
+    {
+     "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-11-29T16:05:33+00:00",
+     "new": true,
+     "key": "a9bdfed80c13b6f4",
+     "title": "Ukraine reports strike on fuel tankers",
+     "summary": "Ukraine’s military says it struck three fuel tankers carrying fuel toward the front in Luhansk region."
+    },
+    {
+     "url": "https://www.lemonde.fr/international/article/2026/11/29/israel-la-justice-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-d-un-colon-une-premiere_6816356_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-11-29T15:30:55+00:00",
+     "new": true,
+     "key": "f42ca5405747083d",
+     "title": "Israel seeks death penalty in first case under new law",
+     "summary": "Israeli prosecutors are seeking the death penalty for a Palestinian accused of killing a settler, in the first case since a new law took effect."
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "feed_name": "BBC World",
+     "via": null,
+     "published": "2026-11-29T17:36:28+00:00",
+     "new": true,
+     "key": "b817c72d072e260c",
+     "title": "About 2,000 migrants arrive in Crete",
+     "summary": "Greek officials say about 2,000 migrants have arrived in Crete by boat since Friday."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTXB2MEVzUlFUQ293ZTU4Z0NvUUpRMFU2OE41T2VIRVlUTW1wUkFnd3Q4REVTTG1KM055dmFBM2RiT01TcS1wcnRHZmhOMllZczZNVFBkMnNQYzB4NkczSnlKQUgxYXhYVmh3UFhLZzRwVzFHWEgyYkxPZk4ySGJkM1F6bjRPQjV6OGdpUzdsbHFnUExHdGtVOHB1SDF6Y1c0LWdCSkRzanc5WFVOQXhYaVFVZEhRUjJ3TGNKNDMwaTZSUFE?oc=5",
+     "source": "Business Post",
+     "feed_name": "Topic: European Central Bank",
+     "via": "Google News",
+     "published": "2026-11-29T17:25:02+00:00",
+     "new": true,
+     "key": "4b075827521e8198",
+     "title": "Hernández de Cos set to lead the ECB",
+     "summary": "Pablo Hernández de Cos, a former central bank official, is profiled as the incoming ECB leader."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-11-29T15:15:04.950572+00:00",
-   "input_fingerprint": "sha256:4e8e2b86371b28a7234c3af7a4aa42508e010c6381bde7795f4f3ce05fd38d30",
-   "last_success_at": "2026-11-29T15:15:04.950572+00:00",
-   "error": "Source check failed: Reuters (via Google News), The Guardian World",
-   "candidate_count": 265,
-   "new_count": 4
+   "source_checked_at": "2026-11-29T18:01:29.413282+00:00",
+   "input_fingerprint": "sha256:cb4f6443786623cf47f28bf72fc8ad4d3b744245ced4051d5df2bb4c1a08d097",
+   "last_success_at": "2026-11-29T18:01:29.413282+00:00",
+   "error": "Source check failed: Reuters (via Google News), The Guardian World, Topic: AI, Topic: Zurich Insurance",
+   "candidate_count": 175,
+   "new_count": 6
   },
   "sport": {
    "briefing": [
     {
-     "text": "PSG beat Lorient 2-0 in Ligue 1, with Senny Mayulu opening the scoring and Ousmane Dembélé adding the second. Luis Enrique described himself as happy after the performance.",
+     "text": "France are facing South Africa in the Nations Championship final; the live report says the XV de France were ahead before conceding a second-half try.",
      "sources": [
       {
-       "key": "597d5e7701007478",
-       "title": "Le match, Dembélé, Godts, Mayulu, etc, la conf' complète de Luis Enrique après PSG/Lorient (2-0)",
-       "url": "https://www.culturepsg.com/news/match/le-match-dembele-godts-mayulu-etc-la-conf-complete-de-luis-enrique-apres-psg-lorient-2-0/61718",
+       "key": "358973c3120320e0",
+       "title": "EN DIRECT, France-Afrique du Sud : devant au tableau d’affichage, le XV de France concède un essai des Springboks dès l’entame de seconde période - Le Monde.fr",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc0lUem5tY1JEQ3RFQ3k4d3pvMHk4bUF2N21RWGZaek1BNDFsYnFDajlMLVgzVWgtM0dpWnNaSnRaUHI1TlZ2ak1vWE95bFQyS2lhc1YzVnFTcE5RYkhWYkVIbEtWRkpXUmx5cmJVcS05cVdLTjhzRGktNW1pZjJFUUhFX2hKWWNmMXE3M2V3bUxqaFhiRjN2YnozMVJHTGY1MWxxSE1OaG9UanQwbU1BM3diSjU2b3lFbnZuSTFSdFhodUhITnBCdUpwRV9RRUZvWVEyMVc2eHpKdGRvR3hlWg?oc=5",
+       "source": "Le Monde.fr",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "France wing Louis Bielle-Biarrey left the final on a stretcher with an ankle injury, a major concern for the national side.",
+     "sources": [
+      {
+       "key": "d9ef085d50cf2101",
+       "title": "Blessé à la cheville, Louis Bielle-Biarrey sort sur civière pendant la finale du Championnat des nations contre l'Afrique du Sud - franceinfo",
+       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNZGlHUFFfYmV5dF9zUnNkMEdmQmU4aEFSYV9lUHpVZXplckxYOGMzdHdDTWtxM2ROelJVOGlrOUM1NnZrcDMtMHNSTU5JWlNFM0pPVkxGN3B3MFRxRmo2N21tX2FXY0Z1dE10THZtSVFJbmw0QW8xMzdzZTFZMEIyWi1VYnYzWktocWtoUGhmbDRpVVJKNVJYWEpNMWh1TW1XdmdpTklIZnlvM1VNVFl1Nkt0Z2JmSW9mYkE1YTFBeWFoeVFKa2xwYVNTai12eTgydS0tV1F2UWYwZnhDODM0X3lTcHNyVHRFQWdKcko1ZWE5U0VmQ1FsVWJvUFlZOUFPX3BRb2pFMUpSdVlaQlREeFJuRVRIdXFJMXVCZ0Nnd08tckpCRk91RlBOdkdyVVNY?oc=5",
+       "source": "franceinfo",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "PSG beat Lorient 2-0 in Ligue 1, with goals from Senny Mayulu and Ousmane Dembélé.",
+     "sources": [
+      {
+       "key": "de2246193d96a2cf",
+       "title": "PSG/Lorient (2-0), les performances individuelles",
+       "url": "https://www.culturepsg.com/news/match/psg-lorient-2-0-les-performances-individuelles/61719",
        "source": "CulturePSG",
        "via": null
       }
      ]
     },
     {
-     "text": "PSG’s Intercontinental Cup final opponent will come from Brazil, Mexico or South Africa; the final is scheduled for December in Doha.",
-     "sources": [
-      {
-       "key": "d834ba46a72a0ad4",
-       "title": "Adversaire brésilien, mexicain ou sud-africain en vue pour le PSG",
-       "url": "https://www.culturepsg.com/news/coupes/adversaire-bresilien-mexicain-ou-sud-africain-en-vue-pour-le-psg/61721",
-       "source": "CulturePSG",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "France and South Africa meet in a major rugby showdown. The preview coverage highlights potential changes to both teams’ line-ups and the contest around officiating.",
-     "sources": [
-      {
-       "key": "e421e6013cd6040b",
-       "title": "France-Afrique du Sud: arbitrage, intox, changements de compositions… une finale de Championnat de nations qui se jouera à tous les niveaux - RMC Sport",
-       "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZ2lnSVFUbEwzR09yWk1TczhBOE1fbjRmNUNRMi0xN0h2VGIyVXBTNENaSUVuS0tSSk95UnRFbkZWSXBRZVZxanQ0bGoyVDhEX1ljQWxjT3N6UVppMHhON2ZKRXBCcUk0S0h5UGs2bXctSWpIXzNhakVIRzljdHFTTnJZNGs1R1VpbWhQd0JPQUZoc0Ezcm50bmZ3QnM4WGx0OFl1MkNWWDgtUUd4aUNGMnJkRy13SVJNS0RzalNxT2xNeHp1cVdqVXg5T0FzNnlraERZaEJzT2xEcTBUYWtoaUdIUkh6VHpMV1ZnOEJva2JhcDFTX0NaamJjdXl2LThJR2V1eDVhMFFXWTZkN2x1SnJXLTJlQXVpem8yUUlqS096VXdWWlg3ZC1samZhWkNRTjhuNjhIODc?oc=5",
-       "source": "RMC Sport",
-       "via": "Google News"
-      },
-      {
-       "key": "edd74c7afeafdda0",
-       "title": "Rugby en direct : suivez les retrouvailles explosives entre les Bleus et les Springboks - France 24",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXRQcFlINkVVYy11dUhsTTE3Rl8yamFFQnlUbWVhSXBJcVNHd3NGa1hEYzdaV09fTTRsa2ZRaUR3ajZfa3ZuODd6b1hTaFctVDJzS1BwcEh5QkJzaVpXbHdOSGVSbTZyZi12aHJFMVhZTDROaG1adDVLelR1LUtNUUZvNDFRdVVkaGxkdVNTS3N4TU9uTWxMR0JLd014RnQzbVRDR2xGTXNfM3VYNkNGd2RnSkoyWjg0T0RwczVfQ1VzZnNnVVFNeQ?oc=5",
-       "source": "France 24",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "PSG football executive Luis Campos has disclosed a personal health problem, without specifying the illness.",
+     "text": "PSG sporting director Luis Campos disclosed that he is dealing with a personal health problem, without specifying the condition.",
      "sources": [
       {
        "key": "cb7aa34566119957",
@@ -925,53 +996,63 @@
        "via": null
       }
      ]
-    },
-    {
-     "text": "The PGL Major’s Stage 2 round-four matchups are set, with three teams to advance and three to be eliminated in the next round.",
-     "sources": [
-      {
-       "key": "302548fdcd4c7d3e",
-       "title": "PGL Major Stage 2 round 4 matchups set",
-       "url": "https://www.hltv.org/news/46099/pgl-major-stage-2-round-4-matchups-set",
-       "source": "HLTV",
-       "via": null
-      }
-     ]
     }
    ],
    "items": [
     {
-     "url": "https://www.culturepsg.com/news/match/le-match-dembele-godts-mayulu-etc-la-conf-complete-de-luis-enrique-apres-psg-lorient-2-0/61718",
+     "url": "https://www.culturepsg.com/news/match/psg-lorient-2-0-le-but-de-dembele-en-video/61713",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-11-28T23:58:46+00:00",
+     "published": "2026-11-28T21:13:00+00:00",
      "new": true,
-     "key": "597d5e7701007478",
-     "title": "Luis Enrique reflects on PSG’s 2-0 win over Lorient",
-     "summary": "Luis Enrique discussed PSG’s performance and players after the 2-0 Ligue 1 win over Lorient."
+     "key": "82fa3aeadcef41ee",
+     "title": "PSG/Lorient (2-0), le but de Dembélé en video",
+     "summary": "Dans le cadre de la 12e journée de Ligue 1, le PSG vient de marquer un deuxième but contre Lorient par l'intermadiaire d'Ousmane Dembélé, sur une passe décisive inspirée de Mika GOdts. Voici ce but de Dembélé contre Lorient en video :"
     },
     {
-     "url": "https://www.culturepsg.com/news/coupes/adversaire-bresilien-mexicain-ou-sud-africain-en-vue-pour-le-psg/61721",
+     "url": "https://www.culturepsg.com/news/match/psg-lorient-1-0-le-but-de-mayulu-en-video/61712",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-11-29T12:25:00+00:00",
+     "published": "2026-11-28T20:22:00+00:00",
      "new": true,
-     "key": "d834ba46a72a0ad4",
-     "title": "Three possible opponents for PSG in Intercontinental Cup final",
-     "summary": "PSG’s December final in Doha could be against a Brazilian, Mexican or South African opponent."
+     "key": "bde9ae77123c1346",
+     "title": "PSG/Lorient (1-0), le but de Mayulu en video",
+     "summary": "Dans le cadre de la 12e journée de Ligue 1, le PSG vient de marquer un premier but contre Lorient par l'intermadiaire de Senny Mayulu, sur une jolie passe décisive de Dro Fernandez. Voici ce but de Mayulu contre Lorient en video :"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZ2lnSVFUbEwzR09yWk1TczhBOE1fbjRmNUNRMi0xN0h2VGIyVXBTNENaSUVuS0tSSk95UnRFbkZWSXBRZVZxanQ0bGoyVDhEX1ljQWxjT3N6UVppMHhON2ZKRXBCcUk0S0h5UGs2bXctSWpIXzNhakVIRzljdHFTTnJZNGs1R1VpbWhQd0JPQUZoc0Ezcm50bmZ3QnM4WGx0OFl1MkNWWDgtUUd4aUNGMnJkRy13SVJNS0RzalNxT2xNeHp1cVdqVXg5T0FzNnlraERZaEJzT2xEcTBUYWtoaUdIUkh6VHpMV1ZnOEJva2JhcDFTX0NaamJjdXl2LThJR2V1eDVhMFFXWTZkN2x1SnJXLTJlQXVpem8yUUlqS096VXdWWlg3ZC1samZhWkNRTjhuNjhIODc?oc=5",
-     "source": "RMC Sport",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc0lUem5tY1JEQ3RFQ3k4d3pvMHk4bUF2N21RWGZaek1BNDFsYnFDajlMLVgzVWgtM0dpWnNaSnRaUHI1TlZ2ak1vWE95bFQyS2lhc1YzVnFTcE5RYkhWYkVIbEtWRkpXUmx5cmJVcS05cVdLTjhzRGktNW1pZjJFUUhFX2hKWWNmMXE3M2V3bUxqaFhiRjN2YnozMVJHTGY1MWxxSE1OaG9UanQwbU1BM3diSjU2b3lFbnZuSTFSdFhodUhITnBCdUpwRV9RRUZvWVEyMVc2eHpKdGRvR3hlWg?oc=5",
+     "source": "Le Monde.fr",
      "feed_name": "Team: XV de France rugby",
      "via": "Google News",
-     "published": "2026-11-29T14:19:23+00:00",
+     "published": "2026-11-29T17:58:52+00:00",
      "new": true,
-     "key": "e421e6013cd6040b",
-     "title": "France–South Africa: a high-stakes rugby showdown",
-     "summary": "The preview discusses possible lineup changes, officiating and the stakes ahead of France’s match against South Africa."
+     "key": "358973c3120320e0",
+     "title": "France–South Africa: live Nations Championship final",
+     "summary": "France led South Africa before conceding a try early in the second half of the final."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNZGlHUFFfYmV5dF9zUnNkMEdmQmU4aEFSYV9lUHpVZXplckxYOGMzdHdDTWtxM2ROelJVOGlrOUM1NnZrcDMtMHNSTU5JWlNFM0pPVkxGN3B3MFRxRmo2N21tX2FXY0Z1dE10THZtSVFJbmw0QW8xMzdzZTFZMEIyWi1VYnYzWktocWtoUGhmbDRpVVJKNVJYWEpNMWh1TW1XdmdpTklIZnlvM1VNVFl1Nkt0Z2JmSW9mYkE1YTFBeWFoeVFKa2xwYVNTai12eTgydS0tV1F2UWYwZnhDODM0X3lTcHNyVHRFQWdKcko1ZWE5U0VmQ1FsVWJvUFlZOUFPX3BRb2pFMUpSdVlaQlREeFJuRVRIdXFJMXVCZ0Nnd08tckpCRk91RlBOdkdyVVNY?oc=5",
+     "source": "franceinfo",
+     "feed_name": "Team: XV de France rugby",
+     "via": "Google News",
+     "published": "2026-11-29T17:40:14+00:00",
+     "new": true,
+     "key": "d9ef085d50cf2101",
+     "title": "Bielle-Biarrey leaves France final on a stretcher",
+     "summary": "The France wing was carried off with an ankle injury during the Nations Championship final."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/match/psg-lorient-2-0-les-performances-individuelles/61719",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-11-29T00:46:17+00:00",
+     "new": false,
+     "key": "de2246193d96a2cf",
+     "title": "PSG beat Lorient 2-0",
+     "summary": "PSG dominated Lorient at home, winning 2-0 with goals from Mayulu and Dembélé."
     },
     {
      "url": "https://www.culturepsg.com/news/club/luis-campos-annonce-souffrir-d-un-probleme-personnel-de-sante/61720",
@@ -982,108 +1063,76 @@
      "new": false,
      "key": "cb7aa34566119957",
      "title": "Luis Campos reveals personal health problem",
-     "summary": "Luis Campos disclosed a personal health problem but did not specify his condition."
-    },
-    {
-     "url": "https://www.hltv.org/news/46099/pgl-major-stage-2-round-4-matchups-set",
-     "source": "HLTV",
-     "feed_name": "HLTV",
-     "via": null,
-     "published": "2026-11-29T13:56:00+00:00",
-     "new": true,
-     "key": "302548fdcd4c7d3e",
-     "title": "PGL Major Stage 2 round-four matchups set",
-     "summary": "Three teams will advance and three will be eliminated in the next round of the PGL Major’s Stage 2."
-    },
-    {
-     "url": "https://www.culturepsg.com/news/image/a-quoi-ressemblait-le-parc-des-princes-en-1970/61722",
-     "source": "CulturePSG",
-     "feed_name": "CulturePSG",
-     "via": null,
-     "published": "2026-11-29T15:01:00+00:00",
-     "new": true,
-     "key": "97a7dabf6b175d32",
-     "title": "Rare images show the Parc des Princes in 1970",
-     "summary": "Rare images shared on social media show the Parc des Princes before its reconstruction."
-    },
-    {
-     "url": "https://www.culturepsg.com/news/match/dembele-souligne-le-tres-bon-travail-de-mika-godts/61716",
-     "source": "CulturePSG",
-     "feed_name": "CulturePSG",
-     "via": null,
-     "published": "2026-11-28T22:18:00+00:00",
-     "new": true,
-     "key": "8035cba38ee19658",
-     "title": "Dembélé praises Mika Godts after PSG–Lorient",
-     "summary": "Ousmane Dembélé praised Mika Godts after PSG’s win over Lorient."
+     "summary": "The PSG sporting director said he was ill but did not disclose the nature of his condition."
     }
    ],
    "reviewed_count": 35,
-   "state": "healthy",
-   "source_checked_at": "2026-11-29T15:15:04.950572+00:00",
-   "input_fingerprint": "sha256:49bbe5c6136df3616e33aa0c6a6916e8e03c005dfbe4620fdf73c9097adef3e8",
-   "last_success_at": "2026-11-29T15:15:04.950572+00:00",
-   "candidate_count": 302,
-   "new_count": 6
+   "state": "degraded",
+   "source_checked_at": "2026-11-29T18:01:29.413282+00:00",
+   "input_fingerprint": "sha256:43574e5a1cd15c515c8e5547622c1407d729fccd0c57ccdbf1313ce99ac92400",
+   "last_success_at": "2026-11-29T18:01:29.413282+00:00",
+   "error": "Source check failed: Team: PSG, Team: Team Vitality Counter-Strike, HLTV",
+   "candidate_count": 248,
+   "new_count": 4
   },
   "finance": {
    "briefing": [
     {
-     "text": "OPEC+ is set to keep output quotas unchanged in the first quarter, leaving the oil-supply outlook broadly steady for now.",
+     "text": "US jobs data could shape expectations for higher interest rates, but the candidate offers no forecast or details on the release.",
      "sources": [
       {
-       "key": "90f6a23730f16089",
-       "title": "OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEdtT0xObEZ3Qk8zRmU1RmlESHZtdE9xQXI5SXRJaFBVcUtlQ3FqdFJaejVfSnRia0tleHdyZ3ZVdDktY19fZVV4R1ZnYnBWdjBWMUloUmFQMWJ1Z3FkTkszbGVtcnBzWHJZNGw4RGZKSGgwNW5NeGdsUVd2TkNSNWVmLUZoM0dObmN6SnZlMkNiNVdxUnNBOV96T29zUEpJM1lLSVNicjlCU1A5TGNMN0NwOA?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Spain’s election could bring the far right closer to power, adding political uncertainty in a major euro-area economy.",
-     "sources": [
-      {
-       "key": "ea3e92edb11a79a0",
-       "title": "Spain’s far right edges towards power as voters go to the polls - Financial Times",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnZqdEJmdXlSSHE0TnJKa19zSEo2a2VCY0gzWGJ1MmFZREVsbkdfUHh0NmJyZ0M5bm5VN2l0RkJpbGlxU09sTDBzWlQwX09QREJNMUhERllZRXhjOWR5NHR0OVlaVmVIQTBYYVYxZFA4M0R2Yi1iNEhDWVh0X0YtZmhST1o?oc=5",
+       "key": "06f2856ed2acd6e6",
+       "title": "Will US jobs data ease calls for higher interest rates? - Financial Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUJDelhtNmJhQ3pINC1xVUs0bENpenRIQ1E3X0pwZFB2bGN6eHZOWU9nRVNQZmZYQTdaTlM0WERXYlNtZzR3WkJQSGpWNFZFN2MxeTJNNWZwZl85Z2FjRGc2ZDRiYW85NkhVMDdqR3hkY2hfQ01kT21aTXREU0hlVXlSYXM?oc=5",
        "source": "Financial Times",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "The incoming ECB team may face an early test, though the available report summary gives no details on the potential challenge.",
+     "text": "AI disruption is reportedly prompting US law firms to delay private-equity deals while investors seek evidence firms can adapt their business models.",
      "sources": [
       {
-       "key": "6eccd0662d2d327d",
-       "title": "The new ECB team could quickly be tested - Financial Times",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFlxNldtODc4R0VIWnRPS1pNcFNxRmFiem5TOWEzZ1JOVVF6c1gwcHdVNEQ4RFZxTHNCdmNjeDJhWTZTWGhvRW9lQ1dlRHhqdjAyajVnSWhGbG5EanVJM0VMcWU0TERHc1N3UVN0ZnE0WC1sS2JGN3M0SHFoZThsb3M0Tnc?oc=5",
-       "source": "Financial Times",
-       "via": "Google News"
+       "key": "58ebb5fe78076b41",
+       "title": "AI disruption prompts US law firms to delay private equity deals",
+       "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
       }
      ]
     },
     {
-     "text": "A dispute between Niger and Chinese oil companies over payments is escalating, putting a spotlight on operating risks in the country’s oil sector.",
+     "text": "US Democrats are targeting a tax-planning loophole used by prominent technology billionaires; the proposal could affect how such fortunes are transferred.",
      "sources": [
       {
-       "key": "d6c1de52887e3595",
-       "title": "Niger Dispute With Chinese Oil Firms Escalates Over Payments - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFJPaHdGeUhiNFVJbGEycV9pVFVSdGNkd3gyTGJzYjVUbmdPc3dZM3J6eDJNN2ZnRWNOeXl1NTk3MVhDNXZLbGx1ajdONFM1MWJLeUNvd3RJdzBYeDlFbDRkc0otNWtkZkNROXc1RF9BeDgzNlNzVVZ6c3Z0WWNoa3V5a2FSVzBmYnVXSktnYkxuMUktTVhWWU5KcjRwQjBSdGd2bURHYzM4VXRfQzJuWA?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
+       "key": "9266a4621cdc9c58",
+       "title": "Democrats to target tax loophole beloved by US tech billionaires",
+       "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
       }
      ]
     },
     {
-     "text": "The UK is setting boundaries for AI in personal finance, with regulators focused on agents crossing between regulated and unregulated activity.",
+     "text": "Bitcoin spot ETFs saw roughly $5.5 billion in November outflows, exceeding the previous monthly record cited in the report.",
      "sources": [
       {
-       "key": "9800054001c54322",
-       "title": "« Les agents peuvent flouter la frontière entre les activités régulées et non régulées » : le Royaume-Uni fixe les limites de l'IA appliquée aux finances personnelles - Les Echos",
-       "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQWTEwZExaR2k4UzhFcWdaQnF1dlR4aW5peE5wWmxLR0MxRWJBcWx5WkdDUjFhRHFYRk5tUTV2X3hobHQ0V2pRbVlUaE00dUhueEtRZmpBdUZIUTFpNlQ4SWtZX1FjUVpOZ2N2aG85VEktdFpSblF3Zm50c1hWbXBNcjIyU0kzdXVMOVQ3YlBXTkxNcVJVeVJUTmNQWExPQ09WMVhxc29LdjNDbjZib0UxMzZTUXVKN2ItRUk4YmFGLV9NenR3Rmc5ZkRmWmhHV1ZjRFRscm93NTVSUzA3MFV2TnZERllqb3hFaGh4Wm9WQklBX3lNMjJQWmlyWEJXM2FFcFBhcDlpejA4MW5FdHRzSXBjUFVyeVM4TTJtWWYwUGxrOVhTVGF4ZHF2UVJiOTZhamZYOWNEUnpSQTNieEFOT2tQYUVQWXR0?oc=5",
-       "source": "Les Echos",
+       "key": "43ab2da33c02be31",
+       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+       "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion?.tsrc=rss",
+       "source": "Bitcoin",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Binance is broadening stock trading as it pushes further into traditional finance, though the report summary provides no details on markets or scale.",
+     "sources": [
+      {
+       "key": "301bcc25ab9cc59d",
+       "title": "Binance Widens Stock Trading in Push Into Traditional Finance - Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmhFN2Y5dEJic2JrM3AycVU2RDRDX1hzZXltLU5UTFJxUVROVWlGaUxUcjhzbXkwMHpiNkZoTHVJRW5xZFd2WWtFaUZNS1dISTV2b08wWHg5ZzgwdGNnS1ljMmRrRkVkU2I4OHA2dkVqczN5Y3dPOGFDRkN6LUJKS1JWakpTbHNVVUNtSUstVDdMTWJrcmFJNjBVSUF2VDZ3MEJ4QXJmMHFjN3N3ZDlfNWlR?oc=5",
+       "source": "Bloomberg",
        "via": "Google News"
       }
      ]
@@ -1091,99 +1140,66 @@
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEdtT0xObEZ3Qk8zRmU1RmlESHZtdE9xQXI5SXRJaFBVcUtlQ3FqdFJaejVfSnRia0tleHdyZ3ZVdDktY19fZVV4R1ZnYnBWdjBWMUloUmFQMWJ1Z3FkTkszbGVtcnBzWHJZNGw4RGZKSGgwNW5NeGdsUVd2TkNSNWVmLUZoM0dObmN6SnZlMkNiNVdxUnNBOV96T29zUEpJM1lLSVNicjlCU1A5TGNMN0NwOA?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-11-29T12:04:05+00:00",
-     "new": true,
-     "key": "90f6a23730f16089",
-     "title": "OPEC+ to keep output quotas flat in first quarter",
-     "summary": "Delegates say OPEC+ plans to keep output quotas unchanged in the first quarter."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnZqdEJmdXlSSHE0TnJKa19zSEo2a2VCY0gzWGJ1MmFZREVsbkdfUHh0NmJyZ0M5bm5VN2l0RkJpbGlxU09sTDBzWlQwX09QREJNMUhERllZRXhjOWR5NHR0OVlaVmVIQTBYYVYxZFA4M0R2Yi1iNEhDWVh0X0YtZmhST1o?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUJDelhtNmJhQ3pINC1xVUs0bENpenRIQ1E3X0pwZFB2bGN6eHZOWU9nRVNQZmZYQTdaTlM0WERXYlNtZzR3WkJQSGpWNFZFN2MxeTJNNWZwZl85Z2FjRGc2ZDRiYW85NkhVMDdqR3hkY2hfQ01kT21aTXREU0hlVXlSYXM?oc=5",
      "source": "Financial Times",
      "feed_name": "FT (via Google News)",
      "via": "Google News",
-     "published": "2026-11-29T05:01:50+00:00",
+     "published": "2026-11-29T12:00:00+00:00",
      "new": true,
-     "key": "ea3e92edb11a79a0",
-     "title": "Spain’s far right edges towards power as voters go to the polls",
-     "summary": "Spain’s far right is edging closer to power as voters head to the polls."
+     "key": "06f2856ed2acd6e6",
+     "title": "Will US jobs data ease calls for higher interest rates?",
+     "summary": "The upcoming US jobs data may influence calls for higher interest rates."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFlxNldtODc4R0VIWnRPS1pNcFNxRmFiem5TOWEzZ1JOVVF6c1gwcHdVNEQ4RFZxTHNCdmNjeDJhWTZTWGhvRW9lQ1dlRHhqdjAyajVnSWhGbG5EanVJM0VMcWU0TERHc1N3UVN0ZnE0WC1sS2JGN3M0SHFoZThsb3M0Tnc?oc=5",
-     "source": "Financial Times",
-     "feed_name": "FT (via Google News)",
-     "via": "Google News",
-     "published": "2026-11-29T12:11:05+00:00",
-     "new": true,
-     "key": "6eccd0662d2d327d",
-     "title": "The new ECB team could quickly be tested",
-     "summary": "The incoming ECB team could face an early test."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFJPaHdGeUhiNFVJbGEycV9pVFVSdGNkd3gyTGJzYjVUbmdPc3dZM3J6eDJNN2ZnRWNOeXl1NTk3MVhDNXZLbGx1ajdONFM1MWJLeUNvd3RJdzBYeDlFbDRkc0otNWtkZkNROXc1RF9BeDgzNlNzVVZ6c3Z0WWNoa3V5a2FSVzBmYnVXSktnYkxuMUktTVhWWU5KcjRwQjBSdGd2bURHYzM4VXRfQzJuWA?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-11-29T10:53:53+00:00",
-     "new": true,
-     "key": "d6c1de52887e3595",
-     "title": "Niger dispute with Chinese oil firms escalates over payments",
-     "summary": "A payment dispute between Niger and Chinese oil companies is escalating."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQWTEwZExaR2k4UzhFcWdaQnF1dlR4aW5peE5wWmxLR0MxRWJBcWx5WkdDUjFhRHFYRk5tUTV2X3hobHQ0V2pRbVlUaE00dUhueEtRZmpBdUZIUTFpNlQ4SWtZX1FjUVpOZ2N2aG85VEktdFpSblF3Zm50c1hWbXBNcjIyU0kzdXVMOVQ3YlBXTkxNcVJVeVJUTmNQWExPQ09WMVhxc29LdjNDbjZib0UxMzZTUXVKN2ItRUk4YmFGLV9NenR3Rmc5ZkRmWmhHV1ZjRFRscm93NTVSUzA3MFV2TnZERllqb3hFaGh4Wm9WQklBX3lNMjJQWmlyWEJXM2FFcFBhcDlpejA4MW5FdHRzSXBjUFVyeVM4TTJtWWYwUGxrOVhTVGF4ZHF2UVJiOTZhamZYOWNEUnpSQTNieEFOT2tQYUVQWXR0?oc=5",
-     "source": "Les Echos",
-     "feed_name": "Les Echos Finance",
-     "via": "Google News",
-     "published": "2026-11-29T13:30:50+00:00",
-     "new": true,
-     "key": "9800054001c54322",
-     "title": "UK sets limits for AI in personal finance",
-     "summary": "The UK is defining limits for AI agents in personal finance, where activity may cross regulated boundaries."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlI4OTVTMWtfbFFWczNWNEZ2MDdON2pwTXJiNjlvbjdSVUlISTY3UWtCSlJLRUNfd3VQcGRzTUVnenh3ak15ZGxxbE12NjFLMHcwR1p3NEw2ZVZlUUh6SDMtRTd6ZkljMGx2VUxXbjQzM2N5QWN3U0drOVA5bndROTh3Z2w?oc=5",
-     "source": "Financial Times",
-     "feed_name": "FT (via Google News)",
-     "via": "Google News",
-     "published": "2026-11-29T01:17:41+00:00",
-     "new": true,
-     "key": "a63e7743dadad031",
-     "title": "China’s green energy trading revolution",
-     "summary": "The Financial Times examines China’s changing green-energy trading landscape."
-    },
-    {
-     "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+     "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
      "source": "FT",
      "feed_name": "FT",
      "via": null,
-     "published": "2026-11-29T05:00:11+00:00",
+     "published": "2026-11-29T05:01:08+00:00",
      "new": true,
-     "key": "f3fd19239f755b71",
-     "title": "Russian attacks on Ukraine’s steel plants raise fears of ‘zombie cities’",
-     "summary": "Bombings have halted production at Ukrainian steel plants for the first time in the country’s post-Soviet history."
+     "key": "58ebb5fe78076b41",
+     "title": "AI disruption delays US law-firm private-equity deals",
+     "summary": "Investors are seeking assurances that law firms can adapt to AI before proceeding with private-equity deals."
     },
     {
-     "url": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
+     "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
      "source": "FT",
      "feed_name": "FT",
      "via": null,
-     "published": "2026-11-29T14:57:07+00:00",
+     "published": "2026-11-29T12:01:40+00:00",
      "new": true,
-     "key": "2fe39f4738b34137",
-     "title": "Switzerland votes to ease strict arms export laws",
-     "summary": "More than 54% voted to relax rules on where weapons can be sold and how buyers can use them."
+     "key": "9266a4621cdc9c58",
+     "title": "Democrats target tax loophole used by US tech billionaires",
+     "summary": "Democrats plan to target grantor retained annuity trusts used by prominent technology executives."
+    },
+    {
+     "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion?.tsrc=rss",
+     "source": "Bitcoin",
+     "feed_name": "Bitcoin",
+     "via": null,
+     "published": "2026-11-29T17:01:02+00:00",
+     "new": true,
+     "key": "43ab2da33c02be31",
+     "title": "Bitcoin ETFs record $5.5 billion in November outflows",
+     "summary": "US spot Bitcoin ETFs lost about $5.5 billion in November, surpassing the previous monthly outflow record."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmhFN2Y5dEJic2JrM3AycVU2RDRDX1hzZXltLU5UTFJxUVROVWlGaUxUcjhzbXkwMHpiNkZoTHVJRW5xZFd2WWtFaUZNS1dISTV2b08wWHg5ZzgwdGNnS1ljMmRrRkVkU2I4OHA2dkVqczN5Y3dPOGFDRkN6LUJKS1JWakpTbHNVVUNtSUstVDdMTWJrcmFJNjBVSUF2VDZ3MEJ4QXJmMHFjN3N3ZDlfNWlR?oc=5",
+     "source": "Bloomberg",
+     "feed_name": "Bloomberg (via Google News)",
+     "via": "Google News",
+     "published": "2026-11-29T04:10:00+00:00",
+     "new": true,
+     "key": "301bcc25ab9cc59d",
+     "title": "Binance widens stock trading in push into traditional finance",
+     "summary": "Binance is expanding stock trading as it seeks a greater role in traditional finance."
     }
    ],
    "reviewed_count": 35,
    "state": "healthy",
-   "source_checked_at": "2026-11-29T15:15:04.950572+00:00",
-   "input_fingerprint": "sha256:e2d364d951d9b8fa564bb6c9d114fa054c16aeeffa30e2947c4a0b49b521d8a5",
-   "last_success_at": "2026-11-29T15:15:04.950572+00:00",
+   "source_checked_at": "2026-11-29T18:01:29.413282+00:00",
+   "input_fingerprint": "sha256:17a7ebb2df03640e7db91e08b124910cac9efeeb8aaf72fcca02e1a13809d9e3",
+   "last_success_at": "2026-11-29T18:01:29.413282+00:00",
    "tickers": [
     {
      "symbol": "ZURN.SW",
@@ -1276,8 +1292,8 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 59804.59,
-     "change_pct": 0.81,
+     "price": 59955.3,
+     "change_pct": 1.07,
      "currency": "USD",
      "as_of": "2026-11-29T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1287,8 +1303,8 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1654.64,
-     "change_pct": 0.53,
+     "price": 1654.56,
+     "change_pct": 0.52,
      "currency": "USD",
      "as_of": "2026-11-29T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1296,8 +1312,8 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 100,
-   "new_count": 8
+   "candidate_count": 88,
+   "new_count": 5
   },
   "media": {
    "briefing": "",
@@ -1381,24 +1397,14 @@
      "duration_s": null,
      "new": false,
      "key": "5a4a41f9727712a9"
-    },
-    {
-     "title": "😍 Cette LDC devient sympa...",
-     "url": "https://www.youtube.com/watch?v=ikCKrG86gNY",
-     "source": "Wiloo",
-     "kind": "video",
-     "published": "2026-11-26T16:16:09+00:00",
-     "duration_s": null,
-     "new": false,
-     "key": "1c2d758c6b20df0e"
     }
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-11-29T15:15:04.950572+00:00",
-   "candidate_count": 9,
+   "source_checked_at": "2026-11-29T18:01:29.413282+00:00",
+   "candidate_count": 8,
    "new_count": 0
   }
  },
- "scheduled_slot": "2026-11-29T12:00:00Z"
+ "scheduled_slot": "2026-11-29T18:00:00.000Z"
 }
