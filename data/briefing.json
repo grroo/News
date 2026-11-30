@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261129T234705787880Z",
- "generated_at": "2026-11-29T23:47:05.787880+00:00",
- "generated_local": "Mon 30 Nov 2026, 00:47",
- "source_checked_at": "2026-11-29T23:47:05.787880+00:00",
+ "edition_id": "ed-20261130T060122192371Z",
+ "generated_at": "2026-11-30T06:01:22.192371+00:00",
+ "generated_local": "Mon 30 Nov 2026, 07:01",
+ "source_checked_at": "2026-11-30T06:01:22.192371+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-11-29T23:47:05.787880+00:00"
+  "run-2026-11-30T06:01:22.192371+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-11-29T23:47:05.787880+00:00"
+  "completed_at": "2026-11-30T06:01:22.192371+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -33,10 +33,10 @@
    "name": "BBC World",
    "section": "news",
    "status": "ok",
-   "item_count": 27,
+   "item_count": 31,
    "reason": null,
    "failure": null,
-   "parsed_count": 27,
+   "parsed_count": 31,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -134,10 +134,10 @@
    "name": "Topic: AI",
    "section": "news",
    "status": "ok",
-   "item_count": 102,
+   "item_count": 104,
    "reason": null,
    "failure": null,
-   "parsed_count": 102,
+   "parsed_count": 104,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -146,10 +146,10 @@
    "name": "Topic: insurance industry",
    "section": "news",
    "status": "ok",
-   "item_count": 63,
+   "item_count": 100,
    "reason": null,
    "failure": null,
-   "parsed_count": 63,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -194,10 +194,10 @@
    "name": "Topic: Milano",
    "section": "news",
    "status": "ok",
-   "item_count": 109,
+   "item_count": 110,
    "reason": null,
    "failure": null,
-   "parsed_count": 109,
+   "parsed_count": 110,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -206,10 +206,10 @@
    "name": "Team: PSG",
    "section": "sport",
    "status": "ok",
-   "item_count": 108,
+   "item_count": 106,
    "reason": null,
    "failure": null,
-   "parsed_count": 108,
+   "parsed_count": 106,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -218,10 +218,10 @@
    "name": "Team: équipe de France football",
    "section": "sport",
    "status": "ok",
-   "item_count": 100,
+   "item_count": 102,
    "reason": null,
    "failure": null,
-   "parsed_count": 100,
+   "parsed_count": 102,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -230,10 +230,10 @@
    "name": "Team: XV de France rugby",
    "section": "sport",
    "status": "ok",
-   "item_count": 100,
+   "item_count": 102,
    "reason": null,
    "failure": null,
-   "parsed_count": 100,
+   "parsed_count": 102,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -241,23 +241,28 @@
   {
    "name": "Team: Champions League",
    "section": "sport",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Team: Team Vitality Counter-Strike",
    "section": "sport",
    "status": "ok",
-   "item_count": 100,
+   "item_count": 50,
    "reason": null,
    "failure": null,
-   "parsed_count": 100,
+   "parsed_count": 50,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -422,10 +427,10 @@
    "name": "FT",
    "section": "finance",
    "status": "ok",
-   "item_count": 8,
+   "item_count": 10,
    "reason": null,
    "failure": null,
-   "parsed_count": 8,
+   "parsed_count": 10,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -469,14 +474,19 @@
   {
    "name": "Bloomberg (via Google News)",
    "section": "finance",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "CNBC Markets",
@@ -689,9 +699,9 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.001979,
-  "est_month_usd": 0.18,
-  "forecast_month_usd": 0.18,
+  "est_cost_usd": 0.002188,
+  "est_month_usd": 0.2,
+  "forecast_month_usd": 0.2,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
   "sections": [
    {
@@ -699,60 +709,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4947,
+    "latency_ms": 6080,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0ee6da33d720b339016b0cb981bedc87d1813f208756c022f6"
+     "resp_041a05be28ee79a4016b0d1138418c87d2a40a1e4dd35e6c70"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3176,
-    "output_tokens": 615,
-    "reasoning_tokens": 165
+    "cache_write_tokens": 3230,
+    "output_tokens": 538,
+    "reasoning_tokens": 125
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 2352,
+    "latency_ms": 5080,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0defd45b3710d5f6016b0cb9861cd087d190a3df046d5ce7cb"
+     "resp_0c75e6064f672e3c016b0d113d8f4087d2b66d65b0ed1905b9"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3556,
-    "output_tokens": 241,
-    "reasoning_tokens": 0
+    "cache_write_tokens": 3905,
+    "output_tokens": 550,
+    "reasoning_tokens": 273
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4448,
+    "latency_ms": 6173,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0738be0249fc65cd016b0cb98883e887d1a651ea7981e7cc90"
+     "resp_09ce0e5000832b74016b0d1142a3d087d299aa520bc4570b99"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3169,
-    "output_tokens": 625,
-    "reasoning_tokens": 292
+    "cache_write_tokens": 3177,
+    "output_tokens": 709,
+    "reasoning_tokens": 173
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 9901,
-  "output_tokens": 1481,
-  "reasoning_tokens": 457,
+  "cache_write_tokens": 10312,
+  "output_tokens": 1797,
+  "reasoning_tokens": 571,
   "recorded_month_to_date": {
    "month_utc": "2026-11",
-   "recorded_runs": 123,
-   "attempts": 369,
-   "known_cost_usd": 0.272423,
+   "recorded_runs": 124,
+   "attempts": 372,
+   "known_cost_usd": 0.274611,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -761,68 +771,61 @@
   "news": {
    "briefing": [
     {
-     "text": "Spain’s prime minister conceded defeat after an election, putting the country’s political direction and the implications for EU politics in focus.",
+     "text": "Spain’s election has produced a conservative victory and opened the way for far-right Vox to enter government, a consequential shift in European politics. [24]",
      "sources": [
       {
-       "key": "72d66d81eec083bd",
-       "title": "Spain's PM Sanchez concedes defeat in election, EFE reports - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVlKampCb0wxclQ1VkZNX0pQNHJpbmVmc0NoaXNNUFNVYVIyajIzS05BSENZVUFHTkNNWi1ZWXlTYnU4c0lEa1kteGtxcEhhRC11RnhpbXNROTltYi1RemFIcGItTUxUUEY1OTZIQjNKbUpCX3RvdFpScF9GWjdqem9CWnpFaC1nUVVzVlEwcWlSNU92REhxRTFBbWlGSEtqSjRfSWp3?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
+       "key": "b251f50f86fa902e",
+       "title": "En Espagne, la victoire des conservateurs aux législatives ouvre les portes du pouvoir au parti d’extrême droite Vox",
+       "url": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
+       "source": "Le Monde",
+       "via": null
       }
      ]
     },
     {
-     "text": "Amazon is positioning its own AI-chip business as a challenge to Nvidia, while Washington’s restrictions on chip access could widen the China–US AI gap.",
+     "text": "ICC member states are seeking a united response to possible US sanctions, which could be activated in four months. [28]",
      "sources": [
       {
-       "key": "6fe4b9e8fad45ecd",
-       "title": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
-      },
+       "key": "3e844ca623351253",
+       "title": "Cour pénale internationale : les Etats membres tentent de s’unir pour contrer les sanctions américaines",
+       "url": "https://www.lemonde.fr/international/article/2026/11/30/cour-penale-internationale-les-125-pays-signataires-se-reunissent-pour-tenter-de-sauver-l-institution_6816586_3210.html",
+       "source": "Le Monde",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "The dollar is hovering near a 20-month high amid hawkish Fed expectations and an AI-driven market rally. [22]",
+     "sources": [
       {
-       "key": "35fcd0f1842729ab",
-       "title": "China-U.S. AI gap could widen as Washington cracks down on chip access - CNBC",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5",
+       "key": "f1c1f612856606e6",
+       "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - CNBC",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2VadnpHNENjMU9OcjBSRk9qNF9Ka0pSc2YzcFRSRXhwVWs5NlNEVEtjQmRzQ3BzVWJQakRZN29lTVVLd2tpUE0zWjN3SFp0TU5YVnZQYjNtdG5yUUk4emx3LUc3Q3I5dHlhM1cxZWRKUGI1LUlzTURIa3BZMGJfM3JxVV8wTkllZEHSAY8BQVVfeXFMTnlGVUxjMzNlc0ZIbzlCUVdHMmYwVG9NUVVFcE85cHd1ay0xR2QxaVVNN1ZOZGM5aXh2MzdYSlctWHZjczdqcGV2QXd4VEs5NUNObWN0NkIzdWcyUzhLZG1IV0hveTMyMG1yMDE1N1o2Sk9IUXlBZURVLWFkM2toVkJwOGJYampnbUZPZDM4NnM?oc=5",
        "source": "CNBC",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Iran’s supreme leader has ordered an overhaul of the intelligence ministry, a significant change in the country’s security apparatus.",
+     "text": "A report says India’s insurance regulator is unlikely to reverse distribution reforms but may soften commission rules, a development for insurers and intermediaries. [7]",
      "sources": [
       {
-       "key": "234a1e71e41a0c79",
-       "title": "Iran's supreme leader orders intelligence ministry overhaul - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5",
-       "source": "Reuters",
+       "key": "bc507929255c3f2d",
+       "title": "IRDAI unlikely to roll back insurance distribution reforms, may soften commission norms: Emkay Report - The Economic Times",
+       "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPa1E2ZGJUU3Fkbi1sdW95dEczdjUtNElZTGNWNzJvc0FDRnQ0ODNZX21GMVNKUGo3aHJmZGlBMXY1TlRkcFJPYjlPMEhYOEFsQXh3QU1Ib19aSDFCeFVvZV9ZdGVsOVlsTVNDVHRtSmNfOHRlMEd2RC1iMWpvaFgwSXpFRHBvT3VydFNjSUF4N3o3OGRkQXRfM2pjem1vR2FZal9aWkdEeUY4RzRmQWRTelJqamNPNFAwSURCYXVDY2E1UFUtSFR3SUd3b1VocUlPU3dObndIRlNNYVk1SmdrSnUydG9uWlRsX19iTk92VENqX1pzU25NRENMMXNoN2RtaTdJN0NOS0pJaHdzNlFmSzgzbElWUENMTElsV2ZqVVN2WHNFd19ES0M5VEN4V182OE4ySFZJYW5ZWHJVQ0JmcFhGQnB1RG84R0ZhXzUyY2xiMUhYaG50a1NTWWZUR2Jkb0xRa2pxN0VQc2xvU0Q1OWp3SHhvTEVDakxKYdIBmAJBVV95cUxNY0c5Ml9BNTl0RlktcG1MUUdWNHN1VWNHQkRYSHYxWnFOWWhQTlhTV3B4Rzg1VTliZk1UTEFLV0Y1VEtnbU4xUTBXMjQxNUpmSFV3NWsyTXZsZTJjRXpUMjdYR2h2aW5RQldvazN4LUY5SFVEY2R6bWpoNlJ2cVJ1S05YTzEyeDlFLWxCOGhEbC1oSEZ4YjZaNE9BREhQcWpNM3NKWnBzeUhsN2JwdWlrc2t5RzVlU2tZaHVDX0o0RzVFaTBNVEVuN0Z2UjlGN2pIellhTWR5bnA4bjFsUnRobWt3TXlzb3pJcnhXSzEzeTdvZWJVNGc3TURMSGtzTjBwaEVzRHNHUXo3Vll6WS05ZWRyckZHTmx0?oc=5",
+       "source": "The Economic Times",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "The Houthis say they targeted Saudi gas facilities and Jeddah’s port; the claim comes amid reported strikes by Saudi-led coalition forces on a Houthi-controlled Yemeni port.",
+     "text": "A report on Sakana AI argues that foundation models depreciate unusually quickly, underscoring uncertainty over the durability of AI investments. [34]",
      "sources": [
       {
-       "key": "b9b99290b5a008c3",
-       "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-       "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "Russia says it struck a Philip Morris factory in Kharkiv, adding to the wartime risks facing Ukrainian industrial sites.",
-     "sources": [
-      {
-       "key": "9ffaebc2e2d3492c",
-       "title": "Russia says it struck a Philip Morris tobacco factory in Kharkiv - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3lLaDdlTVVPT3lBZTRudkdVUElpUzBqZkhhVEsyajVxMUF0ZVFHTHlyQWp1YkRMUU15SmVSR2luWVNCQkFOVlQtc0xnVkN1bkI0YUpKU3JrZEhjaWlta3pncGNEZGh2YjZTeTNmSGt0ZmtzQTAwSWpxT0kwN1hqLTYyUVRaZmdRMi02Tk12SVpETW4zWVktOUh6cDZLaWFlN1Fz?oc=5",
-       "source": "Reuters",
+       "key": "7a870f10f64a5489",
+       "title": "AI foundation models are among the ‘fastest depreciating assets in human history’: Sakana AI - CNBC",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QeGY5TzFxMTZCUnY4QTEwbG9rWVREV0NNQi1KTGZHSTZWRGk0Sm9TdjduMzZIdjRPeWtfUW10clZpQ3hyN19mUFhsR2dJM0FyNHZtWG9PSFhKR3FLV05veTJ2cGtOdWxfN3o1eS1n?oc=5",
+       "source": "CNBC",
        "via": "Google News"
       }
      ]
@@ -830,238 +833,254 @@
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVlKampCb0wxclQ1VkZNX0pQNHJpbmVmc0NoaXNNUFNVYVIyajIzS05BSENZVUFHTkNNWi1ZWXlTYnU4c0lEa1kteGtxcEhhRC11RnhpbXNROTltYi1RemFIcGItTUxUUEY1OTZIQjNKbUpCX3RvdFpScF9GWjdqem9CWnpFaC1nUVVzVlEwcWlSNU92REhxRTFBbWlGSEtqSjRfSWp3?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-11-29T21:59:43+00:00",
+     "url": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-11-30T04:30:25+00:00",
      "new": true,
-     "key": "72d66d81eec083bd",
-     "title": "Spain’s Sánchez concedes defeat in election",
-     "summary": "Spain’s outgoing prime minister conceded defeat in the election, according to EFE."
+     "key": "b251f50f86fa902e",
+     "title": "Spain’s conservative victory opens path to power for Vox",
+     "summary": "After governing for eight years, Pedro Sánchez conceded defeat following Spain’s early election, opening the way for Vox to enter government."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Topic: AI",
-     "via": "Google News",
-     "published": "2026-11-29T22:00:05+00:00",
+     "url": "https://www.lemonde.fr/international/article/2026/11/30/cour-penale-internationale-les-125-pays-signataires-se-reunissent-pour-tenter-de-sauver-l-institution_6816586_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-11-30T04:15:06+00:00",
      "new": true,
-     "key": "6fe4b9e8fad45ecd",
-     "title": "Amazon eyes AI-chip business to challenge Nvidia",
-     "summary": "Amazon is positioning its own AI-chip business to compete with Nvidia."
+     "key": "3e844ca623351253",
+     "title": "ICC members seek united response to possible US sanctions",
+     "summary": "ICC member states are trying to coordinate a response to US sanctions that could be activated in four months."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2VadnpHNENjMU9OcjBSRk9qNF9Ka0pSc2YzcFRSRXhwVWs5NlNEVEtjQmRzQ3BzVWJQakRZN29lTVVLd2tpUE0zWjN3SFp0TU5YVnZQYjNtdG5yUUk4emx3LUc3Q3I5dHlhM1cxZWRKUGI1LUlzTURIa3BZMGJfM3JxVV8wTkllZEHSAY8BQVVfeXFMTnlGVUxjMzNlc0ZIbzlCUVdHMmYwVG9NUVVFcE85cHd1ay0xR2QxaVVNN1ZOZGM5aXh2MzdYSlctWHZjczdqcGV2QXd4VEs5NUNObWN0NkIzdWcyUzhLZG1IV0hveTMyMG1yMDE1N1o2Sk9IUXlBZURVLWFkM2toVkJwOGJYampnbUZPZDM4NnM?oc=5",
      "source": "CNBC",
      "feed_name": "Topic: AI",
      "via": "Google News",
-     "published": "2026-11-29T23:03:44+00:00",
+     "published": "2026-11-30T04:41:00+00:00",
      "new": true,
-     "key": "35fcd0f1842729ab",
-     "title": "US chip restrictions could widen China–US AI gap",
-     "summary": "Washington’s crackdown on chip access could widen the AI gap between China and the United States."
+     "key": "f1c1f612856606e6",
+     "title": "Dollar near 20-month high amid AI rally and hawkish Fed bets",
+     "summary": "The dollar hovered near a 20-month high as markets weighed hawkish Federal Reserve expectations and an AI rally."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPa1E2ZGJUU3Fkbi1sdW95dEczdjUtNElZTGNWNzJvc0FDRnQ0ODNZX21GMVNKUGo3aHJmZGlBMXY1TlRkcFJPYjlPMEhYOEFsQXh3QU1Ib19aSDFCeFVvZV9ZdGVsOVlsTVNDVHRtSmNfOHRlMEd2RC1iMWpvaFgwSXpFRHBvT3VydFNjSUF4N3o3OGRkQXRfM2pjem1vR2FZal9aWkdEeUY4RzRmQWRTelJqamNPNFAwSURCYXVDY2E1UFUtSFR3SUd3b1VocUlPU3dObndIRlNNYVk1SmdrSnUydG9uWlRsX19iTk92VENqX1pzU25NRENMMXNoN2RtaTdJN0NOS0pJaHdzNlFmSzgzbElWUENMTElsV2ZqVVN2WHNFd19ES0M5VEN4V182OE4ySFZJYW5ZWHJVQ0JmcFhGQnB1RG84R0ZhXzUyY2xiMUhYaG50a1NTWWZUR2Jkb0xRa2pxN0VQc2xvU0Q1OWp3SHhvTEVDakxKYdIBmAJBVV95cUxNY0c5Ml9BNTl0RlktcG1MUUdWNHN1VWNHQkRYSHYxWnFOWWhQTlhTV3B4Rzg1VTliZk1UTEFLV0Y1VEtnbU4xUTBXMjQxNUpmSFV3NWsyTXZsZTJjRXpUMjdYR2h2aW5RQldvazN4LUY5SFVEY2R6bWpoNlJ2cVJ1S05YTzEyeDlFLWxCOGhEbC1oSEZ4YjZaNE9BREhQcWpNM3NKWnBzeUhsN2JwdWlrc2t5RzVlU2tZaHVDX0o0RzVFaTBNVEVuN0Z2UjlGN2pIellhTWR5bnA4bjFsUnRobWt3TXlzb3pJcnhXSzEzeTdvZWJVNGc3TURMSGtzTjBwaEVzRHNHUXo3Vll6WS05ZWRyckZHTmx0?oc=5",
+     "source": "The Economic Times",
+     "feed_name": "Topic: insurance industry",
      "via": "Google News",
-     "published": "2026-11-29T21:56:14+00:00",
+     "published": "2026-11-30T05:26:57+00:00",
      "new": true,
-     "key": "234a1e71e41a0c79",
-     "title": "Iran’s supreme leader orders intelligence ministry overhaul",
-     "summary": "Iran’s supreme leader has ordered an overhaul of the intelligence ministry."
+     "key": "bc507929255c3f2d",
+     "title": "India regulator unlikely to reverse insurance distribution reforms",
+     "summary": "An Emkay report says India’s insurance regulator may retain distribution reforms while softening commission norms."
     },
     {
-     "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "feed_name": "BBC World",
-     "via": null,
-     "published": "2026-11-29T21:25:49+00:00",
-     "new": true,
-     "key": "b9b99290b5a008c3",
-     "title": "Houthis claim attacks on Saudi facilities and Jeddah port",
-     "summary": "The Houthis say they targeted Saudi gas facilities and the port of Jeddah."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3lLaDdlTVVPT3lBZTRudkdVUElpUzBqZkhhVEsyajVxMUF0ZVFHTHlyQWp1YkRMUU15SmVSR2luWVNCQkFOVlQtc0xnVkN1bkI0YUpKU3JrZEhjaWlta3pncGNEZGh2YjZTeTNmSGt0ZmtzQTAwSWpxT0kwN1hqLTYyUVRaZmdRMi02Tk12SVpETW4zWVktOUh6cDZLaWFlN1Fz?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-11-29T22:26:20+00:00",
-     "new": true,
-     "key": "9ffaebc2e2d3492c",
-     "title": "Russia says it struck Philip Morris factory in Kharkiv",
-     "summary": "Russia says it struck a Philip Morris tobacco factory in Kharkiv."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHBqbVFwa0ljc0dPMndfWkMzdEt0Qm56SloyVHNKUHRsaGViQmxNdzBJd3cySzlETXdrVFZSRDRrWEpuYTFTMGd5Q1pLZW5jZXFNTDQ4YmdsQ0FndmxQaXhhQUlYcmZNUzdTb0F2RFdjOGtlWTZhbFNuQlh6TEx1U1BoVkM0aENzUlNPZTBUVWh2NWViMzJKX3FTODBFSEVQdHUyM2pkSGdPQnh4d25N0gG0AUFVX3lxTFBjSDFkYWxtV3dJUWE3QzR4cEt3WTIyakNLSVd4Ni0zZXpCLVlkZDdhN2lwMjYxVFpOejUzR3RfRTNSb2plR3d3VkpiTm9ERnlaU19ZYzA0N2w4TVZna1FjLTRZeUdsMmJFQ0xFOHg5SmFKUHJsRjd4ZW8zN0hFcGdudDhKRWlvdFVIcXVqQ1IzOU84eWl5akNyaWRYSUhiM293U2VpNWV5anc2M25UN0tRLU8xMg?oc=5",
-     "source": "The Times of Israel",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QeGY5TzFxMTZCUnY4QTEwbG9rWVREV0NNQi1KTGZHSTZWRGk0Sm9TdjduMzZIdjRPeWtfUW10clZpQ3hyN19mUFhsR2dJM0FyNHZtWG9PSFhKR3FLV05veTJ2cGtOdWxfN3o1eS1n?oc=5",
+     "source": "CNBC",
      "feed_name": "Topic: AI",
      "via": "Google News",
-     "published": "2026-11-29T22:04:44+00:00",
+     "published": "2026-11-30T03:55:15+00:00",
      "new": true,
-     "key": "43086ddf18f9fc6f",
-     "title": "AI puts Israeli jobs at risk, ministry report finds",
-     "summary": "An Israeli ministry report says AI puts one million jobs at risk, led by roles in high-tech."
+     "key": "7a870f10f64a5489",
+     "title": "Sakana AI calls foundation models fast-depreciating assets",
+     "summary": "Sakana AI’s view is that foundation models are among the fastest-depreciating assets in human history."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-11-29T23:47:05.787880+00:00",
-   "input_fingerprint": "sha256:59056aa35f744c85afba4806b9f94bfdb52f85a29c61483681efe170dc7e1f6c",
-   "last_success_at": "2026-11-29T23:47:05.787880+00:00",
+   "source_checked_at": "2026-11-30T06:01:22.192371+00:00",
+   "input_fingerprint": "sha256:7f0a68c38834505e186daecf02e6c8de5e2849fe3c9c55127a6d8737ccffb962",
+   "last_success_at": "2026-11-30T06:01:22.192371+00:00",
    "error": "Source check failed: The Guardian World",
-   "candidate_count": 333,
-   "new_count": 7
+   "candidate_count": 302,
+   "new_count": 5
   },
   "sport": {
    "briefing": [
     {
-     "text": "France won the Nations Championship final against South Africa, with the decisive score coming from a late effort described as an “essai de survivants.”",
+     "text": "France beat South Africa to win the Nations Championship in a dramatic final; Louis Bielle-Biarrey left on a stretcher, with a fractured fibula feared.",
      "sources": [
       {
-       "key": "b0f4035ce378faa7",
-       "title": "Grâce à un « essai de survivants », le XV de France terrasse l’Afrique du Sud en finale du Championnat des nations - Le Monde.fr",
-       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORWpWaldGa28wTzBnaXdDUnJxdV9QdDYta0VLRVNOQkVYaTVqQjVzSVpFMmFKZ3laNXdsTnlBQXNaeXRJX0JxVktYWk5TMTlESXBMdVdiNmVUZGNsWkNXTkNzQk1xX2NKaWFETjN6Zkw5UUtaSG9jc1dmaGlXNlBqWDg0R0VaaEppYnM5anN3dFZvajRWa1M5LWFjNlRqYXN2SndWS2lYaWZ0OEdVQTNNd2NLbjF1YzRVVWlMSDNFSGFXUFVkLVQ2Ujl4NzYtM2hwSzRMSHdxenItVVU5NkhELVFxRDIyRU1ndGppOUx5VUZCQWVkcGpCS29IM1VhR1hza1FOV0pB?oc=5",
-       "source": "Le Monde.fr",
+       "key": "5ed548577d9ad672",
+       "title": "Rugby : Le XV de France remporte le Championnat des nations, Louis Bielle-Biarrey sort sur civière à la 28e minute - Linfo.re",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZHlHajhjSGhyalBwMGM0TEU4U3d1WmtnR2g5bnJXR2RlTGl6M3gyeEZYTi1vUzhGaXpyR3dYb2dNRWd0TmE1SFpTYmRBWDYtTDlGZGNUUXFlTE0yckQ1N1JZeUxReVh0UTJ3OWxxSkJWRHJXR0s3Qks5V1lDN0hpUWtYVVJadldqRWxUY2pYd0xsQWN5UDZ4dUc1c05Icmp5Z3dtMVhaX29FQ3NsUzMzdTFtZGp3Um5ab0Z3TnRZTTUwQjZz?oc=5",
+       "source": "Linfo.re",
+       "via": "Google News"
+      },
+      {
+       "key": "56037563960f1d49",
+       "title": "XV de France : fracture du péroné de la jambe droite à craindre pour Louis Bielle-Biarrey, touché contre les Springboks - Le Figaro",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMi1UZmJ2UXVDNlJwanhuaTNsUUtOUThNR18yblZMakJKQjRXdkRxdklTNWo5a1NyaHg0RVppS2lPZHhUMkh4ZVZqMFVlSy1lOTRaV2dsSTVfeGw5Mmp0Sm1GSEdnRGh6UjVVTVI1aFhGLWVkd2Z3dTJlaFJEYnBMM2dhcm1KOW13LVpISzZlOFIyUTNYMGczQ2tlcFZ4NXNWcVI2RjNaa1ZNd1BjZ3RLdHNIZWVwWk9pN0pOelVkM3NvMTJBVl9PeHkzaFhlOXdSUXV1WXE0UGYwMnRVd2hlNXdTUWNzNDhrN0pZNjAwY2JFakRLdDNkMEdESDJVTGgzV2xRZTNR?oc=5",
+       "source": "Le Figaro",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "PSG beat Lorient 2-0 for a ninth consecutive Ligue 1 win, extending their lead to six points before December.",
+     "text": "The victory also lifted France to the top of the World Rugby rankings.",
      "sources": [
       {
-       "key": "fab74ad8b960a660",
-       "title": "Le PSG passe de 3 à 6 avant décembre",
-       "url": "https://www.culturepsg.com/news/ligue1/le-psg-passe-de-3-a-6-avant-decembre/61724",
+       "key": "13f70e350c6e8e74",
+       "title": "World rugby-Classement: Le XV de France prend la première place du classement World Rugby - Rugby Transferts",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa2dtbDA5cHZleVdrTnBDZnNSXzJRUllHTnpYaEZpUFFLRElzMkVyR0xMc3c4dk1Cc21SSVdlOVVaS1ExTndfU05aWEsySkhsUWZxQ1lyU043LXJLeHhUVjUyZk9FUXpqak5ESTkybUZxRGtFRGlKeTNoUlIyWVlMQ1hoTlF1NGE2YjV2ZXFQSkVVRmNRbHd4ZFdtR2lCUm9GRzI2M0piMmFpZzdwNjFuWTlscVlEb0RlQng4NTkzakt5U2Jhc3FFOQ?oc=5",
+       "source": "Rugby Transferts",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "PSG’s U19s bounced back from two away setbacks with a 5-0 win over FC Rouen.",
+     "sources": [
+      {
+       "key": "3daad8c21ee72241",
+       "title": "Avec Boly, les U19 du PSG renouent avec le succès",
+       "url": "https://www.culturepsg.com/news/formation/avec-boly-les-u19-du-psg-renouent-avec-le-succes/61723",
        "source": "CulturePSG",
        "via": null
-      }
-     ]
-    },
-    {
-     "text": "France’s rugby players had to dig deep in the final: Antoine Dupont said they had to go and earn the victory.",
-     "sources": [
-      {
-       "key": "ea36bca77f8bec58",
-       "title": "XV de France / Dupont : « On a dû aller se la chercher » : Sports - Orange - Sports - Orange",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRk0wNC1XLTZBNVdHQkZOdElkZm1lYUkyTUhoR09JdlhxWjlEWnBkVGlpVDV1WmJTdWhCdWFDLXdWNzRETlJ2UnNzTEJnWVE2RE5yc3lwN1BheWdqSjAwaDhlUTNYM0d3SDdURHJsX0szQjJucmZUdV9lRlQ5d2t6aUdSdGZSVGtPSk1GRHRQUDhlRGhlYWlVNDhpeGxxUzVPMVJSQlp6V0dpc19mZHhXZHpNc9IBsgFBVV95cUxOazJscEFkVW5xNk5uMU12My1ScFdWYUZyZ3VsNkNmdG9YMHV4S29GLUVkdnVadzJib1dudWExdjdNV0hHOGFFQzQyRWRsSTg2TFRKcnJVTzVNMzJETll3WHFFQmhhSGZxVTlQcU5LQ2lYV3MzdXJzbDRRWXBTTGdhWWlSSEVOc2lyNUdabllYTi1zSkFZUm9zUHk5eDNQVzJUUFRZQ2JfMmUtUHdVWTVtZTFn?oc=5",
-       "source": "Sports - Orange",
-       "via": "Google News"
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.culturepsg.com/news/ligue1/le-psg-passe-de-3-a-6-avant-decembre/61724",
+     "url": "https://www.culturepsg.com/news/formation/avec-boly-les-u19-du-psg-renouent-avec-le-succes/61723",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-11-29T22:41:21+00:00",
+     "published": "2026-11-29T19:09:43+00:00",
      "new": true,
-     "key": "fab74ad8b960a660",
-     "title": "PSG extend Ligue 1 lead with ninth straight win",
-     "summary": "PSG beat Lorient 2-0 for their ninth consecutive league victory and opened a six-point lead."
+     "key": "3daad8c21ee72241",
+     "title": "PSG U19s return to winning ways",
+     "summary": "PSG’s U19s beat FC Rouen 5-0 after two consecutive away defeats."
     },
     {
-     "url": "https://www.culturepsg.com/news/formation/les-u17-du-psg-de-nouveau-accroches/61725",
+     "url": "https://www.culturepsg.com/news/match/les-compositions-officielles-de-psg-lorient-devoilees-godts-titulaire/61710",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-11-29T22:43:48+00:00",
+     "published": "2026-11-28T18:47:00+00:00",
      "new": true,
-     "key": "3aa2ab60c2fc5c1f",
-     "title": "Les U17 du PSG de nouveau accrochés",
-     "summary": "En déplacement sur la pelouse de Montrouge, les U17 du PSG, toujours invaincus, ont cependant concédé un deuxième match nul consécutif (2-2). Au classement, les Parisiens possèdent toujours une confortable avance sur leur dauphin Quevilly."
+     "key": "3a834d672992c314",
+     "title": "Les compositions officielles de PSG/Lorient dévoilées, Godts titulaire",
+     "summary": "Affiche de la 12e journée de Ligue 1, les compositions d'équipe officielles de PSG/Lorient viennent d'être dévoilées et Mika Godts est notamment titulaire."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORWpWaldGa28wTzBnaXdDUnJxdV9QdDYta0VLRVNOQkVYaTVqQjVzSVpFMmFKZ3laNXdsTnlBQXNaeXRJX0JxVktYWk5TMTlESXBMdVdiNmVUZGNsWkNXTkNzQk1xX2NKaWFETjN6Zkw5UUtaSG9jc1dmaGlXNlBqWDg0R0VaaEppYnM5anN3dFZvajRWa1M5LWFjNlRqYXN2SndWS2lYaWZ0OEdVQTNNd2NLbjF1YzRVVWlMSDNFSGFXUFVkLVQ2Ujl4NzYtM2hwSzRMSHdxenItVVU5NkhELVFxRDIyRU1ndGppOUx5VUZCQWVkcGpCS29IM1VhR1hza1FOV0pB?oc=5",
-     "source": "Le Monde.fr",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZHlHajhjSGhyalBwMGM0TEU4U3d1WmtnR2g5bnJXR2RlTGl6M3gyeEZYTi1vUzhGaXpyR3dYb2dNRWd0TmE1SFpTYmRBWDYtTDlGZGNUUXFlTE0yckQ1N1JZeUxReVh0UTJ3OWxxSkJWRHJXR0s3Qks5V1lDN0hpUWtYVVJadldqRWxUY2pYd0xsQWN5UDZ4dUc1c05Icmp5Z3dtMVhaX29FQ3NsUzMzdTFtZGp3Um5ab0Z3TnRZTTUwQjZz?oc=5",
+     "source": "Linfo.re",
      "feed_name": "Team: XV de France rugby",
      "via": "Google News",
-     "published": "2026-11-29T22:53:24+00:00",
+     "published": "2026-11-30T02:25:00+00:00",
      "new": true,
-     "key": "b0f4035ce378faa7",
-     "title": "France beat South Africa to win the Nations Championship",
-     "summary": "France defeated South Africa in the Nations Championship final, with a decisive late try."
+     "key": "5ed548577d9ad672",
+     "title": "France win the Nations Championship against South Africa",
+     "summary": "France won the Nations Championship final against South Africa, with Louis Bielle-Biarrey leaving on a stretcher in the 28th minute."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRk0wNC1XLTZBNVdHQkZOdElkZm1lYUkyTUhoR09JdlhxWjlEWnBkVGlpVDV1WmJTdWhCdWFDLXdWNzRETlJ2UnNzTEJnWVE2RE5yc3lwN1BheWdqSjAwaDhlUTNYM0d3SDdURHJsX0szQjJucmZUdV9lRlQ5d2t6aUdSdGZSVGtPSk1GRHRQUDhlRGhlYWlVNDhpeGxxUzVPMVJSQlp6V0dpc19mZHhXZHpNc9IBsgFBVV95cUxOazJscEFkVW5xNk5uMU12My1ScFdWYUZyZ3VsNkNmdG9YMHV4S29GLUVkdnVadzJib1dudWExdjdNV0hHOGFFQzQyRWRsSTg2TFRKcnJVTzVNMzJETll3WHFFQmhhSGZxVTlQcU5LQ2lYV3MzdXJzbDRRWXBTTGdhWWlSSEVOc2lyNUdabllYTi1zSkFZUm9zUHk5eDNQVzJUUFRZQ2JfMmUtUHdVWTVtZTFn?oc=5",
-     "source": "Sports - Orange",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMi1UZmJ2UXVDNlJwanhuaTNsUUtOUThNR18yblZMakJKQjRXdkRxdklTNWo5a1NyaHg0RVppS2lPZHhUMkh4ZVZqMFVlSy1lOTRaV2dsSTVfeGw5Mmp0Sm1GSEdnRGh6UjVVTVI1aFhGLWVkd2Z3dTJlaFJEYnBMM2dhcm1KOW13LVpISzZlOFIyUTNYMGczQ2tlcFZ4NXNWcVI2RjNaa1ZNd1BjZ3RLdHNIZWVwWk9pN0pOelVkM3NvMTJBVl9PeHkzaFhlOXdSUXV1WXE0UGYwMnRVd2hlNXdTUWNzNDhrN0pZNjAwY2JFakRLdDNkMEdESDJVTGgzV2xRZTNR?oc=5",
+     "source": "Le Figaro",
      "feed_name": "Team: XV de France rugby",
      "via": "Google News",
-     "published": "2026-11-29T22:10:00+00:00",
+     "published": "2026-11-30T05:16:36+00:00",
      "new": true,
-     "key": "ea36bca77f8bec58",
-     "title": "Dupont: France had to earn the final victory",
-     "summary": "Antoine Dupont said France had to work hard to secure the Nations Championship final win."
+     "key": "56037563960f1d49",
+     "title": "Fracture feared for Louis Bielle-Biarrey",
+     "summary": "A fracture of the right fibula is feared after the France winger was injured against South Africa."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa2dtbDA5cHZleVdrTnBDZnNSXzJRUllHTnpYaEZpUFFLRElzMkVyR0xMc3c4dk1Cc21SSVdlOVVaS1ExTndfU05aWEsySkhsUWZxQ1lyU043LXJLeHhUVjUyZk9FUXpqak5ESTkybUZxRGtFRGlKeTNoUlIyWVlMQ1hoTlF1NGE2YjV2ZXFQSkVVRmNRbHd4ZFdtR2lCUm9GRzI2M0piMmFpZzdwNjFuWTlscVlEb0RlQng4NTkzakt5U2Jhc3FFOQ?oc=5",
+     "source": "Rugby Transferts",
+     "feed_name": "Team: XV de France rugby",
+     "via": "Google News",
+     "published": "2026-11-30T05:32:48+00:00",
+     "new": true,
+     "key": "13f70e350c6e8e74",
+     "title": "France rise to the top of the World Rugby rankings",
+     "summary": "The XV de France took first place in the World Rugby rankings."
     }
    ],
    "reviewed_count": 35,
-   "state": "healthy",
-   "source_checked_at": "2026-11-29T23:47:05.787880+00:00",
-   "input_fingerprint": "sha256:6ad11cdcb371abf0bc6b70a053c11c898c3fc500f7cd20b8bbab3e67544b5860",
-   "last_success_at": "2026-11-29T23:47:05.787880+00:00",
-   "candidate_count": 402,
-   "new_count": 4
+   "state": "degraded",
+   "source_checked_at": "2026-11-30T06:01:22.192371+00:00",
+   "input_fingerprint": "sha256:97e70e5e378de3b14c5aa74a8363c1f228bfce3562c75cc16abc5b9d0434e5dc",
+   "last_success_at": "2026-11-30T06:01:22.192371+00:00",
+   "error": "Source check failed: Team: Champions League",
+   "candidate_count": 283,
+   "new_count": 5
   },
   "finance": {
    "briefing": [
     {
-     "text": "Asian equities were poised to rise as attention turned to an AI rebound, while emerging-market bonds showed resilience as the AI trade weakened.",
+     "text": "European sovereign borrowing is expected to hit a record in 2027, with France and Germany nearly level—an important supply and fiscal backdrop for euro-area debt markets.",
      "sources": [
       {
-       "key": "b6eeaae9146652d7",
-       "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
-      },
-      {
-       "key": "cc1857e375052b87",
-       "title": "Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGhCeUQ0aE90enBIcjFNNXlYTzd3THdwTW1GalgwZ2x0Tzl6U3lWRmp3dm9DSWxCek1YUjJ0cVYtaXkzVjJJTHhQUG9HeGxuMnNoTHZmUzVxeV81SjczeW1Oam15eXpVa2lKR3JKRVIwVTNicEFLWG85RklqaWZ6ZmpkTk1mZkFtQlFaN3Y0N0RFZFFrVkozVVB0b3JkNE9YbEczNThtZ1NCM3dla244?oc=5",
-       "source": "Bloomberg.com",
+       "key": "e3c986ca0fb09833",
+       "title": "Les Etats de la zone euro vont exploser leur record d'emprunt en 2027, la France et l'Allemagne au coude-à-coude - Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSU1QLVBpQ2pPUDU0Nm9PQnVLNWZVNU9EZ3hfSnpiRkZuZU9RX2tsTDBxWUpmZ3d3cHRYYkxHX2h1WWhCMkh3bzdQeTV3TGVmdXVYOEpuelZBbkx0ZjBWclp6VUFjY0xSOUktOG1kY1VRazdVUVpIVUFUN3VWR2pjSk1rMkNGOUdTeVNLeUV5UUhKR08ycE0wZjV6Nk9pTDU2M3p5eGxEWGppM0YwdTFnMktsVjN2Y1lsdVNNdFd1b1RIUDN6ZDdjYWlwTG5vbkZQOXFNQU5RV3pKWXRoQTVsbWx6TkxzdDExV2NBaTBLbk41OG1HbV9QU0J0bWRpaWR6VTdwNHZWdw?oc=5",
+       "source": "Les Echos",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Amazon is seeking to build its own AI-chip business, positioning itself to challenge Nvidia in a strategically important market.",
+     "text": "Asian tech shares rebounded as South Korea prepared a $15bn market backstop, alongside renewed optimism in AI-linked trades after US shares rose Friday.",
      "sources": [
       {
-       "key": "6fe4b9e8fad45ecd",
-       "title": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Spain’s election ended eight years of Socialist rule, with the conservative People’s Party and Vox securing a parliamentary majority.",
-     "sources": [
-      {
-       "key": "6129b5796532c412",
-       "title": "Spain’s far right wins chance to join government as PM Sánchez defeated",
-       "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+       "key": "27876bbcf1c8941f",
+       "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+       "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
        "source": "FT",
        "via": null
       }
      ]
     },
     {
-     "text": "Louis Vuitton is reportedly planning a change in its China leadership after a sharp sales decline, highlighting pressure on luxury demand there.",
+     "text": "Oil is heading for its first monthly decline in five months as Middle East exports rise; European petrol prices are also nearing lows seen during the Iran war.",
      "sources": [
       {
-       "key": "82076f2f42df8633",
-       "title": "Louis Vuitton Said to Plan China Chief Change After Sales Plunge - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRWJqOU9mblV5c3ZRQkRoVk1NNjdmVDBEVUkxWnhNc1FZX3NROXlYQzg4Szd1Vi13bzhnZ0VUSjVKNjNweEFvbzlrall0MkNoay1fMlowMDJmcU1MUVdyMGFWVkJwVEhLdUEwRHVEMGFELWZ6bXpDWEpIZnBteGlrNjNuVjhveThYeWk0aV91SGp4Wm0tUWVhd3N4QUg4cl9yczBpM0tfN2FvaVUyMGR6cU5pUzR2QQ?oc=5",
-       "source": "Bloomberg.com",
+       "key": "ee6eeb551f2d38ea",
+       "title": "Oil heads for first monthly loss in five on Middle East exports - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      },
+      {
+       "key": "7ee7bc4ce49a215e",
+       "title": "European petrol prices near Iran war lows as refineries crank up production",
+       "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "A former BOJ deputy governor expects a December rate increase and sees rates potentially reaching 2.25% next year, adding to the global central-bank watchlist.",
+     "sources": [
+      {
+       "key": "52fd7819f1f67af1",
+       "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU5fM1QtNjJheGFlakk3SkhaRTVmSldNcGJsNWRvSWtkcWgwUEVpbWtFQ0FlNGRvRXRZSDN0cVh6SHl4RkVZQTVqTXJCVUlmUkN0NkJCcE5RMDJYb0lPZ1VIN2lQTmU4Ujc0d1lMTzBwME9FdC1hSTc1Z1B4RmRTSUVrVllub3dNUUVRQmJGa2xTeVRpRld4TnBoNVhFTmNSSlg1Sy0yTnRJTkppeHBRRw?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Energy-security planning could require $675bn for infrastructure and reserves, while an Australian central banker warned that AI is creating rising risks for the financial system.",
+     "sources": [
+      {
+       "key": "cbdb3d49884c9bc5",
+       "title": "Energy sector confronts $675bn bill for ‘just in case’ system to reduce disruption",
+       "url": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      },
+      {
+       "key": "2c69ed29e4ed646e",
+       "title": "Australia's financial system faces rising risks from AI, central banker says - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGZ0WnJDTVhCb2hmcXJneXRsd21mbzNNWE5uUDJHWGRDVzBKLWl1WjY1ZURXb2VaVl9CVUZSb3NwNlc0YnZ4djk4MUtxdDVKdDlqUWVhWWlUTEpxc0sxT251VDZYd1Y1dnN5dEc5T1FteWlsMFlFMDdIRkVWeEkwYjdBUXpERy1GN3R3VVN5UjBCV0w3c2JOUm5fY1NFMzhaQjYwTzJNVjQxR3RpQ3BYdFNudlNVNmxmTWNwR1JfMA?oc=5",
+       "source": "Reuters",
        "via": "Google News"
       }
      ]
@@ -1069,66 +1088,100 @@
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSU1QLVBpQ2pPUDU0Nm9PQnVLNWZVNU9EZ3hfSnpiRkZuZU9RX2tsTDBxWUpmZ3d3cHRYYkxHX2h1WWhCMkh3bzdQeTV3TGVmdXVYOEpuelZBbkx0ZjBWclp6VUFjY0xSOUktOG1kY1VRazdVUVpIVUFUN3VWR2pjSk1rMkNGOUdTeVNLeUV5UUhKR08ycE0wZjV6Nk9pTDU2M3p5eGxEWGppM0YwdTFnMktsVjN2Y1lsdVNNdFd1b1RIUDN6ZDdjYWlwTG5vbkZQOXFNQU5RV3pKWXRoQTVsbWx6TkxzdDExV2NBaTBLbk41OG1HbV9QU0J0bWRpaWR6VTdwNHZWdw?oc=5",
+     "source": "Les Echos",
+     "feed_name": "Les Echos Finance",
      "via": "Google News",
-     "published": "2026-11-29T22:03:00+00:00",
+     "published": "2026-11-30T05:20:30+00:00",
      "new": true,
-     "key": "b6eeaae9146652d7",
-     "title": "Asian stocks set to gain as AI rebound comes into focus",
-     "summary": "Asian stocks were set to rise as investors focused on a possible rebound in AI-related shares."
+     "key": "e3c986ca0fb09833",
+     "title": "Euro-area governments set to break borrowing record in 2027",
+     "summary": "Euro-area governments are expected to borrow a record amount in 2027, with France and Germany nearly level."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGhCeUQ0aE90enBIcjFNNXlYTzd3THdwTW1GalgwZ2x0Tzl6U3lWRmp3dm9DSWxCek1YUjJ0cVYtaXkzVjJJTHhQUG9HeGxuMnNoTHZmUzVxeV81SjczeW1Oam15eXpVa2lKR3JKRVIwVTNicEFLWG85RklqaWZ6ZmpkTk1mZkFtQlFaN3Y0N0RFZFFrVkozVVB0b3JkNE9YbEczNThtZ1NCM3dla244?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-11-29T13:00:00+00:00",
-     "new": true,
-     "key": "cc1857e375052b87",
-     "title": "Emerging-market bonds hold up as AI trade weakens",
-     "summary": "Emerging-market bonds proved resilient as the AI trade faltered."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-11-29T22:00:05+00:00",
-     "new": true,
-     "key": "6fe4b9e8fad45ecd",
-     "title": "Amazon targets Nvidia with its own AI-chip business",
-     "summary": "Amazon is seeking to expand its AI-chip business and compete with Nvidia."
-    },
-    {
-     "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+     "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
      "source": "FT",
      "feed_name": "FT",
      "via": null,
-     "published": "2026-11-29T23:21:45+00:00",
+     "published": "2026-11-30T04:58:39+00:00",
      "new": true,
-     "key": "6129b5796532c412",
-     "title": "Spain’s far right wins chance to join government as Sánchez is defeated",
-     "summary": "The conservative People’s Party and Vox secured a parliamentary majority, ending eight years of Socialist rule."
+     "key": "27876bbcf1c8941f",
+     "title": "Tech stocks climb as South Korea prepares $15bn backstop",
+     "summary": "Tech stocks gained as South Korea prepared a $15bn stabilization fund and AI-trade optimism returned."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRWJqOU9mblV5c3ZRQkRoVk1NNjdmVDBEVUkxWnhNc1FZX3NROXlYQzg4Szd1Vi13bzhnZ0VUSjVKNjNweEFvbzlrall0MkNoay1fMlowMDJmcU1MUVdyMGFWVkJwVEhLdUEwRHVEMGFELWZ6bXpDWEpIZnBteGlrNjNuVjhveThYeWk0aV91SGp4Wm0tUWVhd3N4QUg4cl9yczBpM0tfN2FvaVUyMGR6cU5pUzR2QQ?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
      "via": "Google News",
-     "published": "2026-11-29T13:22:12+00:00",
+     "published": "2026-11-30T01:43:00+00:00",
      "new": true,
-     "key": "82076f2f42df8633",
-     "title": "Louis Vuitton plans China leadership change after sales plunge",
-     "summary": "Louis Vuitton is reportedly planning a change in its China leadership after a sales decline."
+     "key": "ee6eeb551f2d38ea",
+     "title": "Oil heads for first monthly loss in five months",
+     "summary": "Oil is on course for its first monthly decline in five months as Middle East exports increase."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU5fM1QtNjJheGFlakk3SkhaRTVmSldNcGJsNWRvSWtkcWgwUEVpbWtFQ0FlNGRvRXRZSDN0cVh6SHl4RkVZQTVqTXJCVUlmUkN0NkJCcE5RMDJYb0lPZ1VIN2lQTmU4Ujc0d1lMTzBwME9FdC1hSTc1Z1B4RmRTSUVrVllub3dNUUVRQmJGa2xTeVRpRld4TnBoNVhFTmNSSlg1Sy0yTnRJTkppeHBRRw?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-11-29T23:53:01+00:00",
+     "new": true,
+     "key": "52fd7819f1f67af1",
+     "title": "BOJ likely to raise rates in December, former deputy governor says",
+     "summary": "A former BOJ deputy governor said the central bank is likely to raise rates in December and could reach 2.25% next year."
+    },
+    {
+     "url": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-11-30T05:00:08+00:00",
+     "new": true,
+     "key": "cbdb3d49884c9bc5",
+     "title": "Energy sector faces $675bn resilience bill",
+     "summary": "Pipelines, emergency reserves and shipping fleets could require $675bn in investment to reduce disruption risks."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGZ0WnJDTVhCb2hmcXJneXRsd21mbzNNWE5uUDJHWGRDVzBKLWl1WjY1ZURXb2VaVl9CVUZSb3NwNlc0YnZ4djk4MUtxdDVKdDlqUWVhWWlUTEpxc0sxT251VDZYd1Y1dnN5dEc5T1FteWlsMFlFMDdIRkVWeEkwYjdBUXpERy1GN3R3VVN5UjBCV0w3c2JOUm5fY1NFMzhaQjYwTzJNVjQxR3RpQ3BYdFNudlNVNmxmTWNwR1JfMA?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-11-30T02:22:00+00:00",
+     "new": true,
+     "key": "2c69ed29e4ed646e",
+     "title": "Australian central banker warns of rising financial-system risks from AI",
+     "summary": "An Australian central banker said AI is creating rising risks for the financial system."
+    },
+    {
+     "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-11-30T05:00:18+00:00",
+     "new": true,
+     "key": "7ee7bc4ce49a215e",
+     "title": "European petrol prices near Iran war lows",
+     "summary": "European petrol prices are nearing lows seen during the Iran war as refiners increase production."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdkFFVmN6WDhZczRERmlRNHdLRWFmXy1IMjUzUFhOWWRBSXUwTmNmUUxZdUpRNjIzZGVMWmpoamdIMWdXSzRuTDRhT0NQNXdHSUxwejBQa3BSdFQwRjc2M2kxQU9YaWdtTGkyc0VaZTdHVWJxWWtzS2pqRW81TmxGMFNyTlc?oc=5",
+     "source": "Financial Times",
+     "feed_name": "FT (via Google News)",
+     "via": "Google News",
+     "published": "2026-11-29T20:53:43+00:00",
+     "new": true,
+     "key": "4ec68688b72b7361",
+     "title": "Spain’s far right wins chance to govern",
+     "summary": "Spain’s far right won an opportunity to govern after Pedro Sánchez was defeated."
     }
    ],
    "reviewed_count": 35,
-   "state": "healthy",
-   "source_checked_at": "2026-11-29T23:47:05.787880+00:00",
-   "input_fingerprint": "sha256:18bb4f1928b4b98b7f7012c735c60240f08271949abd7a634b015056a639487b",
-   "last_success_at": "2026-11-29T23:47:05.787880+00:00",
+   "state": "degraded",
+   "source_checked_at": "2026-11-30T06:01:22.192371+00:00",
+   "input_fingerprint": "sha256:31a6b87f6915e88bc0008d80ae5a60c4d9ff22d6e725a38932e2bb629cbfb4f7",
+   "last_success_at": "2026-11-30T06:01:22.192371+00:00",
+   "error": "Source check failed: Bloomberg (via Google News)",
    "tickers": [
     {
      "symbol": "ZURN.SW",
@@ -1221,10 +1274,10 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 59837.88,
-     "change_pct": 0.87,
+     "price": 60021.02,
+     "change_pct": 1.18,
      "currency": "USD",
-     "as_of": "2026-11-29T00:00:00+00:00",
+     "as_of": "2026-11-30T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
@@ -1232,17 +1285,17 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1651.29,
-     "change_pct": 0.32,
+     "price": 1672.55,
+     "change_pct": 1.61,
      "currency": "USD",
-     "as_of": "2026-11-29T00:00:00+00:00",
+     "as_of": "2026-11-30T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 91,
-   "new_count": 5
+   "candidate_count": 78,
+   "new_count": 8
   },
   "media": {
    "briefing": "",
@@ -1254,7 +1307,7 @@
      "kind": "video",
      "published": "2026-11-29T22:06:17+00:00",
      "duration_s": null,
-     "new": true,
+     "new": false,
      "key": "87f3c2bdc9fdccb6"
     },
     {
@@ -1264,7 +1317,7 @@
      "kind": "video",
      "published": "2026-11-29T20:00:06+00:00",
      "duration_s": null,
-     "new": true,
+     "new": false,
      "key": "9f62271c3bfc3192"
     },
     {
@@ -1330,10 +1383,10 @@
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-11-29T23:47:05.787880+00:00",
+   "source_checked_at": "2026-11-30T06:01:22.192371+00:00",
    "candidate_count": 8,
-   "new_count": 2
+   "new_count": 0
   }
  },
- "scheduled_slot": "2026-11-29T18:00:00Z"
+ "scheduled_slot": "2026-11-30T06:00:00.000Z"
 }
