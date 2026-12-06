@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261206T061622834033Z",
- "generated_at": "2026-12-06T06:16:22.834033+00:00",
- "generated_local": "Sun 06 Dec 2026, 07:16",
- "source_checked_at": "2026-12-06T06:16:22.834033+00:00",
+ "edition_id": "ed-20261206T120120616403Z",
+ "generated_at": "2026-12-06T12:01:20.616403+00:00",
+ "generated_local": "Sun 06 Dec 2026, 13:01",
+ "source_checked_at": "2026-12-06T12:01:20.616403+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-12-06T06:16:22.834033+00:00"
+  "run-2026-12-06T12:01:20.616403+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-12-06T06:16:22.834033+00:00"
+  "completed_at": "2026-12-06T12:01:20.616403+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -33,10 +33,10 @@
    "name": "BBC World",
    "section": "news",
    "status": "ok",
-   "item_count": 24,
+   "item_count": 25,
    "reason": null,
    "failure": null,
-   "parsed_count": 24,
+   "parsed_count": 25,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -44,14 +44,19 @@
   {
    "name": "Reuters (via Google News)",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "The Guardian World",
@@ -133,14 +138,19 @@
   {
    "name": "Topic: AI",
    "section": "news",
-   "status": "ok",
-   "item_count": 102,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 102,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Topic: insurance industry",
@@ -181,18 +191,6 @@
   {
    "name": "Topic: European Central Bank",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
-   "dropped_future": 0,
-   "dropped_freshness": 0,
-   "cache": "refreshed"
-  },
-  {
-   "name": "Topic: Milano",
-   "section": "news",
    "status": "unavailable",
    "item_count": 0,
    "reason": "HTTP 429",
@@ -208,13 +206,25 @@
    }
   },
   {
+   "name": "Topic: Milano",
+   "section": "news",
+   "status": "ok",
+   "item_count": 111,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 111,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
    "name": "Team: PSG",
    "section": "sport",
    "status": "ok",
-   "item_count": 106,
+   "item_count": 107,
    "reason": null,
    "failure": null,
-   "parsed_count": 106,
+   "parsed_count": 107,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -223,10 +233,10 @@
    "name": "Team: équipe de France football",
    "section": "sport",
    "status": "ok",
-   "item_count": 102,
+   "item_count": 104,
    "reason": null,
    "failure": null,
-   "parsed_count": 102,
+   "parsed_count": 104,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -247,10 +257,10 @@
    "name": "Team: Champions League",
    "section": "sport",
    "status": "ok",
-   "item_count": 104,
+   "item_count": 105,
    "reason": null,
    "failure": null,
-   "parsed_count": 104,
+   "parsed_count": 105,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -450,19 +460,14 @@
   {
    "name": "FT (via Google News)",
    "section": "finance",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "Reuters Business (via Google News)",
@@ -479,14 +484,19 @@
   {
    "name": "Bloomberg (via Google News)",
    "section": "finance",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "CNBC Markets",
@@ -699,9 +709,9 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.002073,
-  "est_month_usd": 0.19,
-  "forecast_month_usd": 0.19,
+  "est_cost_usd": 0.002251,
+  "est_month_usd": 0.2,
+  "forecast_month_usd": 0.2,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
   "sections": [
    {
@@ -709,60 +719,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4672,
+    "latency_ms": 5078,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0c2ff6420e202817016b14fdc415a887d081c5a0f2365fa4fe"
+     "resp_02ab7345c067e996016b154e994bac87d183fbf2143ea261bb"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3238,
-    "output_tokens": 508,
-    "reasoning_tokens": 192
+    "cache_write_tokens": 3621,
+    "output_tokens": 549,
+    "reasoning_tokens": 157
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5425,
+    "latency_ms": 4360,
     "unknown": false,
     "provider_request_ids": [
-     "resp_05fae798e4907bbc016b14fdc8d19c87d28eba3d2af13bc6b9"
+     "resp_0b5b00787b5408f3016b154e9dc8f087d1a0c826c9ed0d63ab"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3592,
-    "output_tokens": 472,
-    "reasoning_tokens": 292
+    "cache_write_tokens": 3613,
+    "output_tokens": 583,
+    "reasoning_tokens": 228
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4948,
+    "latency_ms": 5474,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0dd57bf821298cfa016b14fdcdffac87d09c8c72aee873edaa"
+     "resp_0c0ac9a3cb1b94c9016b154ea21f4c87d1bc929daf9a7e5f0f"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3397,
-    "output_tokens": 608,
-    "reasoning_tokens": 293
+    "cache_write_tokens": 3282,
+    "output_tokens": 740,
+    "reasoning_tokens": 337
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 10227,
-  "output_tokens": 1588,
-  "reasoning_tokens": 777,
+  "cache_write_tokens": 10516,
+  "output_tokens": 1872,
+  "reasoning_tokens": 722,
   "recorded_month_to_date": {
    "month_utc": "2026-12",
-   "recorded_runs": 24,
-   "attempts": 72,
-   "known_cost_usd": 0.052575,
+   "recorded_runs": 25,
+   "attempts": 75,
+   "known_cost_usd": 0.054826,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -771,271 +781,369 @@
   "news": {
    "briefing": [
     {
-     "text": "China’s coast guard used water cannon against a Philippine vessel in the South China Sea, renewing tensions over the disputed waters.",
+     "text": "Mario Draghi blamed European governments’ weakness on inaction, arguing that opposing populist movements exploit fear and hope to reach similar conclusions. [0]",
      "sources": [
       {
-       "key": "0031231806e969d4",
-       "title": "China fires water cannon at Philippine vessel in South China Sea - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
+       "key": "e65421edc277e7e9",
+       "title": "Draghi, 'la debolezza dei governi europei è figlia dell'inazione'",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_063d0530-b7fb-4f01-a855-3b50e03c3ed4.html",
+       "source": "ANSA Top News",
+       "via": null
       }
      ]
     },
     {
-     "text": "The CIA chief says Russia is unlikely to consider a deal to end the war in Ukraine until spring, suggesting no near-term opening for negotiations.",
+     "text": "Ukraine’s president said his forces were holding positions and responding to Russian attacks; UNICEF reported at least 20 children killed or injured in the past week. [22,8]",
      "sources": [
       {
-       "key": "66e69ca71d04a11c",
-       "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
+       "key": "a349afebf716721a",
+       "title": "EN DIRECT, guerre en Ukraine : « Les succès russes n’existent que dans les rapports qui se trouvent sur le bureau de Poutine », déclare Volodymyr Zelensky",
+       "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-les-succes-russes-n-existent-que-dans-les-rapports-qui-se-trouvent-sur-le-bureau-de-poutine-declare-volodymyr-zelensky_6818765_3210.html",
+       "source": "Le Monde",
+       "via": null
+      },
+      {
+       "key": "13f39d5852faffd7",
+       "title": "Unicef Ucraina, almeno 20 bambini uccisi o feriti nell'ultima settimana",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/unicef-ucraina-almeno-20-bambini-uccisi-o-feriti-nellultima-settimana_c4fc9e23-7e8c-4ce2-8f3c-5ce1bd4d35fb.html",
+       "source": "ANSA Top News",
+       "via": null
       }
      ]
     },
     {
-     "text": "Bloomberg reports that police found AI-related data issues at more than 60% of firms inspected in China, highlighting regulatory scrutiny of the sector.",
+     "text": "Israel says a Gaza strike killed Hamas military chief Nafez Sabih; the reported death was also accompanied by five Palestinian deaths. [33]",
      "sources": [
       {
-       "key": "a3bc073ae3bd96aa",
-       "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWphY0JVdVNfWDNTZDJXdnMtRTVWdkM0U3JxTGh3SnUtVXdwRlVua25hNENkR2c0aW1USjFfbzJPREFudGE0XzVQVWNHWTZIMHNLSGpzUGMxQUlkRHVTUEo0b1l6SEpQVjlnbExxWmpIVGZZenRDRllzU1NqZmdmNkl4WWFvUUxpT1EtS1hCOFNKTVJHclBRQ1hTQVJEUlNDbWU0SkpIQUFtRFNHUW5tZmRPYw?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
+       "key": "17ac97c5c4cd682a",
+       "title": "Gaza : un bombardement israélien tue cinq Palestiniens et Nafiz Sobahe, chef militaire du Hamas",
+       "url": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html",
+       "source": "Le Monde",
+       "via": null
       }
      ]
     },
     {
-     "text": "ECB President Christine Lagarde has been chosen to chair the World Economic Forum, adding a major international role alongside her central-bank post.",
+     "text": "Slovenian voters are deciding on a contested reform combining tax relief for high earners with changes to the health sector. [23]",
      "sources": [
       {
-       "key": "25735d5f0ae81852",
-       "title": "ECB chief Christine Lagarde chosen to chair World Economic Forum - Nation Thailand",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUmdOb1Q5VnFSZUE0Y1NlZUdJTGdyeXpwLUVxSGhHd0RZUUFQMi1GV215NmNyWWdndFJSc3N5WEZmbXQzVVdzUWlNYld6LVA4cTVULVk0clEyODdfT09z?oc=5",
-       "source": "Nation Thailand",
-       "via": "Google News"
+       "key": "88334c52aded872e",
+       "title": "En Slovénie, un référendum décisif sur une réforme fiscale et une libéralisation du secteur de la santé",
+       "url": "https://www.lemonde.fr/international/article/2026/12/06/en-slovenie-un-referendum-decisif-sur-une-reforme-fiscale-et-une-liberalisation-du-secteur-de-la-sante_6818796_3210.html",
+       "source": "Le Monde",
+       "via": null
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-06T03:22:53+00:00",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_063d0530-b7fb-4f01-a855-3b50e03c3ed4.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-06T11:40:50+00:00",
      "new": true,
-     "key": "0031231806e969d4",
-     "title": "China fires water cannon at Philippine vessel in South China Sea",
-     "summary": "China used water cannon against a Philippine vessel in the South China Sea."
+     "key": "e65421edc277e7e9",
+     "title": "Draghi: European governments’ weakness stems from inaction",
+     "summary": "Mario Draghi said European governments’ inaction has weakened them and that opposing populists use fear and hope to similar ends."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-06T02:08:10+00:00",
+     "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-les-succes-russes-n-existent-que-dans-les-rapports-qui-se-trouvent-sur-le-bureau-de-poutine-declare-volodymyr-zelensky_6818765_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-06T09:42:46+00:00",
      "new": true,
-     "key": "66e69ca71d04a11c",
-     "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
-     "summary": "The CIA chief said Russia is unlikely to consider a deal to end the war in Ukraine until spring."
+     "key": "a349afebf716721a",
+     "title": "Ukraine war: Zelensky says Ukraine holds its positions",
+     "summary": "Volodymyr Zelensky said Ukraine was holding its front-line positions and responding to Russian attacks."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWphY0JVdVNfWDNTZDJXdnMtRTVWdkM0U3JxTGh3SnUtVXdwRlVua25hNENkR2c0aW1USjFfbzJPREFudGE0XzVQVWNHWTZIMHNLSGpzUGMxQUlkRHVTUEo0b1l6SEpQVjlnbExxWmpIVGZZenRDRllzU1NqZmdmNkl4WWFvUUxpT1EtS1hCOFNKTVJHclBRQ1hTQVJEUlNDbWU0SkpIQUFtRFNHUW5tZmRPYw?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Topic: AI",
-     "via": "Google News",
-     "published": "2026-12-06T05:35:00+00:00",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/unicef-ucraina-almeno-20-bambini-uccisi-o-feriti-nellultima-settimana_c4fc9e23-7e8c-4ce2-8f3c-5ce1bd4d35fb.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-06T11:10:30+00:00",
      "new": true,
-     "key": "a3bc073ae3bd96aa",
-     "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
-     "summary": "Chinese police found AI-related data issues at more than 60% of firms inspected."
+     "key": "13f39d5852faffd7",
+     "title": "At least 20 children killed or injured in Ukraine in past week",
+     "summary": "UNICEF Ukraine said at least 20 children were killed or injured in the past week."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUmdOb1Q5VnFSZUE0Y1NlZUdJTGdyeXpwLUVxSGhHd0RZUUFQMi1GV215NmNyWWdndFJSc3N5WEZmbXQzVVdzUWlNYld6LVA4cTVULVk0clEyODdfT09z?oc=5",
-     "source": "Nation Thailand",
-     "feed_name": "Topic: European Central Bank",
-     "via": "Google News",
-     "published": "2026-12-06T01:54:00+00:00",
+     "url": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-06T07:32:57+00:00",
      "new": true,
-     "key": "25735d5f0ae81852",
-     "title": "ECB chief Christine Lagarde chosen to chair World Economic Forum",
-     "summary": "Christine Lagarde has been chosen to chair the World Economic Forum."
+     "key": "17ac97c5c4cd682a",
+     "title": "Israeli strike kills Hamas military chief, says Israel",
+     "summary": "Israel said a Gaza strike killed Hamas military chief Nafiz Sobahe and five other Palestinians."
+    },
+    {
+     "url": "https://www.lemonde.fr/international/article/2026/12/06/en-slovenie-un-referendum-decisif-sur-une-reforme-fiscale-et-une-liberalisation-du-secteur-de-la-sante_6818796_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-06T09:41:32+00:00",
+     "new": true,
+     "key": "88334c52aded872e",
+     "title": "Slovenia votes on tax and health-sector reform",
+     "summary": "Slovenian voters are deciding on a disputed law offering tax relief to high earners and liberalising parts of the health sector."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-06T06:16:22.834033+00:00",
-   "input_fingerprint": "sha256:77e4b80e528151edd66bdb650190a2f291daeb2948f5403773db38bac51343d9",
-   "last_success_at": "2026-12-06T06:16:22.834033+00:00",
-   "error": "Source check failed: The Guardian World, Topic: Milano",
-   "candidate_count": 221,
-   "new_count": 4
+   "source_checked_at": "2026-12-06T12:01:20.616403+00:00",
+   "input_fingerprint": "sha256:a03dc5506fc8b10bd8178a827b24e8116c3290645b7b1d605d0c6fa07f9df687",
+   "last_success_at": "2026-12-06T12:01:20.616403+00:00",
+   "error": "Source check failed: Reuters (via Google News), The Guardian World, Topic: AI, Topic: European Central Bank",
+   "candidate_count": 108,
+   "new_count": 5
   },
   "sport": {
    "briefing": [
     {
-     "text": "PSG won 2-0 away at Toulouse despite playing the final half-hour with ten men; CulturePSG’s player-by-player review is the strongest recent club coverage here.",
+     "text": "PSG face Aston Villa in the Champions League on Tuesday, then return to Ligue 1; it is their final week of 2026 with both competitions on the schedule.",
      "sources": [
       {
-       "key": "144e13e711799267",
-       "title": "Toulouse/PSG (0-2), les performances individuelles",
-       "url": "https://www.culturepsg.com/news/match/toulouse-psg-0-2-les-performances-individuelles/61783",
+       "key": "30ef7096fa137186",
+       "title": "Aston Villa, confs, derby, voyages, semaine chargée pour le PSG",
+       "url": "https://www.culturepsg.com/news/club/aston-villa-confs-derby-voyages-semaine-chargee-pour-le-psg/61789",
        "source": "CulturePSG",
        "via": null
       }
      ]
     },
     {
-     "text": "The Euro 2028 qualifying draw is approaching, with France set to be placed across two groups under the draw format.",
+     "text": "Aston Villa arrive after escaping a three-goal deficit to draw with the league’s bottom side, a dramatic but unconvincing final tune-up.",
      "sources": [
       {
-       "key": "ffc576f6ca9cf693",
-       "title": "Équipe de France : pourquoi les Bleus seront placés dans deux groupes lors du tirage au sort des éliminatoires de l'Euro 2028 - Foot National",
-       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUTA3VWVuellzRTl3eGlEUEZRUG41dmIzOTM3WG4xYzZzSnF6NEZMbk5kY0FXRkstbHYtc2NsLUFjd1NrVHlwbVlENUZkZWVGb3FhOGJEMU5IckpEWDhqaUg5eW1pa282bkI1dEdQeGR6ZTEtWDZvSXZISE5HcExmbXVpZW9fdkpiS1BBSjhIaXhmbkRtYklGbGZrZ1k0VHo1UkxPdDhqMFlBeURTeXpnMmR1Z2I0d1pwc3kydE5QMGUwUVRrdFJOQndiNE9UcVJac2xmb3VHbW1wYzZyby1UY05lQy0zWlNmdGpOcGJ0N3BNa0dTbVJqdTZ3Tk5KaGxlZjlfT0lNNA?oc=5",
-       "source": "Foot National",
-       "via": "Google News"
+       "key": "8815ee166c6bf332",
+       "title": "Aston Villa miraculé avant d'accueillir le PSG",
+       "url": "https://www.culturepsg.com/news/europe/aston-villa-miracule-avant-d-accueillir-le-psg/61787",
+       "source": "CulturePSG",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "UEFA appointed Spanish referee Alejandro Hernández Hernández for Aston Villa–PSG; CulturePSG notes he has limited experience and has officiated Paris only once.",
+     "sources": [
+      {
+       "key": "ed535d1ed0803bbe",
+       "title": "Arbitre peu référencé pour Aston Villa/PSG",
+       "url": "https://www.culturepsg.com/news/discipline/arbitre-peu-reference-pour-aston-villa-psg/61790",
+       "source": "CulturePSG",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "PSG’s U19s made it two consecutive wins away at Dunkerque, with a brace from Mathis Boly.",
+     "sources": [
+      {
+       "key": "361a935f3b485822",
+       "title": "Toujours avec Boly, les U19 enchaînent à Dunkerque",
+       "url": "https://www.culturepsg.com/news/formation/toujours-avec-boly-les-u19-enchainent-a-dunkerque/61791",
+       "source": "CulturePSG",
+       "via": null
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.culturepsg.com/news/match/toulouse-psg-0-2-les-performances-individuelles/61783",
+     "url": "https://www.culturepsg.com/news/club/aston-villa-confs-derby-voyages-semaine-chargee-pour-le-psg/61789",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-05T00:56:03+00:00",
-     "new": false,
-     "key": "144e13e711799267",
-     "title": "Toulouse 0-2 PSG: Individual performances",
-     "summary": "PSG beat Toulouse 2-0 despite finishing the match with ten men."
+     "published": "2026-12-06T09:57:00+00:00",
+     "new": true,
+     "key": "30ef7096fa137186",
+     "title": "PSG face a packed week with Aston Villa and Ligue 1",
+     "summary": "PSG have a Champions League match against Aston Villa and a Ligue 1 fixture in their final busy week of 2026."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUTA3VWVuellzRTl3eGlEUEZRUG41dmIzOTM3WG4xYzZzSnF6NEZMbk5kY0FXRkstbHYtc2NsLUFjd1NrVHlwbVlENUZkZWVGb3FhOGJEMU5IckpEWDhqaUg5eW1pa282bkI1dEdQeGR6ZTEtWDZvSXZISE5HcExmbXVpZW9fdkpiS1BBSjhIaXhmbkRtYklGbGZrZ1k0VHo1UkxPdDhqMFlBeURTeXpnMmR1Z2I0d1pwc3kydE5QMGUwUVRrdFJOQndiNE9UcVJac2xmb3VHbW1wYzZyby1UY05lQy0zWlNmdGpOcGJ0N3BNa0dTbVJqdTZ3Tk5KaGxlZjlfT0lNNA?oc=5",
-     "source": "Foot National",
-     "feed_name": "Team: équipe de France football",
-     "via": "Google News",
-     "published": "2026-12-06T06:00:00+00:00",
+     "url": "https://www.culturepsg.com/news/discipline/arbitre-peu-reference-pour-aston-villa-psg/61790",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-06T09:38:00+00:00",
      "new": true,
-     "key": "ffc576f6ca9cf693",
-     "title": "Why France will be placed in two groups in the Euro 2028 qualifying draw",
-     "summary": "The article explains why France will be placed in two groups at the Euro 2028 qualifying draw."
+     "key": "ed535d1ed0803bbe",
+     "title": "A relatively inexperienced referee appointed for Aston Villa–PSG",
+     "summary": "UEFA appointed Spanish referee Alejandro Hernández Hernández, whom CulturePSG describes as relatively inexperienced, for the match."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/europe/aston-villa-miracule-avant-d-accueillir-le-psg/61787",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-05T18:17:41+00:00",
+     "new": false,
+     "key": "8815ee166c6bf332",
+     "title": "Aston Villa escape after trailing by three goals",
+     "summary": "Aston Villa came from three goals down against the league’s bottom side to salvage a draw before hosting PSG."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/formation/toujours-avec-boly-les-u19-enchainent-a-dunkerque/61791",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-06T09:51:18+00:00",
+     "new": true,
+     "key": "361a935f3b485822",
+     "title": "PSG U19s win again at Dunkerque",
+     "summary": "PSG’s U19s recorded a second consecutive victory away at Dunkerque, with Mathis Boly scoring twice."
     }
    ],
    "reviewed_count": 35,
    "state": "healthy",
-   "source_checked_at": "2026-12-06T06:16:22.834033+00:00",
-   "input_fingerprint": "sha256:95a0ca828b135c6cd304bfb5954108628b56e1f50bcf65c5720960f74c93a1d9",
-   "last_success_at": "2026-12-06T06:16:22.834033+00:00",
-   "candidate_count": 272,
-   "new_count": 1
+   "source_checked_at": "2026-12-06T12:01:20.616403+00:00",
+   "input_fingerprint": "sha256:496c4b7e1188de722d372ac6fc829c90529d30a64555979ce266aa2d65328ba3",
+   "last_success_at": "2026-12-06T12:01:20.616403+00:00",
+   "candidate_count": 254,
+   "new_count": 3
   },
   "finance": {
    "briefing": [
     {
-     "text": "Bitcoin’s selloff has been linked to fears about future quantum threats to cryptography; it rebounded after OpenAI and Anthropic researchers downplayed the immediate encryption risk. The move is relevant to crypto exposure, though the candidate reports offer no broader market context.",
+     "text": "The Iran conflict faces a US political constraint: lawmakers in the new Congress could force a withdrawal by blocking funding.",
      "sources": [
       {
-       "key": "3fea09f015696301",
-       "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-       "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-       "source": "CoinDesk",
+       "key": "57c35f8cde831a13",
+       "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+       "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+       "source": "FT",
        "via": null
       }
      ]
     },
     {
-     "text": "Chinese fund managers are shifting attention beyond AI after a painful reversal, a sign of changing positioning in a major equity market.",
+     "text": "The dollar’s yield advantage has helped it fend off bearish pressure, according to the Financial Times.",
      "sources": [
       {
-       "key": "49d71fdfbd75794b",
-       "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzd1TGdqUlNvSVN3ZlRHay1ZUE5IbWNnX25SUTlPWmxSUUdmUVJ5bWVYMG9ZczBHQVNlV2lReVVFbDAtMlhmcHpZRjFnb2d0QmVHWWxCVEtKSFpOQlgxcV9vcGtMS3NIZ29NXzJQVkNRRHM1VHJJTGx2T3M2TlV0dGtra0VXaDF0aHBfS1lVMm44SXVrZGpteklJcDYyS3NhWW4wS0pxWmhUMHN1NHdpOHh1WUdoZw?oc=5",
-       "source": "Bloomberg.com",
+       "key": "0a67a6d413e2c56e",
+       "title": "How the US dollar’s ‘yield supremacy’ shook off the bears - Financial Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWVVhdmZOdkhZblBEVE9TX1NZbm1teV9YbGthaGFvazRWcmNHcVdTUzBsdjRxRmJlSzBqMkVpSVR2T2pfTTA2d004S0ZpanNhbnJqcnAtekVXaDR0ZG5PeHB1cC1IdXh0cE1XaTdsSDkzdU5yUnM5MmRuYng2ZGprSThMNHg?oc=5",
+       "source": "Financial Times",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Mercedes reached a labour deal that takes German site closures off the table, easing one source of uncertainty around its domestic operations.",
+     "text": "Chipmakers are seeking to reduce their dependence on Nvidia, a potential shift in the AI supply chain.",
      "sources": [
       {
-       "key": "85af3a8dd8134e58",
-       "title": "Mercedes reaches labour deal, taking German site closures off the table - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5",
-       "source": "Reuters",
+       "key": "6c8ffbdbb0cc3df7",
+       "title": "Chipmakers seek to reduce dependence on Nvidia - Financial Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2V0elZUaXRBcVdjdzlJd2x3a2JrT3BNemUzT2VkQ1ZPNDgzRHhLczlJSGlKclhaNjYwV3l3NnRyOUxiLTNnaWVMdGRLdVJnVUdWdjdqZzdNQUFJbUFQdDh2dC1XMEpiNFR5Vmtvcmt2aHJzQlYxLUVkd0hKbVB3TjJMQjU?oc=5",
+       "source": "Financial Times",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Singapore is pursuing energy-security deals as Middle East conflict raises concerns about fuel supply chains.",
+     "text": "EQT’s chief executive says permitting reforms could unleash a US pipeline-building wave to meet rising gas demand; the offshore-wind block was a catalyst for a permitting deal.",
      "sources": [
       {
-       "key": "27c867a76626bd3f",
-       "title": "Singapore on the hunt for energy security deals",
-       "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+       "key": "50882eb31eadde32",
+       "title": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+       "url": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1",
        "source": "FT Markets",
        "via": null
+      }
+     ]
+    },
+    {
+     "text": "Marine Le Pen is due to meet Giorgia Meloni in a surprise rapprochement, bringing a notable France–Italy political development into focus.",
+     "sources": [
+      {
+       "key": "dfc72e5f33385f9b",
+       "title": "Le Pen to meet Meloni in surprise rapprochement - Financial Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1RxWTc4SGJyTXZQVi1ocGp2LXZTMUIyM19LTnV2dVlfcmQ5MzlyMDVtLWI3X2dPZnFFc1JSM25qdFRTTlgyc3kwVGE3R1RMZ3RSVlk4emg2SW9PRC1TWS14WlVzc1I2OVdWV1hOWnNzaG9yNzE5ZC1wVG9MMWd6QUtMNzU?oc=5",
+       "source": "Financial Times",
+       "via": "Google News"
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-     "source": "CoinDesk",
-     "feed_name": "CoinDesk",
+     "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
      "via": null,
-     "published": "2026-12-05T17:56:00+00:00",
+     "published": "2026-12-06T11:12:24+00:00",
      "new": true,
-     "key": "3fea09f015696301",
-     "title": "Bitcoin rebounds as OpenAI and Anthropic downplay encryption threat",
-     "summary": "Bitcoin rebounded after researchers from OpenAI and Anthropic downplayed the immediate threat to internet encryption."
+     "key": "57c35f8cde831a13",
+     "title": "Trump faces a funding fight over Iran",
+     "summary": "Lawmakers in the new Congress could force a US withdrawal from Iran by blocking funds."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzd1TGdqUlNvSVN3ZlRHay1ZUE5IbWNnX25SUTlPWmxSUUdmUVJ5bWVYMG9ZczBHQVNlV2lReVVFbDAtMlhmcHpZRjFnb2d0QmVHWWxCVEtKSFpOQlgxcV9vcGtMS3NIZ29NXzJQVkNRRHM1VHJJTGx2T3M2TlV0dGtra0VXaDF0aHBfS1lVMm44SXVrZGpteklJcDYyS3NhWW4wS0pxWmhUMHN1NHdpOHh1WUdoZw?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWVVhdmZOdkhZblBEVE9TX1NZbm1teV9YbGthaGFvazRWcmNHcVdTUzBsdjRxRmJlSzBqMkVpSVR2T2pfTTA2d004S0ZpanNhbnJqcnAtekVXaDR0ZG5PeHB1cC1IdXh0cE1XaTdsSDkzdU5yUnM5MmRuYng2ZGprSThMNHg?oc=5",
+     "source": "Financial Times",
+     "feed_name": "FT (via Google News)",
      "via": "Google News",
-     "published": "2026-12-06T00:00:00+00:00",
+     "published": "2026-12-06T09:15:46+00:00",
      "new": true,
-     "key": "49d71fdfbd75794b",
-     "title": "China’s top fund managers pivot beyond AI after reversal",
-     "summary": "Chinese fund managers are shifting their focus beyond AI after a painful reversal."
+     "key": "0a67a6d413e2c56e",
+     "title": "The dollar’s yield advantage shakes off the bears",
+     "summary": "The Financial Times reports that the dollar’s yield advantage has helped it withstand bearish pressure."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters Business (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2V0elZUaXRBcVdjdzlJd2x3a2JrT3BNemUzT2VkQ1ZPNDgzRHhLczlJSGlKclhaNjYwV3l3NnRyOUxiLTNnaWVMdGRLdVJnVUdWdjdqZzdNQUFJbUFQdDh2dC1XMEpiNFR5Vmtvcmt2aHJzQlYxLUVkd0hKbVB3TjJMQjU?oc=5",
+     "source": "Financial Times",
+     "feed_name": "FT (via Google News)",
      "via": "Google News",
-     "published": "2026-12-05T17:14:12+00:00",
+     "published": "2026-12-06T11:37:30+00:00",
      "new": true,
-     "key": "85af3a8dd8134e58",
-     "title": "Mercedes labour deal takes German site closures off the table",
-     "summary": "Mercedes reached a labour deal that removes German site closures from consideration."
+     "key": "6c8ffbdbb0cc3df7",
+     "title": "Chipmakers seek to reduce dependence on Nvidia",
+     "summary": "Chipmakers are seeking to reduce their dependence on Nvidia."
     },
     {
-     "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+     "url": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1",
      "source": "FT Markets",
      "feed_name": "FT Markets",
      "via": null,
-     "published": "2026-12-06T03:55:19+00:00",
+     "published": "2026-12-06T11:00:07+00:00",
      "new": true,
-     "key": "27c867a76626bd3f",
-     "title": "Singapore seeks energy-security deals amid Middle East conflict",
-     "summary": "Singapore is seeking energy supply-chain deals as conflict in the Middle East raises security concerns."
+     "key": "50882eb31eadde32",
+     "title": "US gas reforms could spark a pipeline-building wave",
+     "summary": "EQT’s chief executive says permitting reforms could spur pipelines to meet rising demand, with the offshore-wind block catalysing a permitting deal."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1RxWTc4SGJyTXZQVi1ocGp2LXZTMUIyM19LTnV2dVlfcmQ5MzlyMDVtLWI3X2dPZnFFc1JSM25qdFRTTlgyc3kwVGE3R1RMZ3RSVlk4emg2SW9PRC1TWS14WlVzc1I2OVdWV1hOWnNzaG9yNzE5ZC1wVG9MMWd6QUtMNzU?oc=5",
+     "source": "Financial Times",
+     "feed_name": "FT (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-06T05:02:49+00:00",
+     "new": true,
+     "key": "dfc72e5f33385f9b",
+     "title": "Le Pen to meet Meloni in surprise rapprochement",
+     "summary": "Marine Le Pen is set to meet Italian prime minister Giorgia Meloni."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTlh6LUl5cmxkNk05N3hTQkpDaWwycWY4NlFta3RRb3JueV9qZ3B1NGVBcGVnUHpsRmZmWjM3anFWdkJ1QXFBWmJYeFZaUXZWN0dhV1p0RWpUY01jTGt4MlJVZ3JEZUFDVWJQb3lXX1NacWpLVVM1b3hLbXJ3TFR6SHQ1aDU?oc=5",
+     "source": "Financial Times",
+     "feed_name": "FT (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-06T05:02:49+00:00",
+     "new": true,
+     "key": "e5ca63b8075d075c",
+     "title": "China’s EV rise puts pressure on Germany’s unions",
+     "summary": "China’s success in electric vehicles is putting pressure on Germany’s once-powerful unions."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-06T06:16:22.834033+00:00",
-   "input_fingerprint": "sha256:8336a8c21d84ed42a3a1ed306ba5b6040c5addc1163f65f4257c32d11b5df1de",
-   "last_success_at": "2026-12-06T06:16:22.834033+00:00",
-   "error": "Source check failed: FT (via Google News)",
+   "source_checked_at": "2026-12-06T12:01:20.616403+00:00",
+   "input_fingerprint": "sha256:1ec0f9712bd7a1a11cf93c40f41b367a238a2a07b50628941bbbfac0f0eec1d1",
+   "last_success_at": "2026-12-06T12:01:20.616403+00:00",
+   "error": "Source check failed: Bloomberg (via Google News)",
    "tickers": [
     {
      "symbol": "ZURN.SW",
@@ -1128,8 +1236,8 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 43915.6,
-     "change_pct": -3.18,
+     "price": 44916.96,
+     "change_pct": 4.41,
      "currency": "USD",
      "as_of": "2026-12-06T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1139,8 +1247,8 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1387.23,
-     "change_pct": -1.78,
+     "price": 1403.61,
+     "change_pct": 5.7,
      "currency": "USD",
      "as_of": "2026-12-06T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1148,8 +1256,8 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 119,
-   "new_count": 4
+   "candidate_count": 112,
+   "new_count": 6
   },
   "media": {
    "briefing": "",
@@ -1197,10 +1305,10 @@
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-12-06T06:16:22.834033+00:00",
+   "source_checked_at": "2026-12-06T12:01:20.616403+00:00",
    "candidate_count": 4,
    "new_count": 0
   }
  },
- "scheduled_slot": "2026-12-06T06:00:00.000Z"
+ "scheduled_slot": "2026-12-06T12:00:00.000Z"
 }
