@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261206T060124580803Z",
- "generated_at": "2026-12-06T06:01:24.580803+00:00",
- "generated_local": "Sun 06 Dec 2026, 07:01",
- "source_checked_at": "2026-12-06T06:01:24.580803+00:00",
+ "edition_id": "ed-20261206T061622834033Z",
+ "generated_at": "2026-12-06T06:16:22.834033+00:00",
+ "generated_local": "Sun 06 Dec 2026, 07:16",
+ "source_checked_at": "2026-12-06T06:16:22.834033+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-12-06T06:01:24.580803+00:00"
+  "run-2026-12-06T06:16:22.834033+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-12-06T06:01:24.580803+00:00"
+  "completed_at": "2026-12-06T06:16:22.834033+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -44,19 +44,14 @@
   {
    "name": "Reuters (via Google News)",
    "section": "news",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "The Guardian World",
@@ -186,6 +181,18 @@
   {
    "name": "Topic: European Central Bank",
    "section": "news",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: Milano",
+   "section": "news",
    "status": "unavailable",
    "item_count": 0,
    "reason": "HTTP 429",
@@ -199,18 +206,6 @@
     "content_type": "text/html; charset=UTF-8",
     "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
    }
-  },
-  {
-   "name": "Topic: Milano",
-   "section": "news",
-   "status": "ok",
-   "item_count": 109,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 109,
-   "dropped_future": 0,
-   "dropped_freshness": 0,
-   "cache": "refreshed"
   },
   {
    "name": "Team: PSG",
@@ -252,10 +247,10 @@
    "name": "Team: Champions League",
    "section": "sport",
    "status": "ok",
-   "item_count": 103,
+   "item_count": 104,
    "reason": null,
    "failure": null,
-   "parsed_count": 103,
+   "parsed_count": 104,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -455,14 +450,19 @@
   {
    "name": "FT (via Google News)",
    "section": "finance",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Reuters Business (via Google News)",
@@ -699,7 +699,7 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.002109,
+  "est_cost_usd": 0.002073,
   "est_month_usd": 0.19,
   "forecast_month_usd": 0.19,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
@@ -709,60 +709,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 3335,
+    "latency_ms": 4672,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0c6c514758ddc64a016b14fa3c6af487d08728e829b912b7b6"
+     "resp_0c2ff6420e202817016b14fdc415a887d081c5a0f2365fa4fe"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3371,
-    "output_tokens": 324,
-    "reasoning_tokens": 0
+    "cache_write_tokens": 3238,
+    "output_tokens": 508,
+    "reasoning_tokens": 192
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5071,
+    "latency_ms": 5425,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0b46c837bff4ca23016b14fa3f226487d0a40cf83dc97e74ad"
+     "resp_05fae798e4907bbc016b14fdc8d19c87d28eba3d2af13bc6b9"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3547,
-    "output_tokens": 571,
-    "reasoning_tokens": 324
+    "cache_write_tokens": 3592,
+    "output_tokens": 472,
+    "reasoning_tokens": 292
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4822,
+    "latency_ms": 4948,
     "unknown": false,
     "provider_request_ids": [
-     "resp_05cfd6b8fa332611016b14fa44243487d09dace06081c30f4a"
+     "resp_0dd57bf821298cfa016b14fdcdffac87d09c8c72aee873edaa"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3353,
-    "output_tokens": 754,
-    "reasoning_tokens": 263
+    "cache_write_tokens": 3397,
+    "output_tokens": 608,
+    "reasoning_tokens": 293
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 10271,
-  "output_tokens": 1649,
-  "reasoning_tokens": 587,
+  "cache_write_tokens": 10227,
+  "output_tokens": 1588,
+  "reasoning_tokens": 777,
   "recorded_month_to_date": {
    "month_utc": "2026-12",
-   "recorded_runs": 23,
-   "attempts": 69,
-   "known_cost_usd": 0.050502,
+   "recorded_runs": 24,
+   "attempts": 72,
+   "known_cost_usd": 0.052575,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -771,113 +771,113 @@
   "news": {
    "briefing": [
     {
-     "text": "Ukraine’s war risks wider NATO involvement: the UK is considering backing Poland’s call for NATO to intercept Russian missiles and drones over Ukraine, following a serious incident.",
+     "text": "China’s coast guard used water cannon against a Philippine vessel in the South China Sea, renewing tensions over the disputed waters.",
      "sources": [
       {
-       "key": "965b4f361836e04e",
-       "title": "EN DIRECT, guerre en Ukraine : le Royaume-Uni envisage de soutenir l’appel de la Pologne pour que l’OTAN abatte les missiles et drones russes au-dessus de l’Ukraine",
-       "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-royaume-uni-envisage-de-soutenir-l-appel-de-la-pologne-a-abattre-les-missiles-et-drones-russes-au-dessus-de-l-ukraine_6818765_3210.html",
-       "source": "Le Monde",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "The UK’s MI6 chief warned that AI could create catastrophic risks and disrupt cyber security, while saying conflict with Russia is not inevitable.",
-     "sources": [
-      {
-       "key": "95abbdca1175419f",
-       "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+       "key": "0031231806e969d4",
+       "title": "China fires water cannon at Philippine vessel in South China Sea - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
        "source": "Reuters",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "A Russian chemical plant in Tver region was reportedly struck by Ukrainian missiles and drones, with at least ten explosions reported.",
+     "text": "The CIA chief says Russia is unlikely to consider a deal to end the war in Ukraine until spring, suggesting no near-term opening for negotiations.",
      "sources": [
       {
-       "key": "7a4a7068045bdc10",
-       "title": "Media, missili e droni ucraini su impianto chimico russo",
-       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/media-missili-e-droni-ucraini-su-impianto-chimico-russo_30266e29-596b-4d19-88a2-c39046a4892f.html",
-       "source": "ANSA Top News",
-       "via": null
+       "key": "66e69ca71d04a11c",
+       "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
       }
      ]
     },
     {
-     "text": "Venezuela’s interim president called for an end to political violence after an attack on opposition leader María Corina Machado’s convoy.",
+     "text": "Bloomberg reports that police found AI-related data issues at more than 60% of firms inspected in China, highlighting regulatory scrutiny of the sector.",
      "sources": [
       {
-       "key": "f10f75b4de6f5a39",
-       "title": "Venezuela : le convoi de l’opposante Maria Corina Machado, qui prône des élections libres, caillassé",
-       "url": "https://www.lemonde.fr/international/article/2026/12/06/venezuela-le-convoi-de-l-opposante-maria-corina-machado-qui-prone-des-elections-libres-caillasse_6818778_3210.html",
-       "source": "Le Monde",
-       "via": null
+       "key": "a3bc073ae3bd96aa",
+       "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected - Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWphY0JVdVNfWDNTZDJXdnMtRTVWdkM0U3JxTGh3SnUtVXdwRlVua25hNENkR2c0aW1USjFfbzJPREFudGE0XzVQVWNHWTZIMHNLSGpzUGMxQUlkRHVTUEo0b1l6SEpQVjlnbExxWmpIVGZZenRDRllzU1NqZmdmNkl4WWFvUUxpT1EtS1hCOFNKTVJHclBRQ1hTQVJEUlNDbWU0SkpIQUFtRFNHUW5tZmRPYw?oc=5",
+       "source": "Bloomberg.com",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "ECB President Christine Lagarde has been chosen to chair the World Economic Forum, adding a major international role alongside her central-bank post.",
+     "sources": [
+      {
+       "key": "25735d5f0ae81852",
+       "title": "ECB chief Christine Lagarde chosen to chair World Economic Forum - Nation Thailand",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUmdOb1Q5VnFSZUE0Y1NlZUdJTGdyeXpwLUVxSGhHd0RZUUFQMi1GV215NmNyWWdndFJSc3N5WEZmbXQzVVdzUWlNYld6LVA4cTVULVk0clEyODdfT09z?oc=5",
+       "source": "Nation Thailand",
+       "via": "Google News"
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-royaume-uni-envisage-de-soutenir-l-appel-de-la-pologne-a-abattre-les-missiles-et-drones-russes-au-dessus-de-l-ukraine_6818765_3210.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
-     "via": null,
-     "published": "2026-12-06T04:15:46+00:00",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-06T03:22:53+00:00",
      "new": true,
-     "key": "965b4f361836e04e",
-     "title": "UK weighs support for NATO interception of Russian missiles over Ukraine",
-     "summary": "The UK is considering backing Poland’s call for NATO to intercept Russian missiles and drones over Ukraine."
+     "key": "0031231806e969d4",
+     "title": "China fires water cannon at Philippine vessel in South China Sea",
+     "summary": "China used water cannon against a Philippine vessel in the South China Sea."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
      "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-06T02:08:10+00:00",
+     "new": true,
+     "key": "66e69ca71d04a11c",
+     "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+     "summary": "The CIA chief said Russia is unlikely to consider a deal to end the war in Ukraine until spring."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWphY0JVdVNfWDNTZDJXdnMtRTVWdkM0U3JxTGh3SnUtVXdwRlVua25hNENkR2c0aW1USjFfbzJPREFudGE0XzVQVWNHWTZIMHNLSGpzUGMxQUlkRHVTUEo0b1l6SEpQVjlnbExxWmpIVGZZenRDRllzU1NqZmdmNkl4WWFvUUxpT1EtS1hCOFNKTVJHclBRQ1hTQVJEUlNDbWU0SkpIQUFtRFNHUW5tZmRPYw?oc=5",
+     "source": "Bloomberg.com",
      "feed_name": "Topic: AI",
      "via": "Google News",
-     "published": "2026-12-06T01:22:17+00:00",
+     "published": "2026-12-06T05:35:00+00:00",
      "new": true,
-     "key": "95abbdca1175419f",
-     "title": "MI6 chief warns of AI risks and cyber disruption",
-     "summary": "The UK intelligence chief warned of catastrophic AI risks and cyber disruption, while saying conflict with Russia is not inevitable."
+     "key": "a3bc073ae3bd96aa",
+     "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
+     "summary": "Chinese police found AI-related data issues at more than 60% of firms inspected."
     },
     {
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/media-missili-e-droni-ucraini-su-impianto-chimico-russo_30266e29-596b-4d19-88a2-c39046a4892f.html",
-     "source": "ANSA Top News",
-     "feed_name": "ANSA Top News",
-     "via": null,
-     "published": "2026-12-06T04:06:39+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUmdOb1Q5VnFSZUE0Y1NlZUdJTGdyeXpwLUVxSGhHd0RZUUFQMi1GV215NmNyWWdndFJSc3N5WEZmbXQzVVdzUWlNYld6LVA4cTVULVk0clEyODdfT09z?oc=5",
+     "source": "Nation Thailand",
+     "feed_name": "Topic: European Central Bank",
+     "via": "Google News",
+     "published": "2026-12-06T01:54:00+00:00",
      "new": true,
-     "key": "7a4a7068045bdc10",
-     "title": "Ukrainian missiles and drones hit Russian chemical plant",
-     "summary": "A Russian chemical plant in the Tver region was targeted, with at least ten explosions reported."
-    },
-    {
-     "url": "https://www.lemonde.fr/international/article/2026/12/06/venezuela-le-convoi-de-l-opposante-maria-corina-machado-qui-prone-des-elections-libres-caillasse_6818778_3210.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
-     "via": null,
-     "published": "2026-12-06T05:20:47+00:00",
-     "new": true,
-     "key": "f10f75b4de6f5a39",
-     "title": "Machado convoy attacked in Venezuela",
-     "summary": "Venezuela’s interim president called for an end to political violence after an attack on opposition leader María Corina Machado’s convoy."
+     "key": "25735d5f0ae81852",
+     "title": "ECB chief Christine Lagarde chosen to chair World Economic Forum",
+     "summary": "Christine Lagarde has been chosen to chair the World Economic Forum."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-06T06:01:24.580803+00:00",
-   "input_fingerprint": "sha256:86df96fe2895e18edaa2455ef4c40da09a4ed4e3321fb28999775600f1b04384",
-   "last_success_at": "2026-12-06T06:01:24.580803+00:00",
-   "error": "Source check failed: Reuters (via Google News), The Guardian World, Topic: European Central Bank",
-   "candidate_count": 187,
+   "source_checked_at": "2026-12-06T06:16:22.834033+00:00",
+   "input_fingerprint": "sha256:77e4b80e528151edd66bdb650190a2f291daeb2948f5403773db38bac51343d9",
+   "last_success_at": "2026-12-06T06:16:22.834033+00:00",
+   "error": "Source check failed: The Guardian World, Topic: Milano",
+   "candidate_count": 221,
    "new_count": 4
   },
   "sport": {
    "briefing": [
     {
-     "text": "PSG won 2-0 away to Toulouse, holding on after going down to ten men; CulturePSG’s player-by-player review covers the performances.",
+     "text": "PSG won 2-0 away at Toulouse despite playing the final half-hour with ten men; CulturePSG’s player-by-player review is the strongest recent club coverage here.",
      "sources": [
       {
        "key": "144e13e711799267",
@@ -889,26 +889,14 @@
      ]
     },
     {
-     "text": "France are among the top-seeded teams for Sunday’s Euro 2028 qualifying draw, which will determine their group opponents.",
+     "text": "The Euro 2028 qualifying draw is approaching, with France set to be placed across two groups under the draw format.",
      "sources": [
       {
-       "key": "77c20fd9abdd1095",
-       "title": "Euro 2028 : les cinq chapeaux pour le tirage au sort des qualifications, la France parmi l’élite européenne - Foot National",
-       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMGtuajhrUXdrZ0FfNlFZbWtxZWdDS2JCZC1IY0k1MU1DTWEtMEx5SDRtUW9tMFIwMHBQdW9FSnFTc3B4bjVKX3dQMy1nUUpiT1dmejlzc0tnVnNzcWdFeXNwWGk1YzM4em84RlBYSEtEYkdZa0JUYXdIN1FaMEgzOEcyRktWdWlodXhxelJKWjJGNFVYczN1TF96S0FqUjVQYl9HTVRIOGRUdW9hTHZFQVRfQzlST3YtM1hjem53azNyaW42TGZaYjNaalJoaHV5U1VaUHFhOENCLWNXQXNaTk53OU5TSFkzdXIxcXVn?oc=5",
+       "key": "ffc576f6ca9cf693",
+       "title": "Équipe de France : pourquoi les Bleus seront placés dans deux groupes lors du tirage au sort des éliminatoires de l'Euro 2028 - Foot National",
+       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUTA3VWVuellzRTl3eGlEUEZRUG41dmIzOTM3WG4xYzZzSnF6NEZMbk5kY0FXRkstbHYtc2NsLUFjd1NrVHlwbVlENUZkZWVGb3FhOGJEMU5IckpEWDhqaUg5eW1pa282bkI1dEdQeGR6ZTEtWDZvSXZISE5HcExmbXVpZW9fdkpiS1BBSjhIaXhmbkRtYklGbGZrZ1k0VHo1UkxPdDhqMFlBeURTeXpnMmR1Z2I0d1pwc3kydE5QMGUwUVRrdFJOQndiNE9UcVJac2xmb3VHbW1wYzZyby1UY05lQy0zWlNmdGpOcGJ0N3BNa0dTbVJqdTZ3Tk5KaGxlZjlfT0lNNA?oc=5",
        "source": "Foot National",
        "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Paris FC drew 0-0 with Le Mans and have now dropped points in successive matches, ahead of next weekend’s derby against PSG.",
-     "sources": [
-      {
-       "key": "e608d72fd60e1be1",
-       "title": "À une semaine du derby contre le PSG, le Paris FC peine à assumer son nouveau statut de dauphin",
-       "url": "https://www.lequipe.fr/Football/Article/A-une-semaine-du-derby-contre-le-psg-le-paris-fc-peine-a-assumer-son-nouveau-statut-de-dauphin/1748789#at_medium=RSS_feeds",
-       "source": "L'Équipe",
-       "via": null
       }
      ]
     }
@@ -922,110 +910,75 @@
      "published": "2026-12-05T00:56:03+00:00",
      "new": false,
      "key": "144e13e711799267",
-     "title": "Toulouse 0-2 PSG: player ratings",
-     "summary": "PSG beat Toulouse 2-0 despite playing the final half-hour with ten men."
+     "title": "Toulouse 0-2 PSG: Individual performances",
+     "summary": "PSG beat Toulouse 2-0 despite finishing the match with ten men."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMGtuajhrUXdrZ0FfNlFZbWtxZWdDS2JCZC1IY0k1MU1DTWEtMEx5SDRtUW9tMFIwMHBQdW9FSnFTc3B4bjVKX3dQMy1nUUpiT1dmejlzc0tnVnNzcWdFeXNwWGk1YzM4em84RlBYSEtEYkdZa0JUYXdIN1FaMEgzOEcyRktWdWlodXhxelJKWjJGNFVYczN1TF96S0FqUjVQYl9HTVRIOGRUdW9hTHZFQVRfQzlST3YtM1hjem53azNyaW42TGZaYjNaalJoaHV5U1VaUHFhOENCLWNXQXNaTk53OU5TSFkzdXIxcXVn?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUTA3VWVuellzRTl3eGlEUEZRUG41dmIzOTM3WG4xYzZzSnF6NEZMbk5kY0FXRkstbHYtc2NsLUFjd1NrVHlwbVlENUZkZWVGb3FhOGJEMU5IckpEWDhqaUg5eW1pa282bkI1dEdQeGR6ZTEtWDZvSXZISE5HcExmbXVpZW9fdkpiS1BBSjhIaXhmbkRtYklGbGZrZ1k0VHo1UkxPdDhqMFlBeURTeXpnMmR1Z2I0d1pwc3kydE5QMGUwUVRrdFJOQndiNE9UcVJac2xmb3VHbW1wYzZyby1UY05lQy0zWlNmdGpOcGJ0N3BNa0dTbVJqdTZ3Tk5KaGxlZjlfT0lNNA?oc=5",
      "source": "Foot National",
      "feed_name": "Team: équipe de France football",
      "via": "Google News",
-     "published": "2026-12-06T05:39:00+00:00",
+     "published": "2026-12-06T06:00:00+00:00",
      "new": true,
-     "key": "77c20fd9abdd1095",
-     "title": "Euro 2028 qualifying draw: France among top seeds",
-     "summary": "France are in the top seeding pot for the Euro 2028 qualifying draw."
-    },
-    {
-     "url": "https://www.lequipe.fr/Football/Article/A-une-semaine-du-derby-contre-le-psg-le-paris-fc-peine-a-assumer-son-nouveau-statut-de-dauphin/1748789#at_medium=RSS_feeds",
-     "source": "L'Équipe",
-     "feed_name": "L'Équipe",
-     "via": null,
-     "published": "2026-12-06T05:05:00+00:00",
-     "new": true,
-     "key": "e608d72fd60e1be1",
-     "title": "Paris FC stumble before the PSG derby",
-     "summary": "Paris FC drew 0-0 with Le Mans and have dropped points in successive matches before their derby against PSG."
+     "key": "ffc576f6ca9cf693",
+     "title": "Why France will be placed in two groups in the Euro 2028 qualifying draw",
+     "summary": "The article explains why France will be placed in two groups at the Euro 2028 qualifying draw."
     }
    ],
    "reviewed_count": 35,
    "state": "healthy",
-   "source_checked_at": "2026-12-06T06:01:24.580803+00:00",
-   "input_fingerprint": "sha256:4c618c7513b553b6555bb06d61ed3e65629f252e122b456991904f57bae94c45",
-   "last_success_at": "2026-12-06T06:01:24.580803+00:00",
-   "candidate_count": 269,
-   "new_count": 2
+   "source_checked_at": "2026-12-06T06:16:22.834033+00:00",
+   "input_fingerprint": "sha256:95a0ca828b135c6cd304bfb5954108628b56e1f50bcf65c5720960f74c93a1d9",
+   "last_success_at": "2026-12-06T06:16:22.834033+00:00",
+   "candidate_count": 272,
+   "new_count": 1
   },
   "finance": {
    "briefing": [
     {
-     "text": "The dollar has rebounded to its strongest level since March 2025 against a basket of peers, after a near-10% rise, highlighting the persistence of its yield advantage.",
+     "text": "Bitcoin’s selloff has been linked to fears about future quantum threats to cryptography; it rebounded after OpenAI and Anthropic researchers downplayed the immediate encryption risk. The move is relevant to crypto exposure, though the candidate reports offer no broader market context.",
      "sources": [
       {
-       "key": "edcea562ffc1570c",
-       "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
-       "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
-       "source": "FT",
+       "key": "3fea09f015696301",
+       "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+       "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+       "source": "CoinDesk",
        "via": null
       }
      ]
     },
     {
-     "text": "NYSE and Nasdaq plan to extend trading hours, a structural market change aimed at serving global investors and potentially reshaping when liquidity is available.",
+     "text": "Chinese fund managers are shifting attention beyond AI after a painful reversal, a sign of changing positioning in a major equity market.",
      "sources": [
       {
-       "key": "1231bac298d94d93",
-       "title": "Wall Street prepares to pull an all-nighter on stock trading",
-       "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
-       "source": "FT",
-       "via": null
+       "key": "49d71fdfbd75794b",
+       "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal - Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzd1TGdqUlNvSVN3ZlRHay1ZUE5IbWNnX25SUTlPWmxSUUdmUVJ5bWVYMG9ZczBHQVNlV2lReVVFbDAtMlhmcHpZRjFnb2d0QmVHWWxCVEtKSFpOQlgxcV9vcGtMS3NIZ29NXzJQVkNRRHM1VHJJTGx2T3M2TlV0dGtra0VXaDF0aHBfS1lVMm44SXVrZGpteklJcDYyS3NhWW4wS0pxWmhUMHN1NHdpOHh1WUdoZw?oc=5",
+       "source": "Bloomberg.com",
+       "via": "Google News"
       }
      ]
     },
     {
-     "text": "Financial institutions are increasingly frustrated by the cost of defending against cyberattacks as Big Tech AI risks mount, putting security costs and systemic resilience in focus.",
+     "text": "Mercedes reached a labour deal that takes German site closures off the table, easing one source of uncertainty around its domestic operations.",
      "sources": [
       {
-       "key": "bada58b61f9230a1",
-       "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
-       "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
-       "source": "FT",
-       "via": null
+       "key": "85af3a8dd8134e58",
+       "title": "Mercedes reaches labour deal, taking German site closures off the table - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
       }
      ]
     },
     {
-     "text": "Marine Le Pen and Giorgia Meloni are seeking common ground, a notable political alignment between France’s far right and Italy’s prime minister amid a broader conservative shift in Europe.",
+     "text": "Singapore is pursuing energy-security deals as Middle East conflict raises concerns about fuel supply chains.",
      "sources": [
       {
-       "key": "8a0c98032ab22d14",
-       "title": "Le Pen to meet Meloni in surprise rapprochement",
-       "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1",
-       "source": "FT",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "Ardian has stayed out of private equity’s consolidation wave, but the FT says it risks falling behind larger rivals focused on asset gathering.",
-     "sources": [
-      {
-       "key": "e7df293e0c1547fc",
-       "title": "Can France’s biggest private equity firm preserve its independence?",
-       "url": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1",
+       "key": "27c867a76626bd3f",
+       "title": "Singapore on the hunt for energy security deals",
+       "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
        "source": "FT Markets",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "SK Hynix and TSMC are looking to reduce reliance on Nvidia, which accounts for nearly a fifth of each company’s revenue, according to the FT.",
-     "sources": [
-      {
-       "key": "120d40664a1a1365",
-       "title": "Chipmakers seek to reduce dependence on Nvidia",
-       "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-       "source": "FT",
        "via": null
       }
      ]
@@ -1033,77 +986,56 @@
    ],
    "items": [
     {
-     "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
+     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+     "source": "CoinDesk",
+     "feed_name": "CoinDesk",
      "via": null,
-     "published": "2026-12-06T05:00:07+00:00",
+     "published": "2026-12-05T17:56:00+00:00",
      "new": true,
-     "key": "edcea562ffc1570c",
-     "title": "The dollar’s yield advantage has shaken off the bears",
-     "summary": "The dollar has reached its strongest level since March 2025 against a basket of peers after a near-10% surge."
+     "key": "3fea09f015696301",
+     "title": "Bitcoin rebounds as OpenAI and Anthropic downplay encryption threat",
+     "summary": "Bitcoin rebounded after researchers from OpenAI and Anthropic downplayed the immediate threat to internet encryption."
     },
     {
-     "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2026-12-06T05:00:15+00:00",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzd1TGdqUlNvSVN3ZlRHay1ZUE5IbWNnX25SUTlPWmxSUUdmUVJ5bWVYMG9ZczBHQVNlV2lReVVFbDAtMlhmcHpZRjFnb2d0QmVHWWxCVEtKSFpOQlgxcV9vcGtMS3NIZ29NXzJQVkNRRHM1VHJJTGx2T3M2TlV0dGtra0VXaDF0aHBfS1lVMm44SXVrZGpteklJcDYyS3NhWW4wS0pxWmhUMHN1NHdpOHh1WUdoZw?oc=5",
+     "source": "Bloomberg.com",
+     "feed_name": "Bloomberg (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-06T00:00:00+00:00",
      "new": true,
-     "key": "1231bac298d94d93",
-     "title": "Wall Street prepares for extended stock trading",
-     "summary": "NYSE and Nasdaq are extending opening hours to cater to global investors."
+     "key": "49d71fdfbd75794b",
+     "title": "China’s top fund managers pivot beyond AI after reversal",
+     "summary": "Chinese fund managers are shifting their focus beyond AI after a painful reversal."
     },
     {
-     "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2026-12-06T05:00:15+00:00",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-05T17:14:12+00:00",
      "new": true,
-     "key": "bada58b61f9230a1",
-     "title": "Bankers warn of AI-related cyber risks from Big Tech",
-     "summary": "Financial firms are frustrated by the cost of protecting systems from cyberattacks as AI-related risks grow."
+     "key": "85af3a8dd8134e58",
+     "title": "Mercedes labour deal takes German site closures off the table",
+     "summary": "Mercedes reached a labour deal that removes German site closures from consideration."
     },
     {
-     "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2026-12-06T05:00:15+00:00",
-     "new": true,
-     "key": "8a0c98032ab22d14",
-     "title": "Le Pen to meet Meloni in surprise rapprochement",
-     "summary": "The French presidential frontrunner and Italy’s prime minister are seeking common ground amid a rising conservative tide in Europe."
-    },
-    {
-     "url": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1",
+     "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
      "source": "FT Markets",
      "feed_name": "FT Markets",
      "via": null,
-     "published": "2026-12-06T05:00:07+00:00",
+     "published": "2026-12-06T03:55:19+00:00",
      "new": true,
-     "key": "e7df293e0c1547fc",
-     "title": "Can Ardian preserve its independence?",
-     "summary": "The French private equity firm has avoided industry consolidation but risks falling behind larger asset-gathering rivals."
-    },
-    {
-     "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2026-12-06T05:00:06+00:00",
-     "new": true,
-     "key": "120d40664a1a1365",
-     "title": "Chipmakers seek to reduce dependence on Nvidia",
-     "summary": "SK Hynix and TSMC rely on Nvidia for nearly a fifth of their revenues."
+     "key": "27c867a76626bd3f",
+     "title": "Singapore seeks energy-security deals amid Middle East conflict",
+     "summary": "Singapore is seeking energy supply-chain deals as conflict in the Middle East raises security concerns."
     }
    ],
    "reviewed_count": 35,
-   "state": "healthy",
-   "source_checked_at": "2026-12-06T06:01:24.580803+00:00",
-   "input_fingerprint": "sha256:8d5ea41ccc46e2732145032674ca3ab23494a274a354afa1b17060a65fea00b5",
-   "last_success_at": "2026-12-06T06:01:24.580803+00:00",
+   "state": "degraded",
+   "source_checked_at": "2026-12-06T06:16:22.834033+00:00",
+   "input_fingerprint": "sha256:8336a8c21d84ed42a3a1ed306ba5b6040c5addc1163f65f4257c32d11b5df1de",
+   "last_success_at": "2026-12-06T06:16:22.834033+00:00",
+   "error": "Source check failed: FT (via Google News)",
    "tickers": [
     {
      "symbol": "ZURN.SW",
@@ -1196,8 +1128,8 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 43882.06,
-     "change_pct": -3.25,
+     "price": 43915.6,
+     "change_pct": -3.18,
      "currency": "USD",
      "as_of": "2026-12-06T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1207,8 +1139,8 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1386.77,
-     "change_pct": -1.81,
+     "price": 1387.23,
+     "change_pct": -1.78,
      "currency": "USD",
      "as_of": "2026-12-06T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1216,8 +1148,8 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 156,
-   "new_count": 6
+   "candidate_count": 119,
+   "new_count": 4
   },
   "media": {
    "briefing": "",
@@ -1265,7 +1197,7 @@
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-12-06T06:01:24.580803+00:00",
+   "source_checked_at": "2026-12-06T06:16:22.834033+00:00",
    "candidate_count": 4,
    "new_count": 0
   }
