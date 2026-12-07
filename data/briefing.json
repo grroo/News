@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261207T120126124742Z",
- "generated_at": "2026-12-07T12:01:26.124742+00:00",
- "generated_local": "Mon 07 Dec 2026, 13:01",
- "source_checked_at": "2026-12-07T12:01:26.124742+00:00",
+ "edition_id": "ed-20261207T180137313418Z",
+ "generated_at": "2026-12-07T18:01:37.313418+00:00",
+ "generated_local": "Mon 07 Dec 2026, 19:01",
+ "source_checked_at": "2026-12-07T18:01:37.313418+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-12-07T12:01:26.124742+00:00"
+  "run-2026-12-07T18:01:37.313418+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-12-07T12:01:26.124742+00:00"
+  "completed_at": "2026-12-07T18:01:37.313418+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -33,10 +33,10 @@
    "name": "BBC World",
    "section": "news",
    "status": "ok",
-   "item_count": 36,
+   "item_count": 33,
    "reason": null,
    "failure": null,
-   "parsed_count": 36,
+   "parsed_count": 33,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -134,10 +134,10 @@
    "name": "Topic: AI",
    "section": "news",
    "status": "ok",
-   "item_count": 100,
+   "item_count": 102,
    "reason": null,
    "failure": null,
-   "parsed_count": 100,
+   "parsed_count": 102,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -145,26 +145,36 @@
   {
    "name": "Topic: insurance industry",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Topic: Zurich Insurance",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Topic: reinsurance",
@@ -181,19 +191,14 @@
   {
    "name": "Topic: European Central Bank",
    "section": "news",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 102,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 102,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "Topic: Milano",
@@ -228,10 +233,10 @@
    "name": "Team: équipe de France football",
    "section": "sport",
    "status": "ok",
-   "item_count": 100,
+   "item_count": 101,
    "reason": null,
    "failure": null,
-   "parsed_count": 100,
+   "parsed_count": 101,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -239,19 +244,14 @@
   {
    "name": "Team: XV de France rugby",
    "section": "sport",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "Team: Champions League",
@@ -309,14 +309,19 @@
   {
    "name": "HLTV",
    "section": "sport",
-   "status": "ok",
-   "item_count": 10,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 10,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
+   }
   },
   {
    "name": "Zurich Insurance",
@@ -430,10 +435,10 @@
    "name": "Ethereum",
    "section": "finance",
    "status": "ok",
-   "item_count": 19,
+   "item_count": 20,
    "reason": null,
    "failure": null,
-   "parsed_count": 19,
+   "parsed_count": 20,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -442,10 +447,10 @@
    "name": "FT",
    "section": "finance",
    "status": "ok",
-   "item_count": 10,
+   "item_count": 12,
    "reason": null,
    "failure": null,
-   "parsed_count": 10,
+   "parsed_count": 12,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -525,14 +530,19 @@
   {
    "name": "Les Echos Finance",
    "section": "finance",
-   "status": "fallback",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/html",
+    "body_prefix": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;services&#46;lesechos&#"
+   }
   },
   {
    "name": "CoinDesk",
@@ -714,9 +724,9 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.002302,
-  "est_month_usd": 0.21,
-  "forecast_month_usd": 0.21,
+  "est_cost_usd": 0.002275,
+  "est_month_usd": 0.2,
+  "forecast_month_usd": 0.2,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
   "sections": [
    {
@@ -724,60 +734,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5661,
+    "latency_ms": 6914,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0ec7a1f0f4576db3016b16a01e50dc87d192caa5cc8c21dd8f"
+     "resp_0e119b3ca7a02a9e016b16f48884c487d08adc8e053b33a5a7"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3234,
-    "output_tokens": 682,
-    "reasoning_tokens": 167
+    "cache_write_tokens": 3306,
+    "output_tokens": 695,
+    "reasoning_tokens": 283
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4803,
+    "latency_ms": 5583,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0efb3b3243ed090b016b16a023d9c887d0b9b808053101c8ef"
+     "resp_0546b770f474c47e016b16f48ec67887d0b88286ec8ce00777"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3706,
-    "output_tokens": 563,
-    "reasoning_tokens": 186
+    "cache_write_tokens": 3673,
+    "output_tokens": 622,
+    "reasoning_tokens": 244
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 6924,
+    "latency_ms": 6178,
     "unknown": false,
     "provider_request_ids": [
-     "resp_034e76de5e3de218016b16a0281c7087d0a6e20b8ca983eb9f"
+     "resp_0037bb0b57677b2d016b16f49516f887d1b524272fbc49e862"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3215,
-    "output_tokens": 817,
-    "reasoning_tokens": 291
+    "cache_write_tokens": 3352,
+    "output_tokens": 650,
+    "reasoning_tokens": 235
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 10155,
-  "output_tokens": 2062,
-  "reasoning_tokens": 644,
+  "cache_write_tokens": 10331,
+  "output_tokens": 1967,
+  "reasoning_tokens": 762,
   "recorded_month_to_date": {
    "month_utc": "2026-12",
-   "recorded_runs": 31,
-   "attempts": 93,
-   "known_cost_usd": 0.068041,
+   "recorded_runs": 32,
+   "attempts": 96,
+   "known_cost_usd": 0.070316,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -786,75 +796,70 @@
   "news": {
    "briefing": [
     {
-     "text": "US equity futures were little changed as investors reconsidered the AI trade ahead of the Fed meeting, putting market attention on both tech valuations and the rate decision.",
+     "text": "Italy’s finance minister is urging pension funds to invest domestically, while warning that higher interest costs will add €14 billion to public spending this year.",
      "sources": [
       {
-       "key": "0266d611e2645bd6",
-       "title": "S&P, Dow futures drift as investors reassess AI trade before Fed meet - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Ukraine’s President Zelensky warned in London that Russia could intensify hybrid attacks and target financial markets.",
-     "sources": [
+       "key": "449187d93f3b73b0",
+       "title": "Giorgetti fa appello ai fondi pensione, investite in Italia",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/giorgetti-fa-appello-ai-fondi-pensione-investite-in-italia_473cf785-d3fa-4eb6-a849-613538cad2ca.html",
+       "source": "ANSA Top News",
+       "via": null
+      },
       {
-       "key": "95aeb400ef183382",
-       "title": "Zelensky warns UK that Russia 'hates you'",
-       "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
+       "key": "d31a8d5018846a40",
+       "title": "Giorgetti, aumento tassi non è indolore, pagheremo già quest'anno 14 miliardi in più",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_ca8a11d3-0003-45e6-af07-3fa0259278b5.html",
+       "source": "ANSA Top News",
        "via": null
       }
      ]
     },
     {
-     "text": "Insurers are developing products for emerging risks: Chaucer has launched an energy-storage insurance consortium, while Redberry introduced liability cover for AI agents priced by individual risk.",
+     "text": "ECB debate is sharpening over the balance between inflation control, possible EU joint borrowing and fiscal discipline by member states.",
      "sources": [
       {
-       "key": "15301721b509891e",
-       "title": "Chaucer launches specialist insurance consortium for energy storage systems - Reinsurance News",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHVxWTN1TnBzcDJ6YXBDdDh1X2tLdWxFZTdLZEY4SU5vcFhwcnJIS08ya0hsVDRXS1hwTlMtbG1qdUQ5UjBPekVYdThtRlFPQ1hmV2VrYWZBWUVFbkE3TXdxUHNIdEVrRHpFTkZtck5peHNJbUdUbHJSWWF5Uk81RlRjQ2JpZVhIcEJnZkxkN0t3VHFvR3MtSmJIN2dWNFlCUFFSM2RMVEU?oc=5",
-       "source": "Reinsurance News",
-       "via": "Google News"
-      },
-      {
-       "key": "8077e11e043137d8",
-       "title": "Redberry launches liability insurance for AI agents, priced according to individual risk - Reinsurance News",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzBvN1k4aS1xa01SeGZKU0hOZm53a0wyX2N0YV80VXFZVGU3azhiRHN0UUhtaGlabEtkZ2ROSVRyaGgwNGozU19wV2RibHduaEdoTlRzUXdGem0ycEhyMnRGdkhpa25CdDFMcGgwZjFzUGUzQVdSZ2ZHNFc0YzRNMHB1SWdXSVdIaTNHeVVtSGR1QzZhQ3lVaXhfM3NzV3B3UUZCV0UyUmFVODFkeV9fTWpaSHlYaUQ2?oc=5",
-       "source": "Reinsurance News",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Anthropic CEO Dario Amodei sees a potential global slowdown in AI development, while also arguing that any US pause should depend on China pausing too.",
-     "sources": [
-      {
-       "key": "2f98369be4bd3ee3",
-       "title": "Anthropic’s Amodei Sees Global Slowdown in AI Development Coming - Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlJrajZDVFNQckxueUQ1VjVZT1FZRS1FTVJ6VmZVT2d0T05aQTROeHpkczNQakx1U1hOZnZKTHNYYUcyV3FKV21HMlM4V2xtdFdkdkVCOHRVeWlES0k3aHA0bzRmUTVQQTFRWExuOElvMmZOWnk4RWRrWDlzMXRfZHFvN0oyQlc3eHVMWjZIU0FEVXpPZ1A5a0pzZkl5TzBzU3JWc0pXZlNqNGdxdE9MRFpYODhPV05xRXc?oc=5",
+       "key": "ae9eb66cb42486ac",
+       "title": "ECB Must Deliver ‘Worry-Free’ Inflation, Brunnermeier Says - Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHF6UXI1WE1KYVlSaVhSeHRnazFIMFd0RW5VTVB6d3FVMWdBOFF2VVduVUtiNXhxT3VwRlhXXy0tLWVmQkNYLU1xbEpMZktmNXJ0bUtSX0FNUkJZd0tsYmNsTF9CdHJPc3drZmQzOXFsWU9CWGlmOW1GMUpzUkdsWFBweDhETFZQQ2RFUnppOFVGYThJd2h2WHFvOUtnV09SSS0wbDZQOWoyQQ?oc=5",
        "source": "Bloomberg",
        "via": "Google News"
       },
       {
-       "key": "73e7afb4eee6c45a",
-       "title": "Anthropic CEO says US should only pause AI development if China does too - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5",
-       "source": "Reuters",
+       "key": "6c83af4dc60f0ece",
+       "title": "Next ECB chief backs joint debt for EU projects, tells debt-laden member states to fix their own finances - EUobserver",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX25ZX3ZHUHhsWVBEZnhVcGdCN2VLQy1aTkF3OFgyOG56aHRBdC1VRHlZNFY5cHNwUy1aNHhYbHB4UlExZFJ2LTdlbkRIaEh2RzdIaXY5czNYeFM0THdQZjdBUlBLTjk2Tmx1NHE4ZzF5YzdBaUxORkRoVl9zWmhaQk5JemdmMDhPS24tSVZZNlFIUjE0amJ1d05abVY1a2V0Sl9NNkFzc196bElZZ04wYXI5MllLQVhQWG5ta0NQVzFPM01HUFkxbTFHTFplVjlW?oc=5",
+       "source": "EUobserver",
+       "via": "Google News"
+      },
+      {
+       "key": "dbac573e6e8e441c",
+       "title": "ECB Action Can’t Substitute Budgetary Discipline, Boone Says - Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzFoVzBlLXBDLXNzaGtNeUo3djhDdzhrM3NiSmI3ck5NdE9fVWk2ODdOeG1qLWdieHJFd1hGMHUxYzJrakNuWXpUWG5IZzlYRDBSWUJYSUdWbTlqUUdEOHRaSDh2ZngtektTVmpqMXo1SkR4RDlXcW9EcjFxMkZTUWRCaGI0Wjd6NkVfb29rMDI4TWlUMENCa2R4NWt3SHA0dExjRHZLa0VhWkQzN0tZ?oc=5",
+       "source": "Bloomberg",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Norway’s government is limiting future Arctic oil drilling to secure support for its budget, a notable shift for an energy producer.",
+     "text": "European shares ended lower as technology-sector turbulence weighed on markets; Milan closed down 0.2%.",
      "sources": [
       {
-       "key": "b25de1e4f83d28e6",
-       "title": "Norway's government limits future Arctic oil drilling to secure backing for budget - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmVLbmJveTYzb3FaN1VqUGFHWk5wRF9mSWVmMlp3Qk40SENMZ1AtM1RPRDI0Yms5azdsUlM4RFAyWHpiclYzb0F0Y2IwX0JUOG9RazVGamVHaXV1RVkwcUxFSXBFM2hxSm1YN1VvMEdoZ0ZDVFBEY2Y1VVI2Wlg4ZlNzRi1aTU9PMk5HMjlGTlY3UDNsM1NaMTBZT2xYQmRSLVRBVFdDVWtmUQ?oc=5",
-       "source": "Reuters",
+       "key": "b34a86e5133a65c5",
+       "title": "Borsa: Europa alle prese con le turbolenze tech, Milano chiude a -0,2% - Il Sole 24 ORE",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xY3h3Y1B4MzBNLURUblUyanF2Tnl5M3JUQVdrcHprbDktZDRleEpJenRHUEZ5LWhvTUZkeFVEMHlIbzIzc3Y5SGVycDdKT1YzSURnTXhWa3FPSFczdndfZXBXaWNEMmducmt2cTBDWHJVczQ?oc=5",
+       "source": "Il Sole 24 ORE",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "The ECB is reviewing banks’ plans for dealing with cyber threats involving AI, a relevant supervisory signal for financial firms.",
+     "sources": [
+      {
+       "key": "5f255d203d030587",
+       "title": "ECB reviews banks’ plans against AI cyber threats — Channel NewsAsia - UA.NEWS",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ3M4eEZTTUtzR1o2bDdEMURGTkdEdGZrRDlITktSTWd5SGxyaWFmOFprazc5U0hmQ2tqSEU2NEhkeU1SeEQ4THZBQlFkUnAwTGh3WTl1TjNBYmtEbmQzQmhwQWN0VnFHUDFBNHNZdTlPTDIwcWQ2a2FJeXBHbHh2amVDNlI0NmJEX2wwTE5vZDFZU09za2h3YnlRZndFY0xHTmNR?oc=5",
+       "source": "UA.NEWS",
        "via": "Google News"
       }
      ]
@@ -862,163 +867,145 @@
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
-     "source": "Reuters",
-     "feed_name": "Topic: AI",
-     "via": "Google News",
-     "published": "2026-12-07T11:04:14+00:00",
-     "new": true,
-     "key": "0266d611e2645bd6",
-     "title": "S&P and Dow futures drift as investors reassess AI trade before Fed meeting",
-     "summary": "US equity futures drifted as investors reassessed the AI trade ahead of the Fed meeting."
-    },
-    {
-     "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "feed_name": "BBC World",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/giorgetti-fa-appello-ai-fondi-pensione-investite-in-italia_473cf785-d3fa-4eb6-a849-613538cad2ca.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
      "via": null,
-     "published": "2026-12-07T11:38:45+00:00",
+     "published": "2026-12-07T17:48:18+00:00",
      "new": true,
-     "key": "95aeb400ef183382",
-     "title": "Zelensky warns UK that Russia 'hates you'",
-     "summary": "Zelensky warned during a UK visit that Russia could increase hybrid attacks and target financial markets."
+     "key": "449187d93f3b73b0",
+     "title": "Giorgetti urges pension funds to invest in Italy",
+     "summary": "Italy’s finance minister called on pension funds to invest domestically."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHVxWTN1TnBzcDJ6YXBDdDh1X2tLdWxFZTdLZEY4SU5vcFhwcnJIS08ya0hsVDRXS1hwTlMtbG1qdUQ5UjBPekVYdThtRlFPQ1hmV2VrYWZBWUVFbkE3TXdxUHNIdEVrRHpFTkZtck5peHNJbUdUbHJSWWF5Uk81RlRjQ2JpZVhIcEJnZkxkN0t3VHFvR3MtSmJIN2dWNFlCUFFSM2RMVEU?oc=5",
-     "source": "Reinsurance News",
-     "feed_name": "Topic: reinsurance",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_ca8a11d3-0003-45e6-af07-3fa0259278b5.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-07T17:18:01+00:00",
+     "new": true,
+     "key": "d31a8d5018846a40",
+     "title": "Giorgetti warns higher rates will add €14 billion to interest costs",
+     "summary": "Italy’s finance minister said higher interest rates will increase costs by €14 billion this year."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX25ZX3ZHUHhsWVBEZnhVcGdCN2VLQy1aTkF3OFgyOG56aHRBdC1VRHlZNFY5cHNwUy1aNHhYbHB4UlExZFJ2LTdlbkRIaEh2RzdIaXY5czNYeFM0THdQZjdBUlBLTjk2Tmx1NHE4ZzF5YzdBaUxORkRoVl9zWmhaQk5JemdmMDhPS24tSVZZNlFIUjE0amJ1d05abVY1a2V0Sl9NNkFzc196bElZZ04wYXI5MllLQVhQWG5ta0NQVzFPM01HUFkxbTFHTFplVjlW?oc=5",
+     "source": "EUobserver",
+     "feed_name": "Topic: European Central Bank",
      "via": "Google News",
-     "published": "2026-12-07T11:33:21+00:00",
+     "published": "2026-12-07T17:16:33+00:00",
      "new": true,
-     "key": "15301721b509891e",
-     "title": "Chaucer launches specialist insurance consortium for energy storage systems",
-     "summary": "Chaucer launched a specialist insurance consortium for energy storage systems."
+     "key": "6c83af4dc60f0ece",
+     "title": "Incoming ECB chief backs joint EU debt for shared projects",
+     "summary": "The incoming ECB chief backed joint borrowing for EU projects and urged indebted states to put their finances in order."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzBvN1k4aS1xa01SeGZKU0hOZm53a0wyX2N0YV80VXFZVGU3azhiRHN0UUhtaGlabEtkZ2ROSVRyaGgwNGozU19wV2RibHduaEdoTlRzUXdGem0ycEhyMnRGdkhpa25CdDFMcGgwZjFzUGUzQVdSZ2ZHNFc0YzRNMHB1SWdXSVdIaTNHeVVtSGR1QzZhQ3lVaXhfM3NzV3B3UUZCV0UyUmFVODFkeV9fTWpaSHlYaUQ2?oc=5",
-     "source": "Reinsurance News",
-     "feed_name": "Topic: AI",
-     "via": "Google News",
-     "published": "2026-12-07T11:03:25+00:00",
-     "new": true,
-     "key": "8077e11e043137d8",
-     "title": "Redberry launches liability insurance for AI agents",
-     "summary": "Redberry introduced liability insurance for AI agents, with pricing based on individual risk."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlJrajZDVFNQckxueUQ1VjVZT1FZRS1FTVJ6VmZVT2d0T05aQTROeHpkczNQakx1U1hOZnZKTHNYYUcyV3FKV21HMlM4V2xtdFdkdkVCOHRVeWlES0k3aHA0bzRmUTVQQTFRWExuOElvMmZOWnk4RWRrWDlzMXRfZHFvN0oyQlc3eHVMWjZIU0FEVXpPZ1A5a0pzZkl5TzBzU3JWc0pXZlNqNGdxdE9MRFpYODhPV05xRXc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHF6UXI1WE1KYVlSaVhSeHRnazFIMFd0RW5VTVB6d3FVMWdBOFF2VVduVUtiNXhxT3VwRlhXXy0tLWVmQkNYLU1xbEpMZktmNXJ0bUtSX0FNUkJZd0tsYmNsTF9CdHJPc3drZmQzOXFsWU9CWGlmOW1GMUpzUkdsWFBweDhETFZQQ2RFUnppOFVGYThJd2h2WHFvOUtnV09SSS0wbDZQOWoyQQ?oc=5",
      "source": "Bloomberg",
-     "feed_name": "Topic: AI",
+     "feed_name": "Topic: European Central Bank",
      "via": "Google News",
-     "published": "2026-12-07T11:31:50+00:00",
+     "published": "2026-12-07T17:35:17+00:00",
      "new": true,
-     "key": "2f98369be4bd3ee3",
-     "title": "Anthropic’s Amodei sees global slowdown in AI development coming",
-     "summary": "Anthropic CEO Dario Amodei sees a global slowdown in AI development coming."
+     "key": "ae9eb66cb42486ac",
+     "title": "Brunnermeier says ECB must deliver confidence on inflation",
+     "summary": "Brunnermeier argued that the ECB must deliver inflation outcomes that leave the public confident."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5",
-     "source": "Reuters",
-     "feed_name": "Topic: AI",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzFoVzBlLXBDLXNzaGtNeUo3djhDdzhrM3NiSmI3ck5NdE9fVWk2ODdOeG1qLWdieHJFd1hGMHUxYzJrakNuWXpUWG5IZzlYRDBSWUJYSUdWbTlqUUdEOHRaSDh2ZngtektTVmpqMXo1SkR4RDlXcW9EcjFxMkZTUWRCaGI0Wjd6NkVfb29rMDI4TWlUMENCa2R4NWt3SHA0dExjRHZLa0VhWkQzN0tZ?oc=5",
+     "source": "Bloomberg",
+     "feed_name": "Topic: European Central Bank",
      "via": "Google News",
-     "published": "2026-12-07T11:29:12+00:00",
+     "published": "2026-12-07T17:08:35+00:00",
      "new": true,
-     "key": "73e7afb4eee6c45a",
-     "title": "Anthropic CEO says US should only pause AI development if China does too",
-     "summary": "Amodei said the US should pause AI development only if China does too."
+     "key": "dbac573e6e8e441c",
+     "title": "Boone says ECB action cannot replace budget discipline",
+     "summary": "Boone said monetary policy cannot substitute for fiscal discipline."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmVLbmJveTYzb3FaN1VqUGFHWk5wRF9mSWVmMlp3Qk40SENMZ1AtM1RPRDI0Yms5azdsUlM4RFAyWHpiclYzb0F0Y2IwX0JUOG9RazVGamVHaXV1RVkwcUxFSXBFM2hxSm1YN1VvMEdoZ0ZDVFBEY2Y1VVI2Wlg4ZlNzRi1aTU9PMk5HMjlGTlY3UDNsM1NaMTBZT2xYQmRSLVRBVFdDVWtmUQ?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xY3h3Y1B4MzBNLURUblUyanF2Tnl5M3JUQVdrcHprbDktZDRleEpJenRHUEZ5LWhvTUZkeFVEMHlIbzIzc3Y5SGVycDdKT1YzSURnTXhWa3FPSFczdndfZXBXaWNEMmducmt2cTBDWHJVczQ?oc=5",
+     "source": "Il Sole 24 ORE",
+     "feed_name": "Topic: Milano",
      "via": "Google News",
-     "published": "2026-12-07T11:24:58+00:00",
+     "published": "2026-12-07T17:32:12+00:00",
      "new": true,
-     "key": "b25de1e4f83d28e6",
-     "title": "Norway limits future Arctic oil drilling to secure budget backing",
-     "summary": "Norway’s government limited future Arctic oil drilling to secure backing for its budget."
+     "key": "b34a86e5133a65c5",
+     "title": "European markets face tech turbulence; Milan closes lower",
+     "summary": "European markets contended with technology-sector turbulence, and Milan closed down 0.2%."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2FsVW1vNlduRmxnblZPdkxxekZVc0dLd1VsM0F5WFBZOTZTQUE0ek52QTYyZ2tnOG02YlVvd3EzQUxpQ0JMT2lzaEhnRTk2SnBueERGeTk3b19CNVNUS2ZhSGRzY2JZRUx4REtIZ1BNUTNrdmh0bUVjWUZvZTE5TlRmcnB6ajhrYXBlYXc4YmtGbEdYNXNTdy1KXzVJai1vUWZfQnExa3lZWFZyd093?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ3M4eEZTTUtzR1o2bDdEMURGTkdEdGZrRDlITktSTWd5SGxyaWFmOFprazc5U0hmQ2tqSEU2NEhkeU1SeEQ4THZBQlFkUnAwTGh3WTl1TjNBYmtEbmQzQmhwQWN0VnFHUDFBNHNZdTlPTDIwcWQ2a2FJeXBHbHh2amVDNlI0NmJEX2wwTE5vZDFZU09za2h3YnlRZndFY0xHTmNR?oc=5",
+     "source": "UA.NEWS",
+     "feed_name": "Topic: European Central Bank",
      "via": "Google News",
-     "published": "2026-12-07T11:19:00+00:00",
+     "published": "2026-12-07T17:08:16+00:00",
      "new": true,
-     "key": "582268bb4fa785d0",
-     "title": "At least 40 killed in renewed fighting in Somali city of Baidoa",
-     "summary": "Residents said renewed fighting in Baidoa killed at least 40 people."
+     "key": "5f255d203d030587",
+     "title": "ECB reviews banks’ plans for AI-related cyber threats",
+     "summary": "The ECB is reviewing banks’ plans for addressing cyber threats involving AI."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-07T12:01:26.124742+00:00",
-   "input_fingerprint": "sha256:d37385b1a4d306c63e8a2fa079707d9af4675ab7bd28b9fda3751f678b72619d",
-   "last_success_at": "2026-12-07T12:01:26.124742+00:00",
-   "error": "Source check failed: The Guardian World, Topic: European Central Bank",
-   "candidate_count": 341,
-   "new_count": 8
+   "source_checked_at": "2026-12-07T18:01:37.313418+00:00",
+   "input_fingerprint": "sha256:4edb131e3f348b90e130b4dca8bc2c5f9fe3e2c2b28c6c790c80ad0ad0b473cb",
+   "last_success_at": "2026-12-07T18:01:37.313418+00:00",
+   "error": "Source check failed: The Guardian World, Topic: insurance industry, Topic: Zurich Insurance",
+   "candidate_count": 398,
+   "new_count": 7
   },
   "sport": {
    "briefing": [
     {
-     "text": "Fabian Ruiz is out of PSG’s Champions League trip to Aston Villa; Luis Enrique has named a 22-man squad, with no other absences reported.",
+     "text": "PSG’s Champions League visit to Aston Villa is the main immediate focus, with Luis Enrique and Nuno Mendes due to speak before Tuesday’s match; early lineup projections are also emerging.",
      "sources": [
       {
-       "key": "9f4d498910e3b3d2",
-       "title": "Le groupe pour Aston Villa/PSG avec une mauvaise surprise",
-       "url": "https://www.culturepsg.com/news/match/le-groupe-pour-aston-villa-psg-avec-une-mauvaise-surprise/61801",
+       "key": "c3d82d64fac3dc1f",
+       "title": "Luis Enrique et Mendes devant la presse à 18h avant Aston Villa/PSG (live video)",
+       "url": "https://www.culturepsg.com/news/match/luis-enrique-et-mendes-devant-la-presse-a-18h-avant-aston-villa-psg-live-video/61802",
        "source": "CulturePSG",
        "via": null
       },
       {
-       "key": "ca70b8f74ee9c393",
-       "title": "Fabian Ruiz forfait : le groupe du PSG pour le déplacement à Aston Villa en Ligue des champions",
-       "url": "https://www.lequipe.fr/Football/Actualites/Fabian-ruiz-forfait-le-groupe-du-psg-pour-le-deplacement-a-aston-villa-en-ligue-des-champions/1749052#at_medium=RSS_feeds",
-       "source": "L'Équipe",
+       "key": "b712474954897cf7",
+       "title": "Premières tendances pour les compositions d'Aston Villa/PSG",
+       "url": "https://www.culturepsg.com/news/match/premieres-tendances-pour-les-compositions-d-aston-villa-psg/61797",
+       "source": "CulturePSG",
        "via": null
       }
      ]
     },
     {
-     "text": "Lucas Digne’s difficult start at PSG has left him a substitute, and he will return to face his former club Aston Villa.",
+     "text": "Ibrahim Mbaye has impressed in recent minutes, but CulturePSG reports he is not yet expected to start against Villa.",
      "sources": [
       {
-       "key": "e6a52b0568dacb24",
-       "title": "Perte de rythme, confiance en berne, défiance de certains décideurs : comment Lucas Digne est passé à côté de ses premiers mois au PSG",
-       "url": "https://www.lequipe.fr/Football/Article/Perte-de-rythme-confiance-en-berne-defiance-de-certains-decideurs-comment-lucas-digne-est-passe-a-cote-de-ses-premiers-mois-au-psg/1748931#at_medium=RSS_feeds",
-       "source": "L'Équipe",
+       "key": "1f5b05c6095d4b53",
+       "title": "Un Mbaye « encore à 50% » avant Aston Villa/PSG",
+       "url": "https://www.culturepsg.com/news/match/un-mbaye-encore-a-50-avant-aston-villa-psg/61805",
+       "source": "CulturePSG",
        "via": null
       }
      ]
     },
     {
-     "text": "Several France contenders had notable weekends: Olise, Mateta, Lepaul and Thuram impressed, while Barcola, Tchouaméni and Mayulu had setbacks.",
+     "text": "PSG midfielder Gabriel Moscardo suffered a serious knee injury against Alavés; the available report identifies an anterior cruciate ligament rupture.",
      "sources": [
       {
-       "key": "a5de704609ac3193",
-       "title": "Équipe de France. Olise, Mateta, Lepaul et Thuram brillent, Barcola, Tchouaméni et Mayulu dégoupillent… Le baromètre des Bleus du week-end - Ouest-France",
-       "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPT0dlZDVSMzZKVXh4czBPazkxMFFYal9seWV0bXhLTEZKMXZyZnBZNUZiYk5Oci1mLWg3TEpQX2xmUEZnZ2xheDR1dWpNel8yUlNZbWxtX2pwT2tZc1VEQnlzSnZRWlJuWnA5TVNGZE5GbmdCMFdfZ2VvN29rYmNzelRjclJ3bE9uRXJpamtOSkpMZmpjblgtenZxNUJiNVZWeE5aMW9Scl9ySjBhclVmTDBJUnlSNDVHdzMtVEdyZVFtclVCSnd0UFpaVmluYThvNDI1ekdXT0pLemZJVTNtdTVGc0RIZHA2R1FMNlA2SEZZYnliT3VTSllhS3NCbGdWb0FzckNUWnhmdGNiSHVaZzRpNWIxNHlza3VmNVJZY2U2TngxdmJPa09JUWZkb2ExMFU0U3B2QVRnWmxwTHd2d3BOZy1zZGFuWFVRVDdB?oc=5",
-       "source": "Ouest-France",
-       "via": "Google News"
+       "key": "9fc838b957e4bf6e",
+       "title": "Moscardo récupéré par le PSG après sa grave blessure ?",
+       "url": "https://www.culturepsg.com/news/infirmerie/moscardo-recupere-par-le-psg-apres-sa-grave-blessure/61804",
+       "source": "CulturePSG",
+       "via": null
       }
      ]
     },
     {
-     "text": "France’s possible opponents in the Euro 2028 qualifying groups are now taking shape following the draw; the candidates describe two possible group scenarios.",
+     "text": "France’s U17s edged Japan to reach the World Cup semi-finals, where they will face Italy.",
      "sources": [
       {
-       "key": "3c86001c42eeecc3",
-       "title": "Euro 2028 : deux groupes possibles pour les Bleus après le tirage au sort - Sports Illustrated | FRANCE",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVhreHVxcmtPRnBVOXcxUXVra2xseDFNMFhPRE1rWFo2RjZsSWpkcDZqRlQ5c1JDWkY3T1dGeFFSTFJuXzRZNExGeUEyZE9QNGZjQUpFSVhhOFQ1a0FPWU1rY3lDNGh6eGdHUWYxZ1ZUam0tTTh6dFNvNWoxU3NrdDJVQVFJMG1DcEJYWFFjZ2JUUG5SMVFyMWRWU2FqSjZIakZnNzV3LWlDT2lkZ0JTS0F4U2s?oc=5",
-       "source": "Sports Illustrated | FRANCE",
-       "via": "Google News"
-      },
-      {
-       "key": "7d8b6ec988d3b611",
-       "title": "Euro 2028 : le tirage au sort des éliminatoires a été effectué, voici les deux options qui se présentent à l’équipe de France - Centre Presse Aveyron",
-       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOOXVkTEdOQmZWSy14WUNLamN0OW82MGlyajRaOGJaRkpXSE9RRHc2WUlleTBIbmx0WjBfc3B6R3lKdGdvTzFZdWF1MGRKcHNvLXJXYnFtZUtscFNaSk1CdDZibmN1SEp5RWppa0laaEwzcUpjaWdiYWFMTEZjOGZaRGFEVDhkdVliYnN3WGhDdUFDajVzVE5ZX1VXZ1dfSWJqOUc2aWJ3MlB6ejdYZEFjUm90a3A5djRkeVBFZ2xBSlVpOTJIQnpRUV9Pd3RVdlJPOUJfYjV3VlZ0UXdLT2Q5aXhocTRVUUQzdV9acXhFTFRTem1sQ2pqbUw0VmtidzFyQjlFbVZkTVZYeE9Q?oc=5",
-       "source": "Centre Presse Aveyron",
+       "key": "6a383a3939f99d3a",
+       "title": "Foot : l’équipe de France bat difficilement le Japon et rallie les demi-finales de la Coupe du monde U17 - Le Figaro",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcHVVNF9aV2J4XzNJQjE0QVYtejRWLVd3SUc1OWdocGxBMGdHSVJ5RGFnQnZtaXdjMGoteV9hOGFOWm4tYXl0Z1cwTFNTOE95eFdyS1VBczFzUnBLYmhfbkRCa2JzbUplM1MzUEYxeThKUlpVak5hX1N0OU5DYnVkWkhHWldLaFowZWN5dmJILWxVWHRscW1RWVVXY3pRZU9XMnltaHppUXh5VTNWeG9iM2dzUHpROWNKVXdZUmdLUjdDc2hDNkZfeEVKa2s1SWx2czh0ektQRXp4c1gxcmpPdVI5S0xRQQ?oc=5",
+       "source": "Le Figaro",
        "via": "Google News"
       }
      ]
@@ -1026,260 +1013,220 @@
    ],
    "items": [
     {
-     "url": "https://www.culturepsg.com/news/match/le-groupe-pour-aston-villa-psg-avec-une-mauvaise-surprise/61801",
+     "url": "https://www.culturepsg.com/news/match/luis-enrique-et-mendes-devant-la-presse-a-18h-avant-aston-villa-psg-live-video/61802",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-07T10:56:40+00:00",
+     "published": "2026-12-07T16:50:00+00:00",
      "new": true,
-     "key": "9f4d498910e3b3d2",
-     "title": "PSG name 22-man squad for Aston Villa trip",
-     "summary": "Luis Enrique has called up 22 players for Tuesday’s Champions League match, with Fabian Ruiz unavailable."
+     "key": "c3d82d64fac3dc1f",
+     "title": "Luis Enrique and Nuno Mendes to speak before Aston Villa–PSG",
+     "summary": "Luis Enrique and Nuno Mendes are scheduled to address the media at 18:00 on the eve of PSG’s Champions League match at Aston Villa."
     },
     {
-     "url": "https://www.culturepsg.com/news/mercato/le-psg-recompense-pour-l-un-de-ses-transferts/61800",
+     "url": "https://www.culturepsg.com/news/match/premieres-tendances-pour-les-compositions-d-aston-villa-psg/61797",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-07T10:33:36+00:00",
+     "published": "2026-12-07T08:47:00+00:00",
      "new": true,
-     "key": "258c74c5aac93552",
-     "title": "Le PSG récompensé pour l'un de ses transferts ?",
-     "summary": "Le PSG sera une nouvelle fois bien représenté lors de la cérémonie des Globe Soccer Awards 2026, qui se tiendra le 28 décembre à Dubaï. Luis Enrique, Luis Campos et plusieurs joueurs sont nommés dans différentes catégories tandis qu'un transfert du PSG est aussi en lice pour un trophée."
+     "key": "b712474954897cf7",
+     "title": "Early lineup indications for Aston Villa–PSG",
+     "summary": "CulturePSG outlines early projections for the teams ahead of the Champions League match at Villa Park."
     },
     {
-     "url": "https://www.lequipe.fr/Football/Article/Perte-de-rythme-confiance-en-berne-defiance-de-certains-decideurs-comment-lucas-digne-est-passe-a-cote-de-ses-premiers-mois-au-psg/1748931#at_medium=RSS_feeds",
-     "source": "L'Équipe",
-     "feed_name": "L'Équipe",
+     "url": "https://www.culturepsg.com/news/match/un-mbaye-encore-a-50-avant-aston-villa-psg/61805",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-07T10:15:00+00:00",
+     "published": "2026-12-07T16:05:00+00:00",
      "new": true,
-     "key": "e6a52b0568dacb24",
-     "title": "Lucas Digne’s difficult start at PSG",
-     "summary": "Digne has struggled since joining PSG and is now a reserve ahead of the match against former club Aston Villa."
+     "key": "1f5b05c6095d4b53",
+     "title": "Mbaye is not yet ready to start against Aston Villa",
+     "summary": "Despite an impressive appearance against Crystal Palace, Ibrahim Mbaye is not expected to start for PSG against Aston Villa."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPT0dlZDVSMzZKVXh4czBPazkxMFFYal9seWV0bXhLTEZKMXZyZnBZNUZiYk5Oci1mLWg3TEpQX2xmUEZnZ2xheDR1dWpNel8yUlNZbWxtX2pwT2tZc1VEQnlzSnZRWlJuWnA5TVNGZE5GbmdCMFdfZ2VvN29rYmNzelRjclJ3bE9uRXJpamtOSkpMZmpjblgtenZxNUJiNVZWeE5aMW9Scl9ySjBhclVmTDBJUnlSNDVHdzMtVEdyZVFtclVCSnd0UFpaVmluYThvNDI1ekdXT0pLemZJVTNtdTVGc0RIZHA2R1FMNlA2SEZZYnliT3VTSllhS3NCbGdWb0FzckNUWnhmdGNiSHVaZzRpNWIxNHlza3VmNVJZY2U2TngxdmJPa09JUWZkb2ExMFU0U3B2QVRnWmxwTHd2d3BOZy1zZGFuWFVRVDdB?oc=5",
-     "source": "Ouest-France",
+     "url": "https://www.culturepsg.com/news/infirmerie/moscardo-recupere-par-le-psg-apres-sa-grave-blessure/61804",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-07T14:47:57+00:00",
+     "new": true,
+     "key": "9fc838b957e4bf6e",
+     "title": "Moscardo suffers an ACL rupture",
+     "summary": "Gabriel Moscardo sustained an anterior cruciate ligament rupture after going off injured against Alavés."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcHVVNF9aV2J4XzNJQjE0QVYtejRWLVd3SUc1OWdocGxBMGdHSVJ5RGFnQnZtaXdjMGoteV9hOGFOWm4tYXl0Z1cwTFNTOE95eFdyS1VBczFzUnBLYmhfbkRCa2JzbUplM1MzUEYxeThKUlpVak5hX1N0OU5DYnVkWkhHWldLaFowZWN5dmJILWxVWHRscW1RWVVXY3pRZU9XMnltaHppUXh5VTNWeG9iM2dzUHpROWNKVXdZUmdLUjdDc2hDNkZfeEVKa2s1SWx2czh0ektQRXp4c1gxcmpPdVI5S0xRQQ?oc=5",
+     "source": "Le Figaro",
      "feed_name": "Team: équipe de France football",
      "via": "Google News",
-     "published": "2026-12-07T08:23:28+00:00",
+     "published": "2026-12-07T16:51:32+00:00",
      "new": true,
-     "key": "a5de704609ac3193",
-     "title": "France contenders’ weekend form",
-     "summary": "Olise, Mateta, Lepaul and Thuram impressed, while Barcola, Tchouaméni and Mayulu had difficult weekends."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVhreHVxcmtPRnBVOXcxUXVra2xseDFNMFhPRE1rWFo2RjZsSWpkcDZqRlQ5c1JDWkY3T1dGeFFSTFJuXzRZNExGeUEyZE9QNGZjQUpFSVhhOFQ1a0FPWU1rY3lDNGh6eGdHUWYxZ1ZUam0tTTh6dFNvNWoxU3NrdDJVQVFJMG1DcEJYWFFjZ2JUUG5SMVFyMWRWU2FqSjZIakZnNzV3LWlDT2lkZ0JTS0F4U2s?oc=5",
-     "source": "Sports Illustrated | FRANCE",
-     "feed_name": "Team: équipe de France football",
-     "via": "Google News",
-     "published": "2026-12-07T11:08:59+00:00",
-     "new": true,
-     "key": "3c86001c42eeecc3",
-     "title": "France’s possible Euro 2028 qualifying groups",
-     "summary": "Two possible qualifying-group scenarios are emerging for France after the draw."
-    },
-    {
-     "url": "https://www.culturepsg.com/news/ligue1/et-de-8-pour-le-psg/61795",
-     "source": "CulturePSG",
-     "feed_name": "CulturePSG",
-     "via": null,
-     "published": "2026-12-06T22:41:28+00:00",
-     "new": false,
-     "key": "d06dfcbdbef42e12",
-     "title": "PSG extend Ligue 1 winning run",
-     "summary": "PSG beat Toulouse 2-0 for a tenth consecutive Ligue 1 win and increased their lead in the standings."
+     "key": "6a383a3939f99d3a",
+     "title": "France U17s reach the World Cup semi-finals",
+     "summary": "France beat Japan to reach the U17 World Cup semi-finals, where they will meet Italy."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-07T12:01:26.124742+00:00",
-   "input_fingerprint": "sha256:4193bac53e244a58c52828fd084b7e107ba6eb8d988ec1b3628166fd0c569b34",
-   "last_success_at": "2026-12-07T12:01:26.124742+00:00",
-   "error": "Source check failed: Team: PSG, Team: XV de France rugby, Team: Champions League",
-   "candidate_count": 124,
+   "source_checked_at": "2026-12-07T18:01:37.313418+00:00",
+   "input_fingerprint": "sha256:655af65a252f744c925d086f6f852a58b0799f2e0c129479611a83a11df6a645",
+   "last_success_at": "2026-12-07T18:01:37.313418+00:00",
+   "error": "Source check failed: Team: PSG, Team: Champions League, HLTV",
+   "candidate_count": 164,
    "new_count": 5
   },
   "finance": {
    "briefing": [
     {
-     "text": "Nvidia’s 4% pre-market drop after a delay to its quarterly report is weighing on technology shares, adding pressure to an already weak US equity session.",
+     "text": "Treasuries held gains following the jobs report as technology shares came under pressure, a mixed backdrop for rates and equities.",
      "sources": [
       {
-       "key": "256a016885e2e1e5",
-       "title": "Nvidia shares fall 4% in pre-market trading after delay to quarterly report",
-       "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+       "key": "36bd8de07161c330",
+       "title": "Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares - Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVldLNlp3eDRkTjE4aHVXRW84N1lLY0xXZHJhUnZ0VlpzcEJIcVBsa0FyOW9fWXN0M3c2UHEtSGRPaWFramVOZm8zNWtkbTZoTmZqU2ZaUi0wNUZPNWxLUDFCaDl2NzlnN3VWczhQR1hSSkRhUTJxZWpKQ2RVcXRNWlh6bGFHWElNQ3pHSlcxZGc0X1FOME8yaFdtTnFyRENDZ2VhenRyY0NuTkxVWGJmTFlNbw?oc=5",
+       "source": "Bloomberg",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "The next ECB president says the central bank would act decisively during bond-market turmoil, while keeping inflation control paramount.",
+     "sources": [
+      {
+       "key": "759660a0fa7b6c2f",
+       "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
+       "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+       "source": "FT Markets",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Tesla and SpaceX ended merger discussions after failing to agree on valuation, shelving a potential blockbuster tie-up.",
+     "sources": [
+      {
+       "key": "11e5e351eb845485",
+       "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "NATO chief Mark Rutte warned that AI could threaten alliance encryption sooner than expected, underscoring a growing security risk for digital systems.",
+     "sources": [
+      {
+       "key": "8634a0c22f97d2ca",
+       "title": "AI could break Nato’s encryption sooner than feared, chief warns",
+       "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
        "source": "FT",
        "via": null
       }
      ]
     },
     {
-     "text": "US exchanges are extending trading to nearly 23 hours, shifting the opening of Wall Street activity into the Asia morning; overnight liquidity may be thinner, with Nvidia spreads reported four times wider.",
+     "text": "Bitcoin’s rebound remains fragile amid lingering concern about AI and quantum threats to cryptography; the rally followed reassurances from AI developers.",
      "sources": [
       {
-       "key": "41999f9518ce00cf",
-       "title": "Wall Street’s New Trading Day Begins Monday Morning in Asia - Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0Q2SER1NVB0TGhYeWdsY3Q1c2JYT1dLRVJNczNhUHlaOUphMTJabmpEMHpfN29NX3F3bUtYdE0xVlpibWtnRWxvNTRuTy1oMXVXTEtvdlFieFduVnRva0xDMndWNURHQk5pX0NIZHExemdUZXRSVndsZ3VUbDNmSUo0SFNVUTJMMGJDV1hQYzhOVmlFMFE2UmEzNjZWaF9wcDlGZTB5cVg3WGpsb1hn?oc=5",
+       "key": "c215746092e9753d",
+       "title": "Bitcoin’s Rebound Remains Fragile as Traders Assess AI Risks - Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlE4TlZLNGxPZ19vc0pkSWtDQUJZaUl2aFVvZHhIQWhvVkJ3TjFlOUxMclJsakh3OUZMZmVMUTJwM1JMMm1LdEl5djQtRlVDN1Z6NmNMUGswV29lX0JTMkRtWmtVN2M1MUdMTEZ6bUYxSmdRZDNzUkxEZHpza1Z5aTZVY1FraFVWREwzMEtBemVrQTZxek5SOWpxSTZ3OFRlS3V1ai1uY2RKMk1ENUh5Sw?oc=5",
        "source": "Bloomberg",
        "via": "Google News"
       },
       {
-       "key": "7fd41f21ae233c6d",
-       "title": "Nvidia Bid-Ask Spread Is Four Times Wider in Overnight Session - Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWZBVDcxSW0yUWZlNjlzNC1zZjBMMWJvWnNzd0RHNFVnNzlONXNtRy1iNWZkUnNGdzU4enoxSzZ1ODdZVVlOMEkzc3Z3N2FwN1V1YkMzQU94YXFqcnZ4YlhfZlhhbElQbXl5dnRvOXJGdUN6RXROMHpOdGZGZzE0ajhoUnRjOVZMMW40Y2xxQTR2VjZvVzJSYVhUWFR4ckY1VjUxNVkwSTgyRURXdlFyZFBoMA?oc=5",
-       "source": "Bloomberg",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "China has reaffirmed its monetary and fiscal policy stances at a key meeting, offering a signal on policy continuity but no further detail in the available report.",
-     "sources": [
-      {
-       "key": "95e219370d84a9cd",
-       "title": "China Affirms Monetary, Fiscal Policy Stances at Key Meeting - Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbHJ1bHZkT2I3cnRzdEJYVEVNVTJmUEExM0hyYXpaUFJOeEt1LU5sM29TYXcyS0pJR0lnMGdJdGZYQlNTajB3cEFkRTV3cl9kZUtBM0I4SEctaHRjUHBKOFJXVW1OS1N3emYtZGFQdkt6TjlyOVVhaGNfNkVqQi1WbGxIZ3haVVRnYmh0UEUyT2dwTmUtNkI5MkdDb3d4aG8zcFNXX3B6Uk95MEtIMVQ0d1VDZnd1cEEtYWNKZlZxeEFYZWp5am9BWmtKQ3NLd29iZDFVX0VlOTktdw?oc=5",
-       "source": "Bloomberg",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Cyberattacks have disrupted LG Energy’s operations and derailed Japan’s largest IPO, underscoring operational and market risks from corporate cyber incidents.",
-     "sources": [
-      {
-       "key": "d826cbbeaa9540e0",
-       "title": "Cyberattacks Force LG Energy Outage, Foil Largest Japan IPO - Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUJ5aDBfZndBdjdOT21yYWxvYlhKNVpJZ3NEVWhfejBZVm5OZWtudDhPYzNJR2d2TU5jWUtaeWo3MkpfR2o1aGswVy1VWEZncDdTU1NxU0FjdDJ0MGt2eUFXZjBaVDhCTnNUelpYbDRWdVM1eXI2TVZmbkhLMUtTTExWb2ozRGxoTDhBclVYV2N1ZHB3QVFTVm51SDROQnNabVY0Q0tZTnVJSm1YOVVKaENVQQ?oc=5",
-       "source": "Bloomberg",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "The EU is considering a merger-policy revamp aimed at helping companies become global competitors to US and Chinese rivals; Morgan Stanley’s Mike Wilson meanwhile expects Fed policy to support an equity rebound.",
-     "sources": [
-      {
-       "key": "e349af6eeb73d174",
-       "title": "EU Eyes ‘Global Champions’ to Take on US, China in Merger Revamp - Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTTl4MTNlMjdlWmFIMDgwa2pPSUNFSFdhcl9uVmlRLVozc3VlVFk4dkFNNGhlVGdYa3dfUF9lQXRWWlpNbmtjYXdmVk9DUU9qWnZVUmxVbG43YVNiWGV0MTRnMnRlTlJHUUlNMGNOeXVtdkEzckFwVlc5Q1FtVk50YmRrZS01Q2tDZktPSXRnR1psWWtqT2RXeHRYemU2Mk5HVUtMUUZOWUk0QnZqSDVfUTBn?oc=5",
-       "source": "Bloomberg",
-       "via": "Google News"
-      },
-      {
-       "key": "e2ac9b9b6537509e",
-       "title": "Morgan Stanley’s Wilson Sees Fed Adding Fuel to Stocks Rebound - Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xyaHJBZVhPQ09IdWdkZ3FkMHN2cnU4Z1BQaWE0eF9obk1DN3BkbU5wSDdQbVFpMzQ4MENOUElQQUxaUjlIRzFaLTF3bV9PcTQ3WW9vM3ljQk1IY3RnTTdqRklzRWlpQmpCWlRYNzBnb19qM0xZcWMxME1xZGpZS29OSWtJTXZnZUtjbG5WRGZUYzNPa2hWTWNISGhxUUJrZG5HVTA1U0tPazU0N0h6YVllaw?oc=5",
-       "source": "Bloomberg",
-       "via": "Google News"
+       "key": "5cc5aa996c044780",
+       "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+       "url": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high?.tsrc=rss",
+       "source": "Bitcoin",
+       "via": null
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVldLNlp3eDRkTjE4aHVXRW84N1lLY0xXZHJhUnZ0VlpzcEJIcVBsa0FyOW9fWXN0M3c2UHEtSGRPaWFramVOZm8zNWtkbTZoTmZqU2ZaUi0wNUZPNWxLUDFCaDl2NzlnN3VWczhQR1hSSkRhUTJxZWpKQ2RVcXRNWlh6bGFHWElNQ3pHSlcxZGc0X1FOME8yaFdtTnFyRENDZ2VhenRyY0NuTkxVWGJmTFlNbw?oc=5",
+     "source": "Bloomberg",
+     "feed_name": "Bloomberg (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-07T16:09:28+00:00",
+     "new": true,
+     "key": "36bd8de07161c330",
+     "title": "Treasuries hold jobs-report gains as tech shares face pressure",
+     "summary": "Treasuries retained gains after the jobs report while technology shares faced pressure."
+    },
+    {
+     "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+     "source": "FT Markets",
+     "feed_name": "FT Markets",
+     "via": null,
+     "published": "2026-12-07T16:20:11+00:00",
+     "new": true,
+     "key": "759660a0fa7b6c2f",
+     "title": "Next ECB president pledges decisive action in bond-market turmoil",
+     "summary": "Pablo Hernández de Cos said the ECB should act decisively in bond-market turmoil without compromising its inflation fight."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-07T16:03:51+00:00",
+     "new": true,
+     "key": "11e5e351eb845485",
+     "title": "Tesla and SpaceX end merger talks over valuation deadlock",
+     "summary": "Tesla and SpaceX ended merger discussions after failing to agree on terms including valuation."
+    },
+    {
+     "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
      "source": "FT",
      "feed_name": "FT",
      "via": null,
-     "published": "2026-12-07T11:38:12+00:00",
+     "published": "2026-12-07T16:00:14+00:00",
      "new": true,
-     "key": "256a016885e2e1e5",
-     "title": "Nvidia shares fall after quarterly-report delay",
-     "summary": "Nvidia fell 4% in pre-market trading after delaying its quarterly report, putting pressure on technology stocks."
+     "key": "8634a0c22f97d2ca",
+     "title": "NATO chief warns AI could threaten encryption sooner than feared",
+     "summary": "Mark Rutte said NATO is taking seriously the possibility that AI could compromise the alliance’s military encryption sooner than expected."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0Q2SER1NVB0TGhYeWdsY3Q1c2JYT1dLRVJNczNhUHlaOUphMTJabmpEMHpfN29NX3F3bUtYdE0xVlpibWtnRWxvNTRuTy1oMXVXTEtvdlFieFduVnRva0xDMndWNURHQk5pX0NIZHExemdUZXRSVndsZ3VUbDNmSUo0SFNVUTJMMGJDV1hQYzhOVmlFMFE2UmEzNjZWaF9wcDlGZTB5cVg3WGpsb1hn?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlE4TlZLNGxPZ19vc0pkSWtDQUJZaUl2aFVvZHhIQWhvVkJ3TjFlOUxMclJsakh3OUZMZmVMUTJwM1JMMm1LdEl5djQtRlVDN1Z6NmNMUGswV29lX0JTMkRtWmtVN2M1MUdMTEZ6bUYxSmdRZDNzUkxEZHpza1Z5aTZVY1FraFVWREwzMEtBemVrQTZxek5SOWpxSTZ3OFRlS3V1ai1uY2RKMk1ENUh5Sw?oc=5",
      "source": "Bloomberg",
      "feed_name": "Bloomberg (via Google News)",
      "via": "Google News",
-     "published": "2026-12-07T10:43:32+00:00",
+     "published": "2026-12-07T17:23:05+00:00",
      "new": true,
-     "key": "41999f9518ce00cf",
-     "title": "Wall Street’s new trading day begins in Asia",
-     "summary": "US stock exchange activity is moving into the Asia morning as trading expands to nearly 23 hours."
+     "key": "c215746092e9753d",
+     "title": "Bitcoin rebound remains fragile as traders assess AI risks",
+     "summary": "Bitcoin’s rebound remained fragile as traders weighed AI-related risks."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbHJ1bHZkT2I3cnRzdEJYVEVNVTJmUEExM0hyYXpaUFJOeEt1LU5sM29TYXcyS0pJR0lnMGdJdGZYQlNTajB3cEFkRTV3cl9kZUtBM0I4SEctaHRjUHBKOFJXVW1OS1N3emYtZGFQdkt6TjlyOVVhaGNfNkVqQi1WbGxIZ3haVVRnYmh0UEUyT2dwTmUtNkI5MkdDb3d4aG8zcFNXX3B6Uk95MEtIMVQ0d1VDZnd1cEEtYWNKZlZxeEFYZWp5am9BWmtKQ3NLd29iZDFVX0VlOTktdw?oc=5",
-     "source": "Bloomberg",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-07T10:40:04+00:00",
-     "new": true,
-     "key": "95e219370d84a9cd",
-     "title": "China reaffirms monetary and fiscal policy stances",
-     "summary": "China affirmed its existing monetary and fiscal policy positions at a key meeting."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUJ5aDBfZndBdjdOT21yYWxvYlhKNVpJZ3NEVWhfejBZVm5OZWtudDhPYzNJR2d2TU5jWUtaeWo3MkpfR2o1aGswVy1VWEZncDdTU1NxU0FjdDJ0MGt2eUFXZjBaVDhCTnNUelpYbDRWdVM1eXI2TVZmbkhLMUtTTExWb2ozRGxoTDhBclVYV2N1ZHB3QVFTVm51SDROQnNabVY0Q0tZTnVJSm1YOVVKaENVQQ?oc=5",
-     "source": "Bloomberg",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-07T10:18:18+00:00",
-     "new": true,
-     "key": "d826cbbeaa9540e0",
-     "title": "Cyberattacks disrupt LG Energy and derail Japan IPO",
-     "summary": "Cyberattacks caused an LG Energy outage and foiled Japan’s largest IPO."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTTl4MTNlMjdlWmFIMDgwa2pPSUNFSFdhcl9uVmlRLVozc3VlVFk4dkFNNGhlVGdYa3dfUF9lQXRWWlpNbmtjYXdmVk9DUU9qWnZVUmxVbG43YVNiWGV0MTRnMnRlTlJHUUlNMGNOeXVtdkEzckFwVlc5Q1FtVk50YmRrZS01Q2tDZktPSXRnR1psWWtqT2RXeHRYemU2Mk5HVUtMUUZOWUk0QnZqSDVfUTBn?oc=5",
-     "source": "Bloomberg",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-07T09:06:28+00:00",
-     "new": true,
-     "key": "e349af6eeb73d174",
-     "title": "EU considers merger revamp to foster global champions",
-     "summary": "The EU is considering changes to merger policy to help companies compete with US and Chinese rivals."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xyaHJBZVhPQ09IdWdkZ3FkMHN2cnU4Z1BQaWE0eF9obk1DN3BkbU5wSDdQbVFpMzQ4MENOUElQQUxaUjlIRzFaLTF3bV9PcTQ3WW9vM3ljQk1IY3RnTTdqRklzRWlpQmpCWlRYNzBnb19qM0xZcWMxME1xZGpZS29OSWtJTXZnZUtjbG5WRGZUYzNPa2hWTWNISGhxUUJrZG5HVTA1U0tPazU0N0h6YVllaw?oc=5",
-     "source": "Bloomberg",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-07T09:30:11+00:00",
-     "new": true,
-     "key": "e2ac9b9b6537509e",
-     "title": "Morgan Stanley’s Wilson sees Fed supporting stock rebound",
-     "summary": "Morgan Stanley strategist Mike Wilson expects the Fed to add support to a stock-market rebound."
-    },
-    {
-     "url": "https://www.ilsole24ore.com/art/mercedes-trova-l-intesa-i-lavoratori-ora-tocca-volkswagen-AJKYkJeC",
-     "source": "Il Sole 24 Ore Finanza",
-     "feed_name": "Il Sole 24 Ore Finanza",
+     "url": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high?.tsrc=rss",
+     "source": "Bitcoin",
+     "feed_name": "Bitcoin",
      "via": null,
-     "published": "2026-12-07T10:21:00+00:00",
+     "published": "2026-12-07T16:46:02+00:00",
      "new": true,
-     "key": "ef26a57c7b7aed64",
-     "title": "Mercedes reaches agreement with workers on hours",
-     "summary": "Mercedes agreed to increase working hours by 2.5 hours at unchanged pay in exchange for a €7 billion investment."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVd2R1l3SWs3ejNaMXlpcFBRdjNWZktGb3V2TFFhem5xd1ZmRkhxckhQTm1Ya2JITzRuRTdWMG5jWFpZc2pSTFJ3STJHbnhjeUVOcmVpUXNIcVliSS1CS0c3RUdZZnFBX0hwQ0VseVFyRVZFS0RVTHlLbUNUSTlJV0l6ZmtLTXg4TlA0WkhXWmtWNTVCcV94YUV3Sk4?oc=5",
-     "source": "Bloomberg",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-07T08:48:58+00:00",
-     "new": true,
-     "key": "81fe386868fc375a",
-     "title": "Oil steadies after two-day decline",
-     "summary": "Oil prices were steady after a two-day drop as Middle East hostilities continued."
+     "key": "5cc5aa996c044780",
+     "title": "Bitcoin rebounds as AI developers ease security fears",
+     "summary": "Bitcoin recovered from a near-three-year low after AI developers downplayed cryptographic risks, though market fear remained high."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-07T12:01:26.124742+00:00",
-   "input_fingerprint": "sha256:4a567e709bf0be3a14f506e511f2b8a204d7757789fd8c7fc34695e9041fc882",
-   "last_success_at": "2026-12-07T12:01:26.124742+00:00",
-   "error": "Source check failed: CoinDesk",
+   "source_checked_at": "2026-12-07T18:01:37.313418+00:00",
+   "input_fingerprint": "sha256:187ef4a27436435a64beac5161bbd420b8fce35cab38c294a23b558f9a3114fc",
+   "last_success_at": "2026-12-07T18:01:37.313418+00:00",
+   "error": "Source check failed: Les Echos Finance, CoinDesk",
    "tickers": [
     {
      "symbol": "ZURN.SW",
      "label": "Zurich Insurance",
-     "price": 667.6,
-     "change_pct": 1.0,
+     "price": 670.2,
+     "change_pct": 1.39,
      "currency": "CHF",
      "as_of": "2026-12-06T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1289,8 +1236,8 @@
     {
      "symbol": "SXR8.DE",
      "label": "S&P 500 (iShares Core)",
-     "price": 725.06,
-     "change_pct": -0.72,
+     "price": 717.98,
+     "change_pct": -1.69,
      "currency": "EUR",
      "as_of": "2026-12-06T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1300,8 +1247,8 @@
     {
      "symbol": "XDEW.DE",
      "label": "S&P 500 Equal Weight (Xtrackers)",
-     "price": 113.34,
-     "change_pct": -0.26,
+     "price": 112.0,
+     "change_pct": -1.44,
      "currency": "EUR",
      "as_of": "2026-12-06T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1311,8 +1258,8 @@
     {
      "symbol": "SPYY.DE",
      "label": "MSCI ACWI (SPDR)",
-     "price": 285.65,
-     "change_pct": -0.66,
+     "price": 282.95,
+     "change_pct": -1.6,
      "currency": "EUR",
      "as_of": "2026-12-06T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1322,8 +1269,8 @@
     {
      "symbol": "MEUD.PA",
      "label": "Stoxx Europe 600 (Amundi)",
-     "price": 325.35,
-     "change_pct": 0.08,
+     "price": 324.0,
+     "change_pct": -0.34,
      "currency": "EUR",
      "as_of": "2026-12-06T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1333,8 +1280,8 @@
     {
      "symbol": "AYEM.DE",
      "label": "MSCI EM IMI (iShares)",
-     "price": 8.52,
-     "change_pct": -1.75,
+     "price": 8.45,
+     "change_pct": -2.49,
      "currency": "EUR",
      "as_of": "2026-12-06T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1344,8 +1291,8 @@
     {
      "symbol": "GRID.DE",
      "label": "Smart Grid (First Trust)",
-     "price": 51.07,
-     "change_pct": -1.28,
+     "price": 50.1,
+     "change_pct": -3.15,
      "currency": "EUR",
      "as_of": "2026-12-06T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1355,8 +1302,8 @@
     {
      "symbol": "PPFB.DE",
      "label": "PPFB",
-     "price": 67.22,
-     "change_pct": 0.14,
+     "price": 67.06,
+     "change_pct": -0.1,
      "currency": "EUR",
      "as_of": "2026-12-06T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1366,8 +1313,8 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 47570.71,
-     "change_pct": 2.5,
+     "price": 47382.56,
+     "change_pct": 2.1,
      "currency": "USD",
      "as_of": "2026-12-07T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1377,8 +1324,8 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1479.66,
-     "change_pct": 3.38,
+     "price": 1451.0,
+     "change_pct": 1.38,
      "currency": "USD",
      "as_of": "2026-12-07T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1386,12 +1333,22 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 190,
-   "new_count": 8
+   "candidate_count": 232,
+   "new_count": 6
   },
   "media": {
    "briefing": "",
    "items": [
+    {
+     "title": "AI Found 38,000 Flaws And Only 217 Got Fixed: That's Why The Internet Is Crashing | VisualPolitik EN",
+     "url": "https://www.youtube.com/watch?v=MTPbSNpnq7I",
+     "source": "VisualPolitik EN",
+     "kind": "video",
+     "published": "2026-12-07T18:00:23+00:00",
+     "duration_s": null,
+     "new": true,
+     "key": "710ea2c8d1742f51"
+    },
     {
      "title": "Is Motorola... Back?",
      "url": "https://www.youtube.com/watch?v=m4sSThxGQL4",
@@ -1415,10 +1372,10 @@
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-12-07T12:01:26.124742+00:00",
-   "candidate_count": 2,
-   "new_count": 0
+   "source_checked_at": "2026-12-07T18:01:37.313418+00:00",
+   "candidate_count": 3,
+   "new_count": 1
   }
  },
- "scheduled_slot": "2026-12-07T12:00:00.000Z"
+ "scheduled_slot": "2026-12-07T18:00:00.000Z"
 }
