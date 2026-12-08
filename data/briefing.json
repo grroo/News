@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261208T174949469460Z",
- "generated_at": "2026-12-08T17:49:49.469460+00:00",
- "generated_local": "Tue 08 Dec 2026, 18:49",
- "source_checked_at": "2026-12-08T17:49:49.469460+00:00",
+ "edition_id": "ed-20261208T180121833039Z",
+ "generated_at": "2026-12-08T18:01:21.833039+00:00",
+ "generated_local": "Tue 08 Dec 2026, 19:01",
+ "source_checked_at": "2026-12-08T18:01:21.833039+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-12-08T17:49:49.469460+00:00"
+  "run-2026-12-08T18:01:21.833039+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-12-08T17:49:49.469460+00:00"
+  "completed_at": "2026-12-08T18:01:21.833039+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -44,14 +44,19 @@
   {
    "name": "Reuters (via Google News)",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "The Guardian World",
@@ -134,10 +139,10 @@
    "name": "Topic: AI",
    "section": "news",
    "status": "ok",
-   "item_count": 104,
+   "item_count": 106,
    "reason": null,
    "failure": null,
-   "parsed_count": 104,
+   "parsed_count": 106,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -194,10 +199,10 @@
    "name": "Topic: Milano",
    "section": "news",
    "status": "ok",
-   "item_count": 109,
+   "item_count": 110,
    "reason": null,
    "failure": null,
-   "parsed_count": 109,
+   "parsed_count": 110,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -206,10 +211,10 @@
    "name": "Team: PSG",
    "section": "sport",
    "status": "ok",
-   "item_count": 108,
+   "item_count": 106,
    "reason": null,
    "failure": null,
-   "parsed_count": 108,
+   "parsed_count": 106,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -217,14 +222,19 @@
   {
    "name": "Team: équipe de France football",
    "section": "sport",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Team: XV de France rugby",
@@ -422,10 +432,10 @@
    "name": "FT",
    "section": "finance",
    "status": "ok",
-   "item_count": 12,
+   "item_count": 11,
    "reason": null,
    "failure": null,
-   "parsed_count": 12,
+   "parsed_count": 11,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -469,14 +479,19 @@
   {
    "name": "Bloomberg (via Google News)",
    "section": "finance",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "CNBC Markets",
@@ -694,9 +709,9 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.002102,
-  "est_month_usd": 0.19,
-  "forecast_month_usd": 0.19,
+  "est_cost_usd": 0.002229,
+  "est_month_usd": 0.2,
+  "forecast_month_usd": 0.2,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
   "sections": [
    {
@@ -704,60 +719,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5563,
+    "latency_ms": 5690,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0b9f8e2f0fc1b819016b184345556087d2be2a6c1e75ea22d2"
+     "resp_0313a54acf6a08df016b1845f9502087d1bc2a645d1b815e55"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3251,
-    "output_tokens": 497,
-    "reasoning_tokens": 0
+    "cache_write_tokens": 3299,
+    "output_tokens": 699,
+    "reasoning_tokens": 177
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 3039,
+    "latency_ms": 4045,
     "unknown": false,
     "provider_request_ids": [
-     "resp_01b8621847f2ae1f016b184349f43887d2a8b59a0f8b9af32d"
+     "resp_0803fa89302b1f18016b1845fe5a0087d191cc3b719fee0fed"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3535,
-    "output_tokens": 359,
-    "reasoning_tokens": 0
+    "cache_write_tokens": 3492,
+    "output_tokens": 507,
+    "reasoning_tokens": 344
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 6189,
+    "latency_ms": 5386,
     "unknown": false,
     "provider_request_ids": [
-     "resp_073cc59d52478a94016b18434cff6487d2a6ba7d2bed47fe0b"
+     "resp_080a57e915f86af9016b184602695087d1854e20a0565ff109"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3401,
-    "output_tokens": 799,
-    "reasoning_tokens": 290
+    "cache_write_tokens": 3390,
+    "output_tokens": 705,
+    "reasoning_tokens": 307
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 10187,
-  "output_tokens": 1655,
-  "reasoning_tokens": 290,
+  "cache_write_tokens": 10181,
+  "output_tokens": 1911,
+  "reasoning_tokens": 828,
   "recorded_month_to_date": {
    "month_utc": "2026-12",
-   "recorded_runs": 37,
-   "attempts": 111,
-   "known_cost_usd": 0.081462,
+   "recorded_runs": 38,
+   "attempts": 114,
+   "known_cost_usd": 0.083691,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -766,362 +781,189 @@
   "news": {
    "briefing": [
     {
-     "text": "A U.S. indictment alleges that people linked to Singapore-based Megaspeed conspired to divert Nvidia AI chips to China, sharpening scrutiny of export-control enforcement. The reports describe charges and allegations, not proven guilt.",
+     "text": "A report on a draft US defense memo says the Pentagon is preparing to suspend some support for Ukraine, a potentially consequential shift in the war and transatlantic policy.",
      "sources": [
       {
-       "key": "bbc82080d61d613e",
-       "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
+       "key": "d4050704172b9e4a",
+       "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+       "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html",
+       "source": "Le Monde",
        "via": null
+      }
+     ]
+    },
+    {
+     "text": "Microsoft President Brad Smith is calling for AI regulation, arguing policymakers should not wait; separately, the New York Times has sued xAI over alleged Grok copyright infringement.",
+     "sources": [
+      {
+       "key": "3e450656aba6aac1",
+       "title": "Microsoft president calls for AI regulation: ‘We should not wait’ - Nextgov/FCW",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM1AzbEFFQVFBN1dEZWUyaFROMVRLME1icEtRZHg0UlBEVll3MDNMUjJaUnlQeFFRRUpRVEIzX1RaVXI5UnZxc3p2QllaSUZNM1ZVLVhlaUV5LXQ3dFhtaE0wd2ZHc3VMTjMwOW1BR0FNU1ZWQnZibjZEY2lDd0dzemJMRWF5ZS1yZHNGcjVTQk9LX1R2am1EUk10RF9PRXFFeHZVZG85Qk0xY3cxWkhKb25DeHVOaWp2dERqcG1fWQ?oc=5",
+       "source": "Nextgov/FCW",
+       "via": "Google News"
       },
       {
-       "key": "3259c54fe244d226",
-       "title": "Justice Department accuses three people of conspiring to smuggle AI chips to China - NBC News",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeENPeTJKdU5XMDZjbGNsQmpLdFRhX1ZMQmtlS2F4dUIyVEwwcnZnNTh1S1FiTjdZUTlGeVU5ZC05Y3VTLVdqUWhnVFBCOTFQM29MTUNoOWhjN1dUVGVzVElpRlcwV09Td2FqdGtOdkdqNlkzMlZxME5oVFgxU3VmMEJ1SG1yV3ZXaWNBOW44cmZtMmlmLTNqQWwtRVAwdjVISnZOeERjV2ZjTHNqTGs2cnpfcTNyTVhBdXFqQ2Vwb2xGcnJiY1VBcQ?oc=5",
-       "source": "NBC News",
+       "key": "d26d781871da207d",
+       "title": "NYT sues SpaceX AI unit, alleging Grok copyright infringement - Axios",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SbXFtS0JfTnFCZGZpTlFzMFNyaEIyQXBvbEJ3c1hwS2taN09QaUVEYUY1MWlaNHQtUHlMNHpxYnZhVEZNcWg2OFJfZ1lSbUZ6Yzk0R0pZY2I4T3RyX1hBWUhVbjkwRUV1MjJUYlowVTF1NzVmNnVWcWp0RQ?oc=5",
+       "source": "Axios",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Microsoft President Brad Smith urged governments to regulate AI before a catastrophic incident, arguing that action should not wait for a disaster.",
+     "text": "Syria marked two years since the fall of Bashar al-Assad, with celebrations in Damascus alongside remembrance of those killed and disappeared; the country’s future remains uncertain.",
      "sources": [
       {
-       "key": "9445f8f074642ab0",
-       "title": "World on borrowed time with AI safety, Microsoft warns",
-       "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
+       "key": "deeca38a7f44b52e",
+       "title": "Les espoirs des Syriens pour leur pays, deux ans après la chute du régime de Bachar Al-Assad",
+       "url": "https://www.lemonde.fr/international/article/2026/12/08/les-espoirs-des-syriens-pour-leur-pays-deux-ans-apres-la-chute-du-regime-de-bachar-al-assad_6819531_3210.html",
+       "source": "Le Monde",
        "via": null
       }
      ]
     },
     {
-     "text": "Italy says it will renew its decree authorising aid to Ukraine, with a government official citing continued support for Kyiv.",
+     "text": "Bloomberg reports Amazon shoppers are turning to ChatGPT and Gemini rather than Alexa for AI, a sign of intensifying competition over consumer assistants.",
      "sources": [
       {
-       "key": "5bc3c6a3169d2f06",
-       "title": "Fazzolari, il decreto per l'invio degli aiuti all'Ucraina sarà rinnovato",
-       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/fazzolari-il-decreto-per-linvio-degli-aiuti-allucraina-sara-rinnovato_f7c57ee1-70ff-48ca-a21f-5c131e81ee42.html",
-       "source": "ANSA Top News",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "Estonia’s defence minister questioned whether NATO would be ready to deter a Russian attack by 2030, underscoring concern about alliance preparedness.",
-     "sources": [
-      {
-       "key": "d3ae6c9bb387e1c1",
-       "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-       "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "French Prime Minister Sébastien Lecornu announced €500 million in measures to support young people amid student protests, according to ANSA.",
-     "sources": [
-      {
-       "key": "59659048671945c8",
-       "title": "La Francia tenta di sedare la protesta degli studenti con un piano da 500 mln di euro",
-       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/la-francia-tenta-di-sedare-la-protesta-degli-studenti-con-un-piano-da-500-mln_6b5070f2-2a4b-4b02-a5f1-5988e9fdd8ff.html",
-       "source": "ANSA Top News",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "Italian government bonds outperformed Bunds: the BTP-Bund spread closed at 98 basis points as Italy’s 10-year yield fell five basis points to 4.16%.",
-     "sources": [
-      {
-       "key": "f23dcfe795a00a70",
-       "title": "Lo spread Btp-Bund chiude in calo a 98 punti base",
-       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/lo-spread-btp-bund-chiude-in-calo-a-98-punti-base_3605ed73-5365-41c7-b749-6268438e5634.html",
-       "source": "ANSA Top News",
-       "via": null
-      }
-     ]
-    }
-   ],
-   "items": [
-    {
-     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "feed_name": "BBC World",
-     "via": null,
-     "published": "2026-12-08T17:25:56+00:00",
-     "new": true,
-     "key": "bbc82080d61d613e",
-     "title": "Executive linked to Megaspeed charged over alleged Nvidia chip diversion to China",
-     "summary": "A Megaspeed-linked executive was charged in a U.S. case alleging an effort to divert Nvidia chips to China."
-    },
-    {
-     "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "feed_name": "BBC World",
-     "via": null,
-     "published": "2026-12-08T17:47:05+00:00",
-     "new": true,
-     "key": "9445f8f074642ab0",
-     "title": "Microsoft president calls for action on AI safety",
-     "summary": "Brad Smith said governments should act on AI safety before a catastrophic incident forces the issue."
-    },
-    {
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/fazzolari-il-decreto-per-linvio-degli-aiuti-allucraina-sara-rinnovato_f7c57ee1-70ff-48ca-a21f-5c131e81ee42.html",
-     "source": "ANSA Top News",
-     "feed_name": "ANSA Top News",
-     "via": null,
-     "published": "2026-12-08T17:28:48+00:00",
-     "new": true,
-     "key": "5bc3c6a3169d2f06",
-     "title": "Italy to renew decree authorising aid to Ukraine",
-     "summary": "An Italian government official said the decree for sending aid to Ukraine will be renewed."
-    },
-    {
-     "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "feed_name": "BBC World",
-     "via": null,
-     "published": "2026-12-08T17:18:43+00:00",
-     "new": true,
-     "key": "d3ae6c9bb387e1c1",
-     "title": "Estonia questions NATO readiness against Russia by 2030",
-     "summary": "Estonia’s defence minister questioned whether NATO could fend off a Russian attack before 2030."
-    },
-    {
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/la-francia-tenta-di-sedare-la-protesta-degli-studenti-con-un-piano-da-500-mln_6b5070f2-2a4b-4b02-a5f1-5988e9fdd8ff.html",
-     "source": "ANSA Top News",
-     "feed_name": "ANSA Top News",
-     "via": null,
-     "published": "2026-12-08T17:22:25+00:00",
-     "new": true,
-     "key": "59659048671945c8",
-     "title": "France announces €500 million youth support plan",
-     "summary": "Sébastien Lecornu announced new youth-support measures worth €500 million amid student protests."
-    },
-    {
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/lo-spread-btp-bund-chiude-in-calo-a-98-punti-base_3605ed73-5365-41c7-b749-6268438e5634.html",
-     "source": "ANSA Top News",
-     "feed_name": "ANSA Top News",
-     "via": null,
-     "published": "2026-12-08T17:09:41+00:00",
-     "new": true,
-     "key": "f23dcfe795a00a70",
-     "title": "Italy’s BTP-Bund spread narrows to 98 basis points",
-     "summary": "The spread closed at 98 basis points as Italy’s 10-year yield fell five basis points to 4.16%."
-    }
-   ],
-   "reviewed_count": 35,
-   "state": "degraded",
-   "source_checked_at": "2026-12-08T17:49:49.469460+00:00",
-   "input_fingerprint": "sha256:1390dfa1bbdea66943d6098d114b3ac12ba8a4990ab189291477054222022540",
-   "last_success_at": "2026-12-08T17:49:49.469460+00:00",
-   "error": "Source check failed: The Guardian World",
-   "candidate_count": 472,
-   "new_count": 6
-  },
-  "sport": {
-   "briefing": [
-    {
-     "text": "PSG visit Aston Villa in the Champions League tonight, with the match kicking off at 21:00 French time. Vitinha is expected to make his 60th consecutive Champions League appearance for the club.",
-     "sources": [
-      {
-       "key": "ee15969f67f31d8a",
-       "title": "Vitinha dans le top 3 de Luis Enrique",
-       "url": "https://www.culturepsg.com/news/statistiques/vitinha-dans-le-top-3-de-luis-enrique/61820",
-       "source": "CulturePSG",
-       "via": null
-      },
-      {
-       "key": "a17dcb58baa3025c",
-       "title": "DIRECT. Aston Villa-PSG: suivez le match de la 6e journée de Ligue des champions en live - RMC Sport",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObEhKLV8xX05SaE9SaUtVbl95TmpiaXU0TGxvR3g2bnZjRFJTTmZoR09VOTdKd0k1X25zMkZDRVQwTnF0NWthZXJoTmwzRjZIWFdEMnhSVk41bmdWbWprNjQ5TzBSdXFnYmhrdTBxWENoNGY4VHpkUE9XNkpqU0Z6MnFCMG42TGxocDZ2SlBILVNUS3dXZ1gzak9MZWNhcFltUFNKVTB0ME5hSzE0OVFfc19zWnRWQzNJX1NjRXhxci1QRld2UGQ4V2RVelpzS0FvQ3ZqTzdGNEpOWUhGb29LSHJ1Z3UyQm41U21jbEh1LVdlWDRReXc?oc=5",
-       "source": "RMC Sport",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Paris’s young side also face Aston Villa in the Youth League this afternoon, looking to respond after losing to Roma in the previous round.",
-     "sources": [
-      {
-       "key": "40210dcdd41caa93",
-       "title": "Aston Villa/PSG (Youth League), composition, chaîne TV et présentation",
-       "url": "https://www.culturepsg.com/news/formation/aston-villa-psg-youth-league-composition-chaine-tv-et-presentation/61817",
-       "source": "CulturePSG",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "Ousmane Dembélé’s new positioning is drawing scrutiny as both a potential solution and a tactical problem for PSG.",
-     "sources": [
-      {
-       "key": "7a9160865a34f0c5",
-       "title": "PSG : pourquoi le repositionnement d’Ousmane Dembélé est autant un problème qu’une solution - Le Figaro",
-       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMFNZdmRKeXNmYzBZa1BzZWNhQldhMi1fcVNGZUtNNGY0cUlHaUpqbzVqRTFmcVctNC1aNEJ0dVFKekoydHlGeDdqYkN6QXV3UGVXRVlWa21XaE5uZVVEdHZIbU5iMnc4MFJkcE94NmFBdWlHZ0NSU1NBN1gxckRQUm9jZGZfdDAxbGpqY1NHU3dXaVpya21uREc2MC13ZEo0ZkdEVkhEYlNzNkxENGZsdGprV05PaUk2NzZ2VDRZQUNkZ3FMZ3RqcVBOSWVVTU02LTBhNFJuTVdwQ1hsTGZMOEVHRnpMcHlIbFBrQlU4bw?oc=5",
-       "source": "Le Figaro",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Former France coach Didier Deschamps has received a Peace Prize, according to L’Équipe.",
-     "sources": [
-      {
-       "key": "65cb49e00e0f26d3",
-       "title": "Ancien sélectionneur des Bleus, Didier Deschamps récompensé d'un prix de la Paix - L'Équipe",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQnM4VWtKMEE5OWl4X2U2SlcySllabHlKby1ucW5rekdHMy04b2JQWUFnVC04bjlzUzYtRjFOTDJRVmR1MGE4dFlab0I1bGFWaG5yS3g0QzRTV1dFRFV5eV9LLTZUNTFyYUVobEhPQ3MwZzlUYU1aVDFNU01aVC1RVGVubllsWDh5clAtaHFEUU1BZ0tFMlp0RkNoeXlVZU9qY3BLQ0wxWVlHSlBFSmVPVHdxcFVlMHFMa25fUm5iTzJwY1lXYW9UaWJR?oc=5",
-       "source": "L'Équipe",
-       "via": "Google News"
-      }
-     ]
-    }
-   ],
-   "items": [
-    {
-     "url": "https://www.culturepsg.com/news/statistiques/vitinha-dans-le-top-3-de-luis-enrique/61820",
-     "source": "CulturePSG",
-     "feed_name": "CulturePSG",
-     "via": null,
-     "published": "2026-12-08T15:19:51+00:00",
-     "new": true,
-     "key": "ee15969f67f31d8a",
-     "title": "Vitinha in Luis Enrique’s top three",
-     "summary": "Vitinha is expected to play his 60th consecutive Champions League match for PSG."
-    },
-    {
-     "url": "https://www.culturepsg.com/news/formation/aston-villa-psg-youth-league-composition-chaine-tv-et-presentation/61817",
-     "source": "CulturePSG",
-     "feed_name": "CulturePSG",
-     "via": null,
-     "published": "2026-12-08T12:49:00+00:00",
-     "new": true,
-     "key": "40210dcdd41caa93",
-     "title": "Aston Villa–PSG Youth League: preview and team details",
-     "summary": "PSG’s youth side visit Aston Villa after losing 2–1 to Roma in their previous match."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObEhKLV8xX05SaE9SaUtVbl95TmpiaXU0TGxvR3g2bnZjRFJTTmZoR09VOTdKd0k1X25zMkZDRVQwTnF0NWthZXJoTmwzRjZIWFdEMnhSVk41bmdWbWprNjQ5TzBSdXFnYmhrdTBxWENoNGY4VHpkUE9XNkpqU0Z6MnFCMG42TGxocDZ2SlBILVNUS3dXZ1gzak9MZWNhcFltUFNKVTB0ME5hSzE0OVFfc19zWnRWQzNJX1NjRXhxci1QRld2UGQ4V2RVelpzS0FvQ3ZqTzdGNEpOWUhGb29LSHJ1Z3UyQm41U21jbEh1LVdlWDRReXc?oc=5",
-     "source": "RMC Sport",
-     "feed_name": "Team: PSG",
-     "via": "Google News",
-     "published": "2026-12-08T17:40:03+00:00",
-     "new": true,
-     "key": "a17dcb58baa3025c",
-     "title": "Aston Villa–PSG: Champions League match live",
-     "summary": "PSG face Aston Villa in the sixth round of the Champions League on Tuesday evening."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMFNZdmRKeXNmYzBZa1BzZWNhQldhMi1fcVNGZUtNNGY0cUlHaUpqbzVqRTFmcVctNC1aNEJ0dVFKekoydHlGeDdqYkN6QXV3UGVXRVlWa21XaE5uZVVEdHZIbU5iMnc4MFJkcE94NmFBdWlHZ0NSU1NBN1gxckRQUm9jZGZfdDAxbGpqY1NHU3dXaVpya21uREc2MC13ZEo0ZkdEVkhEYlNzNkxENGZsdGprV05PaUk2NzZ2VDRZQUNkZ3FMZ3RqcVBOSWVVTU02LTBhNFJuTVdwQ1hsTGZMOEVHRnpMcHlIbFBrQlU4bw?oc=5",
-     "source": "Le Figaro",
-     "feed_name": "Team: PSG",
-     "via": "Google News",
-     "published": "2026-12-08T17:34:18+00:00",
-     "new": true,
-     "key": "7a9160865a34f0c5",
-     "title": "Why Dembélé’s repositioning is both problem and solution for PSG",
-     "summary": "The analysis examines the tactical trade-offs of Ousmane Dembélé’s new role at PSG."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQnM4VWtKMEE5OWl4X2U2SlcySllabHlKby1ucW5rekdHMy04b2JQWUFnVC04bjlzUzYtRjFOTDJRVmR1MGE4dFlab0I1bGFWaG5yS3g0QzRTV1dFRFV5eV9LLTZUNTFyYUVobEhPQ3MwZzlUYU1aVDFNU01aVC1RVGVubllsWDh5clAtaHFEUU1BZ0tFMlp0RkNoeXlVZU9qY3BLQ0wxWVlHSlBFSmVPVHdxcFVlMHFMa25fUm5iTzJwY1lXYW9UaWJR?oc=5",
-     "source": "L'Équipe",
-     "feed_name": "Team: équipe de France football",
-     "via": "Google News",
-     "published": "2026-12-08T17:42:37+00:00",
-     "new": true,
-     "key": "65cb49e00e0f26d3",
-     "title": "Didier Deschamps receives a Peace Prize",
-     "summary": "Former France manager Didier Deschamps has been awarded a Peace Prize."
-    }
-   ],
-   "reviewed_count": 35,
-   "state": "healthy",
-   "source_checked_at": "2026-12-08T17:49:49.469460+00:00",
-   "input_fingerprint": "sha256:f477eaf6801dc5f4b10ff6853ededecce7165e608917029d997eb359436f4266",
-   "last_success_at": "2026-12-08T17:49:49.469460+00:00",
-   "candidate_count": 343,
-   "new_count": 5
-  },
-  "finance": {
-   "briefing": [
-    {
-     "text": "The ECB is watching the surge in data-centre and private-credit financing tied to the AI boom, a growing area of potential financial-stability concern.",
-     "sources": [
-      {
-       "key": "ab9e62d6bc806d1d",
-       "title": "Data centers, crédit privé : la BCE monte la garde face à la fièvre du financement de l'IA - Les Echos",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWnFfOHI2M044OGZxVFlWUzJ5QXJFZ2JsWWVRZ2djMWtLTGxXbU9PbFFrbTlKNUVkUlNOY1F4NTk3YXkzdF94dEhSYVNmdGk4TEc5RWZQalV0c05GU0tYZXpRbDdTd0NUZlRSWGdXVFRUZW5CekdYY3lMR1EwMHVfbzJKXzR2UGsxb3BFdGFwR09kanJhckd5Z0N3T00zQW1QblhPSlFBRU1xTHQ4ZWJkS294Y1RtRERYaXpzX3c1dkV0RDlOOUVwZmhIVlZsNUVHR3VlS2Fxcmt0QWl5QnhrYUNlLVh0MEk?oc=5",
-       "source": "Les Echos",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "French sovereign debt is being described as a weak link in global markets, keeping France’s fiscal and political risk in focus.",
-     "sources": [
-      {
-       "key": "2514ab64e849f857",
-       "title": "« Nous évitons la France, comme tout le monde »﻿ : pourquoi la dette française est devenu le maillon faible sur les marchés mondiaux - Les Echos",
-       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNU1dlazZoTEhPS2FBOUp0XzRIYnprank0YWJPMmljSGxxWks5SzBzV1RQTktXOWFQcW43TnFSb1c5MkZUZ2IyVnIzWWYwRlowSVhNcEZmdnh4ZmtHajlXXy1XRmk1MmxWb0g3QkxuTVNNUlRsTjQzZ29DWDNMNDdPM3c1Zl9lcjU0NmtLM2FGY0dWSjFhbU93Wk5tTnRoR0RtUFNtbnBqUHdQd1dHeXNSa0MwcklDeTFCNHhPZUVLbC1zWXBGVWhtZGlRc3VUZ2JMcGJoVWxTSC1BVFhIN2VzTlk4WWZqaTdSbU85ajdOWXItbGdRVU9KRVgzdDM1Y0xLb2pnS2hJNl8xMjRoeEFVX1hVWHNwaEpsVGZV?oc=5",
-       "source": "Les Echos",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "US equity futures rose as Nvidia rebounded after a four-day slide, offering a pause in the recent pressure on the AI trade.",
-     "sources": [
-      {
-       "key": "5376476454850b43",
-       "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout - Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTkzNGdHTEhpeXlZQVhRZlp5TGtNRjZpZWFDcW1kaHcwZlROTVBSUjBqb0xYRGZwaUN2ZHpzVXF0NUtRYkRsaUt2RGxDTVZoSFFJVXFIUnVwZU5rM09jUkJSWUV4WUNJZzhBMU1PZ1hhdXdWV1FpbXhLOXltR2MzT2NRd09QT1BfWjNjVDVuWVRDSmFfQ21oeWhSbnkwVnR1bGlaSHFhZGVPcFJs?oc=5",
+       "key": "6ca73e46c710abce",
+       "title": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini - Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb01IVDZEbzRudlg1WVFwWDk1VkF3WlZjOHVqM2JxYlZHM3pQZmRtelFYYUY1d3VuZzhIRnd5QmtvTnNub2tVcnFacHV4ekdpV1NUc1A5TEZ1TnE5a0FVdS1sd1hxcGd5dVhXSm5aOVlKdzRPaWd4MDJIbzltNjc5NHh1N0xYV0xFLVRsQW9rR1J2TXhvSnAzMlpyaEJvR1lfTGF1VVZsNjFJZGNOS2c?oc=5",
        "source": "Bloomberg",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "AI-related import growth is keeping the US trade deficit under pressure, highlighting the trade implications of the investment boom.",
+     "text": "Milan’s market ended broadly unchanged, with Amplifon rising and Stellantis falling sharply, according to ANSA.",
      "sources": [
       {
-       "key": "e2699dbeaccd7a05",
-       "title": "AI-related surge in imports keeps US trade deficit under pressure - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDR6cHVocXo1UGEzU0lIZ0tGdUY2RDhLV3hWS1Z6SnNWdngxZVZDc2xWYmFwUDZKZ2NCNVV0RHIxUEs4V093aDJQQzhGNE5meEhsNUthdTlsU3hPUWtUM2laaklsREhsYUloVHZyMUZWNlYxQkFoMDl2c2V5ZmR3eHg2YmZyUWZDM01LejE4ZGZsNUMtamdWTmZyN0kxaFg1MlIwMA?oc=5",
-       "source": "Reuters",
+       "key": "e223a822edad059d",
+       "title": "Borsa: Milano invariata, corre Amplifon, Stellantis a picco - ANSA",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa3Y1Vkc3OGI0SU1tSGd2cFpoTjdDYVZpRnZqcS11NFlkaFo5ODh5d2lNSnhNa2lhTC10bFFIcU1mZFh4OWh4eHJWQzk1X1dfdmdldjU0aHBkT0hSU2FKZllxTFh4WU5vdWEwMGxYZVZEMzFwbDBCdHc3TFhGWk9NelllVjg1OWtiaGhCVTBwWjM3RThtd0E0b1k2aFhCV1VBbWViU1BTZ1ZBcnJkbWo1X0tBclJMZkhPWDlMbm5Rd2c1Z1IzdVBtckdud3B5dzR4V2hpSzdnUmFnU0pnd1N2d0ZiOWtnUdIB6wFBVV95cUxOTzNZY2NYd0JKbUF6R25LQXQyc09URG04QlY5NTBMdnkwWVUxZkFYQmdDc2RoVWVLcXpQS3pRUElpQ1BCRHp1THBfdGgzUDhKTEFyc0FpYXdIU2dIX3pXaUROLVJqTVB0T2xfdVNhNmhtTEt0bDNOdUhFbzktcTBDNGpwVXlVc1hMVmFoVDRfQmdqenFYeDJmeTJneXJVbm05V1h5b1h0Vm1lTXp6MlVKUk01ZWI3LTR6UUt2eHBhLVdOT2c0X3ZBX0kzN1pQU1VBb1VjSWNrTEY0NXhlaHZZcjVDcUNPY1hYYk9R?oc=5",
+       "source": "ANSA",
        "via": "Google News"
       }
      ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-08T17:20:34+00:00",
+     "new": true,
+     "key": "d4050704172b9e4a",
+     "title": "Ukraine war: latest developments",
+     "summary": "Le Monde reports that a draft US defense memo says the Pentagon is preparing to suspend some support for Ukraine."
     },
     {
-     "text": "A major player’s departure could unsettle France’s construction-guarantee insurance market, while stronger mutual-insurer profits may reopen debate over pricing.",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM1AzbEFFQVFBN1dEZWUyaFROMVRLME1icEtRZHg0UlBEVll3MDNMUjJaUnlQeFFRRUpRVEIzX1RaVXI5UnZxc3p2QllaSUZNM1ZVLVhlaUV5LXQ3dFhtaE0wd2ZHc3VMTjMwOW1BR0FNU1ZWQnZibjZEY2lDd0dzemJMRWF5ZS1yZHNGcjVTQk9LX1R2am1EUk10RF9PRXFFeHZVZG85Qk0xY3cxWkhKb25DeHVOaWp2dERqcG1fWQ?oc=5",
+     "source": "Nextgov/FCW",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-08T17:24:00+00:00",
+     "new": true,
+     "key": "3e450656aba6aac1",
+     "title": "Microsoft president calls for AI regulation",
+     "summary": "Microsoft President Brad Smith says policymakers should not wait to regulate AI."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SbXFtS0JfTnFCZGZpTlFzMFNyaEIyQXBvbEJ3c1hwS2taN09QaUVEYUY1MWlaNHQtUHlMNHpxYnZhVEZNcWg2OFJfZ1lSbUZ6Yzk0R0pZY2I4T3RyX1hBWUhVbjkwRUV1MjJUYlowVTF1NzVmNnVWcWp0RQ?oc=5",
+     "source": "Axios",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-08T17:48:36+00:00",
+     "new": true,
+     "key": "d26d781871da207d",
+     "title": "New York Times sues xAI over alleged Grok copyright infringement",
+     "summary": "The New York Times has sued SpaceX’s AI unit, alleging that Grok infringed its copyrights."
+    },
+    {
+     "url": "https://www.lemonde.fr/international/article/2026/12/08/les-espoirs-des-syriens-pour-leur-pays-deux-ans-apres-la-chute-du-regime-de-bachar-al-assad_6819531_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-08T17:47:30+00:00",
+     "new": true,
+     "key": "deeca38a7f44b52e",
+     "title": "Syrians reflect on their country two years after Assad’s fall",
+     "summary": "Damascus marked the anniversary of the regime’s fall with celebrations and remembrance of victims and the disappeared."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb01IVDZEbzRudlg1WVFwWDk1VkF3WlZjOHVqM2JxYlZHM3pQZmRtelFYYUY1d3VuZzhIRnd5QmtvTnNub2tVcnFacHV4ekdpV1NUc1A5TEZ1TnE5a0FVdS1sd1hxcGd5dVhXSm5aOVlKdzRPaWd4MDJIbzltNjc5NHh1N0xYV0xFLVRsQW9rR1J2TXhvSnAzMlpyaEJvR1lfTGF1VVZsNjFJZGNOS2c?oc=5",
+     "source": "Bloomberg",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-08T17:50:53+00:00",
+     "new": true,
+     "key": "6ca73e46c710abce",
+     "title": "Amazon shoppers turn to ChatGPT and Gemini over Alexa",
+     "summary": "Bloomberg reports that shoppers are bypassing Alexa in favor of ChatGPT and Gemini."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa3Y1Vkc3OGI0SU1tSGd2cFpoTjdDYVZpRnZqcS11NFlkaFo5ODh5d2lNSnhNa2lhTC10bFFIcU1mZFh4OWh4eHJWQzk1X1dfdmdldjU0aHBkT0hSU2FKZllxTFh4WU5vdWEwMGxYZVZEMzFwbDBCdHc3TFhGWk9NelllVjg1OWtiaGhCVTBwWjM3RThtd0E0b1k2aFhCV1VBbWViU1BTZ1ZBcnJkbWo1X0tBclJMZkhPWDlMbm5Rd2c1Z1IzdVBtckdud3B5dzR4V2hpSzdnUmFnU0pnd1N2d0ZiOWtnUdIB6wFBVV95cUxOTzNZY2NYd0JKbUF6R25LQXQyc09URG04QlY5NTBMdnkwWVUxZkFYQmdDc2RoVWVLcXpQS3pRUElpQ1BCRHp1THBfdGgzUDhKTEFyc0FpYXdIU2dIX3pXaUROLVJqTVB0T2xfdVNhNmhtTEt0bDNOdUhFbzktcTBDNGpwVXlVc1hMVmFoVDRfQmdqenFYeDJmeTJneXJVbm05V1h5b1h0Vm1lTXp6MlVKUk01ZWI3LTR6UUt2eHBhLVdOT2c0X3ZBX0kzN1pQU1VBb1VjSWNrTEY0NXhlaHZZcjVDcUNPY1hYYk9R?oc=5",
+     "source": "ANSA",
+     "feed_name": "Topic: Milano",
+     "via": "Google News",
+     "published": "2026-12-08T17:05:00+00:00",
+     "new": true,
+     "key": "e223a822edad059d",
+     "title": "Milan stocks end flat as Amplifon rises and Stellantis slides",
+     "summary": "Milan’s market was little changed, with Amplifon gaining and Stellantis falling sharply."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdy1HQy1sUU9nUnRWdG82aGIzYml1Z19OcjVPajVjVXJKdHVGNkR6ZGV3OG9PY2NWdndrcTZicE03OVUyZUcxWWE5UHd3RkhDUXRURUpBaGFrREhQT2c4NXNaX3RpY2lDYzU0aXFQQWZ6U0M4UW1vbWdFVV9iM3VXTEE0aE1kc3lDSnNDOXF1V3VMdHNkRmpVcUNfd1NFUE0?oc=5",
+     "source": "ABC11 News",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-08T17:43:57+00:00",
+     "new": true,
+     "key": "24460d6d5c3d29fe",
+     "title": "Microsoft president warns AI is slipping beyond control",
+     "summary": "Microsoft’s president warned that AI is slipping beyond human control."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWlDOTBpNkZSeU5QbkhPbUdmb1NhblZ1dUNpZ0ZnS0JDdzJGVDkzVUdhbThYYmRCeTRndTExSFdwVXdsMUpFZ0c5SW9Templel94OG5kMm04RERSZkdRczJXTlptOVpiUUZtcl9xUGdUWERXVDNpYUFsdjVWdnl4MjVtOXJWdkdRM3hNNlVGU0RNWk5HRGJlZzlwTE5LMmxkNTVjdDAzbm1PQjVuYlhyejQ5TTV2RXNyNEh5ei1zSGpMQnNHejd2Q2pYZFNzUQ?oc=5",
+     "source": "GeekWire",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-08T17:39:40+00:00",
+     "new": true,
+     "key": "2abcb300dc9f61e5",
+     "title": "Overland AI raises $360 million for autonomous military vehicles",
+     "summary": "Overland AI raised $360 million at a $1.5 billion valuation and plans a factory for autonomous military vehicles."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2026-12-08T18:01:21.833039+00:00",
+   "input_fingerprint": "sha256:e52fb89376ec2489f171a664e2690c3b59987647152b178941c9fa387cabaf6a",
+   "last_success_at": "2026-12-08T18:01:21.833039+00:00",
+   "error": "Source check failed: Reuters (via Google News), The Guardian World",
+   "candidate_count": 373,
+   "new_count": 8
+  },
+  "sport": {
+   "briefing": [
+    {
+     "text": "PSG visit Aston Villa in the Champions League tonight, with the live preview framing the match as a chance to resume their push for first place. Vitinha is expected to start and is set to make his 60th consecutive Champions League appearance for the club.",
      "sources": [
       {
-       "key": "34ea1460eada2aa0",
-       "title": "Assurance-construction : comment le départ d'un de ses principaux acteurs pourrait destabiliser le marché de la garantie décennale - Les Echos",
-       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPaWJNNGRyZ0VpZXRLaldtb2hBNm5PVTFzWGttSy1ySXhqS0p0NlowOVRSTGJXNTVMRUR1ZE5EUW1rZG1USjFSa19ERFN4bExxQ1Vqd3IwWkd3SVFNZ2lPZHVuR0NaTl8zMlBpQTJWRFItTlJLUkRsdnNxd3JJNGkxXzYzQU9fZzBBQm5fbzlHYk03T0FMNzRjNTZwVVQ5N1B4TEIwcVhLanYtTkE4Y18tTGlROHJSTEFtdWEzSW5JT1F1cDlMU3FTZnVkRlhfb2RIVUJBZVdHUS0wQi11OE50eE82UTBtTzF5ckJLN3h5QmRvM3VlcGM2czFnMVEwS2xGRFRwM3p0VDYzcjRzUlBFOXA4TUoyVUNtSGx0Vjdn?oc=5",
-       "source": "Les Echos",
+       "key": "163985a2d55952bc",
+       "title": "EN DIRECT Aston Villa - PSG : Paris dans son jardin anglais pour repartir à l’assaut de la 1re place… Suivez le match avec nous dès 20h45 - Yahoo Actualités",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NYnpHSy15LVhDMmxJVUwxZ1JwU25wRUY4NUtudEVFYVFzYmFaZE5uSVFyYXlPMGJpcV8zalk0OEpXLTFwSU1qYzdvZXFrcXlmdjNKQ1NyVnBPZ3RuY3RFOU1ZTGNuYkRZdzF3blhWUlZxaWlsYmRBWQ?oc=5",
+       "source": "Yahoo Actualités",
        "via": "Google News"
       },
       {
-       "key": "6bf8a2907b5b389e",
-       "title": "Mutuelles : le rebond des profits pourrait relancer le débat sur les tarifs - Les Echos",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTXJDOThwekRKam5RaThTM0I2MEc4SjhpRDVEU0cwVzM1bFhwbVpRM0xCTEl0Ny16NWExc2ZPdEJXU3kxOUh4c0dFZ0U0OWFldGZQWGh5XzUyc0tXazVYZUwyS1hNTjAzOWtNMTZieUYwZWNla3pWMHlUT1VFTVV3enpKd1NXQkRxUVJzWXp4SU91TnJPQjUyRlZrRko5RDdZc2Z2LXVjZUMzR1RkcG9ydUUzWnNMOHFiT004Wmsza0xIRlJGVGN1dm9XY2VNdldhVW14LWVR?oc=5",
-       "source": "Les Echos",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "The US has issued final rules allowing private equity into retirement funds, a policy win for the industry but short of its initial ambitions.",
-     "sources": [
-      {
-       "key": "a97a55cb00b6bdfb",
-       "title": "US announces final rules opening up retirement funds to private equity",
-       "url": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
-       "source": "FT Markets",
+       "key": "ee15969f67f31d8a",
+       "title": "Vitinha dans le top 3 de Luis Enrique",
+       "url": "https://www.culturepsg.com/news/statistiques/vitinha-dans-le-top-3-de-luis-enrique/61820",
+       "source": "CulturePSG",
        "via": null
       }
      ]
@@ -1129,100 +971,203 @@
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWnFfOHI2M044OGZxVFlWUzJ5QXJFZ2JsWWVRZ2djMWtLTGxXbU9PbFFrbTlKNUVkUlNOY1F4NTk3YXkzdF94dEhSYVNmdGk4TEc5RWZQalV0c05GU0tYZXpRbDdTd0NUZlRSWGdXVFRUZW5CekdYY3lMR1EwMHVfbzJKXzR2UGsxb3BFdGFwR09kanJhckd5Z0N3T00zQW1QblhPSlFBRU1xTHQ4ZWJkS294Y1RtRERYaXpzX3c1dkV0RDlOOUVwZmhIVlZsNUVHR3VlS2Fxcmt0QWl5QnhrYUNlLVh0MEk?oc=5",
-     "source": "Les Echos",
-     "feed_name": "Les Echos Finance",
-     "via": "Google News",
-     "published": "2026-12-08T16:25:23+00:00",
-     "new": true,
-     "key": "ab9e62d6bc806d1d",
-     "title": "ECB watches AI data-centre and private-credit financing",
-     "summary": "The ECB is monitoring financing risks linked to the fast-growing AI data-centre sector and private credit."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNU1dlazZoTEhPS2FBOUp0XzRIYnprank0YWJPMmljSGxxWks5SzBzV1RQTktXOWFQcW43TnFSb1c5MkZUZ2IyVnIzWWYwRlowSVhNcEZmdnh4ZmtHajlXXy1XRmk1MmxWb0g3QkxuTVNNUlRsTjQzZ29DWDNMNDdPM3c1Zl9lcjU0NmtLM2FGY0dWSjFhbU93Wk5tTnRoR0RtUFNtbnBqUHdQd1dHeXNSa0MwcklDeTFCNHhPZUVLbC1zWXBGVWhtZGlRc3VUZ2JMcGJoVWxTSC1BVFhIN2VzTlk4WWZqaTdSbU85ajdOWXItbGdRVU9KRVgzdDM1Y0xLb2pnS2hJNl8xMjRoeEFVX1hVWHNwaEpsVGZV?oc=5",
-     "source": "Les Echos",
-     "feed_name": "Les Echos Finance",
-     "via": "Google News",
-     "published": "2026-12-08T16:06:51+00:00",
-     "new": true,
-     "key": "2514ab64e849f857",
-     "title": "French debt seen as a weak link in global markets",
-     "summary": "Market participants are avoiding French debt amid concerns about its position in global markets."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTkzNGdHTEhpeXlZQVhRZlp5TGtNRjZpZWFDcW1kaHcwZlROTVBSUjBqb0xYRGZwaUN2ZHpzVXF0NUtRYkRsaUt2RGxDTVZoSFFJVXFIUnVwZU5rM09jUkJSWUV4WUNJZzhBMU1PZ1hhdXdWV1FpbXhLOXltR2MzT2NRd09QT1BfWjNjVDVuWVRDSmFfQ21oeWhSbnkwVnR1bGlaSHFhZGVPcFJs?oc=5",
-     "source": "Bloomberg",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-08T16:24:22+00:00",
-     "new": true,
-     "key": "5376476454850b43",
-     "title": "US futures rise as Nvidia rebounds",
-     "summary": "US stock futures rose as Nvidia gained after a four-day decline."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDR6cHVocXo1UGEzU0lIZ0tGdUY2RDhLV3hWS1Z6SnNWdngxZVZDc2xWYmFwUDZKZ2NCNVV0RHIxUEs4V093aDJQQzhGNE5meEhsNUthdTlsU3hPUWtUM2laaklsREhsYUloVHZyMUZWNlYxQkFoMDl2c2V5ZmR3eHg2YmZyUWZDM01LejE4ZGZsNUMtamdWTmZyN0kxaFg1MlIwMA?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters Business (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-08T16:52:52+00:00",
-     "new": true,
-     "key": "e2699dbeaccd7a05",
-     "title": "AI-related imports keep US trade deficit under pressure",
-     "summary": "A surge in AI-related imports is contributing to pressure on the US trade deficit."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPaWJNNGRyZ0VpZXRLaldtb2hBNm5PVTFzWGttSy1ySXhqS0p0NlowOVRSTGJXNTVMRUR1ZE5EUW1rZG1USjFSa19ERFN4bExxQ1Vqd3IwWkd3SVFNZ2lPZHVuR0NaTl8zMlBpQTJWRFItTlJLUkRsdnNxd3JJNGkxXzYzQU9fZzBBQm5fbzlHYk03T0FMNzRjNTZwVVQ5N1B4TEIwcVhLanYtTkE4Y18tTGlROHJSTEFtdWEzSW5JT1F1cDlMU3FTZnVkRlhfb2RIVUJBZVdHUS0wQi11OE50eE82UTBtTzF5ckJLN3h5QmRvM3VlcGM2czFnMVEwS2xGRFRwM3p0VDYzcjRzUlBFOXA4TUoyVUNtSGx0Vjdn?oc=5",
-     "source": "Les Echos",
-     "feed_name": "Les Echos Finance",
-     "via": "Google News",
-     "published": "2026-12-08T16:33:44+00:00",
-     "new": true,
-     "key": "34ea1460eada2aa0",
-     "title": "French construction-insurance market faces potential disruption",
-     "summary": "The departure of a major player could destabilise France’s decennial construction-guarantee insurance market."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTXJDOThwekRKam5RaThTM0I2MEc4SjhpRDVEU0cwVzM1bFhwbVpRM0xCTEl0Ny16NWExc2ZPdEJXU3kxOUh4c0dFZ0U0OWFldGZQWGh5XzUyc0tXazVYZUwyS1hNTjAzOWtNMTZieUYwZWNla3pWMHlUT1VFTVV3enpKd1NXQkRxUVJzWXp4SU91TnJPQjUyRlZrRko5RDdZc2Z2LXVjZUMzR1RkcG9ydUUzWnNMOHFiT004Wmsza0xIRlJGVGN1dm9XY2VNdldhVW14LWVR?oc=5",
-     "source": "Les Echos",
-     "feed_name": "Les Echos Finance",
-     "via": "Google News",
-     "published": "2026-12-08T15:57:25+00:00",
-     "new": true,
-     "key": "6bf8a2907b5b389e",
-     "title": "Mutual insurers’ stronger profits may revive pricing debate",
-     "summary": "A rebound in mutual insurers’ profits could reignite debate over premiums."
-    },
-    {
-     "url": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
-     "source": "FT Markets",
-     "feed_name": "FT Markets",
+     "url": "https://www.culturepsg.com/news/reseaux-sociaux/l-improbable-geste-de-neves-a-la-verratti/61821",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-08T16:26:39+00:00",
+     "published": "2026-12-08T16:00:00+00:00",
      "new": true,
-     "key": "a97a55cb00b6bdfb",
-     "title": "US opens retirement funds to private equity",
-     "summary": "Final US rules allow private equity in retirement funds, though they fall short of the industry’s initial hopes."
+     "key": "730f46de6343316b",
+     "title": "L'improbable geste de Neves à la Verratti",
+     "summary": "Connu pour la qualité de son jeu de tête et son agilité, João Neves a réalisé un drôle de geste lundi lors de l'entraînement du PSG à Villa Park qui devrait vous rappeler quelques souvenirs."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQVE1Q0d2N2JhakVxQUQzQ1lXZjNOU3JERXJGVXI4bVEzYk8wc2ZYSGJVNzBmLVpHcGhLRzd0THJBYlBoVjgwOF80YklZT2JqVmp0Wnc4SlJhb0I5TGN6Yi1BLVd2VGJfQ2RhRHJadFF1Q3dDYTJUM0JQa05Id2JUcXU1R1M?oc=5",
-     "source": "Financial Times",
-     "feed_name": "FT (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-08T15:44:30+00:00",
+     "url": "https://www.culturepsg.com/news/reseaux-sociaux/le-petit-tweet-amusant-de-ronaldinho-avant-aston-villa-psg/61819",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-08T14:13:37+00:00",
      "new": true,
-     "key": "f59ac95888d1e318",
-     "title": "Macron launches major European nuclear expansion plan",
-     "summary": "Emmanuel Macron has launched a plan for Europe’s biggest nuclear revival."
+     "key": "8ba2a083c6fb1324",
+     "title": "Le petit tweet amusant de Ronaldinho avant Aston Villa/PSG",
+     "summary": "Sorti de sa retraite il y a peu à l'occasion d'un match de Serie C italienne Serie avec Ravenne, Ronaldinho a souhaité bonne chance au PSG avant son match face à Aston Villa. Le tout avec une jolie référence à la série Peaky Blinders."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NYnpHSy15LVhDMmxJVUwxZ1JwU25wRUY4NUtudEVFYVFzYmFaZE5uSVFyYXlPMGJpcV8zalk0OEpXLTFwSU1qYzdvZXFrcXlmdjNKQ1NyVnBPZ3RuY3RFOU1ZTGNuYkRZdzF3blhWUlZxaWlsYmRBWQ?oc=5",
+     "source": "Yahoo Actualités",
+     "feed_name": "Team: PSG",
+     "via": "Google News",
+     "published": "2026-12-08T17:32:36+00:00",
+     "new": true,
+     "key": "163985a2d55952bc",
+     "title": "Aston Villa–PSG: live match coverage",
+     "summary": "PSG face Aston Villa in the Champions League, with coverage starting before kick-off."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/statistiques/vitinha-dans-le-top-3-de-luis-enrique/61820",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-08T15:19:51+00:00",
+     "new": false,
+     "key": "ee15969f67f31d8a",
+     "title": "Vitinha set for 60th consecutive Champions League appearance",
+     "summary": "Expected to start against Aston Villa, Vitinha is set to reach 60 consecutive Champions League appearances for PSG."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-08T17:49:49.469460+00:00",
-   "input_fingerprint": "sha256:9ad1d8a232471c3bb8518297918d9d7ad6484399722c4753bab444448cdab81b",
-   "last_success_at": "2026-12-08T17:49:49.469460+00:00",
-   "error": "Source check failed: CoinDesk",
+   "source_checked_at": "2026-12-08T18:01:21.833039+00:00",
+   "input_fingerprint": "sha256:b3ced0f72df19b7bc4d69c4db87c749c18ab400c1bb57267d5a715473219aa73",
+   "last_success_at": "2026-12-08T18:01:21.833039+00:00",
+   "error": "Source check failed: Team: équipe de France football",
+   "candidate_count": 292,
+   "new_count": 3
+  },
+  "finance": {
+   "briefing": [
+    {
+     "text": "US equities edged higher as technology shares attempted a recovery after a two-day selloff, with Nvidia in focus ahead of a deadline.",
+     "sources": [
+      {
+       "key": "20d1e96efca5e2d6",
+       "title": "Stocks Edge Higher as Tesla Continues Slide",
+       "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
+       "source": "Bitcoin",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "A sharp upward revision to third-quarter US productivity adds a noteworthy macro data point ahead of the Fed decision.",
+     "sources": [
+      {
+       "key": "5eaefedfc45730c2",
+       "title": "US third-quarter worker productivity revised sharply higher - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHRWdVBKNnJvdkU1ZDJUclFqTXVJbk9lZmwtMFE0eXN1X0tzRkRORXdPMVh5NVVuWkR4Rm9oeXhzLTNoOWV4dkxuWjh4T2tOYTd0LThpakF0b181RnltRFVmdEY0Sjk5aVNfaWUxYlFHX2l1MUhDdjFpTDJBUU5xajh4OUlLZ05ONmNJbzY3VjJJN2FDU2hkREhHTm45T19ycnJyeXdEaw?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Trafigura reported strong profits amid the Iran war, highlighting how geopolitical disruption is feeding through to commodity trading.",
+     "sources": [
+      {
+       "key": "25db2838c67eca6c",
+       "title": "Avec la guerre en Iran, le négociant de matières premières Trafigura dégage un profit insolent - Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTUk3VURZY1ZnOWdlMnh3TmQwMjRWeXJzeXo2bkdmWEJOeXloWFU3VVlGVzdnRWtLcGdWanBJWGJXNXVZaVlvdHNNbEU2cFlRVnBxMWxiQU5ITV9xY0VBSHplUVFjYTNTY01PazVtMkdvTldTRXMxSXo5TTVBM042eTdrdEdlelZ6X2E1MGMwZWUzSEt1WHFmNk0zdWowUTd6MEs0ekpJdjI4ZU1nNFZpaXFrc3ZHS1ZKbEFhUF9BM3dPaHFEWEhZZzBLVnVpNlFXTUVDbG0zNXMtUDVCc2F1UmtkbjhacHgxb2xkQVZUbXJLQQ?oc=5",
+       "source": "Les Echos",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Macron announced plans for eight additional French nuclear reactors, a major long-term energy and investment commitment despite cost concerns.",
+     "sources": [
+      {
+       "key": "c64984f8e9af1fd1",
+       "title": "Macron announces eight more French nuclear reactors despite cost, climate concerns - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVaaTU2QmJWR2xnYm1BNzNtc0xTWGladWhuRzZJV3ZEV0JyZ1FManFabzg0N1oxUzJzZEQzUUJkSHJOTU1zUlM1enh5WDVfWXJLZ2kzVTdxM2V3VWNCVEExeDJJNjFPeFpxblVBVlBRQU1KSnJqY3d1VWh0Z3JJckpEenJKSWtBOEFKUmRHTzJ0dWNZbFZFSVhMVVlRM0t5QmFQV196dDdhakVNbDRGNE9IaWxSdw?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "The US says foreign actors are actively targeting leading AI companies, while prosecutors allege a Super Micro executive conspired to smuggle Nvidia chips.",
+     "sources": [
+      {
+       "key": "51dbdfa377c414f5",
+       "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
+       "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      },
+      {
+       "key": "aca48ad804130474",
+       "title": "US says Super Micro executive conspired with Megaspeed to smuggle Nvidia chips",
+       "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
+     "source": "Bitcoin",
+     "feed_name": "Bitcoin",
+     "via": null,
+     "published": "2026-12-08T17:54:00+00:00",
+     "new": true,
+     "key": "20d1e96efca5e2d6",
+     "title": "Stocks Edge Higher as Tesla Continues Slide",
+     "summary": "US markets ticked higher as technology shares attempted a recovery after a two-day selloff, with Nvidia in focus."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHRWdVBKNnJvdkU1ZDJUclFqTXVJbk9lZmwtMFE0eXN1X0tzRkRORXdPMVh5NVVuWkR4Rm9oeXhzLTNoOWV4dkxuWjh4T2tOYTd0LThpakF0b181RnltRFVmdEY0Sjk5aVNfaWUxYlFHX2l1MUhDdjFpTDJBUU5xajh4OUlLZ05ONmNJbzY3VjJJN2FDU2hkREhHTm45T19ycnJyeXdEaw?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-08T15:22:29+00:00",
+     "new": true,
+     "key": "5eaefedfc45730c2",
+     "title": "US third-quarter worker productivity revised sharply higher",
+     "summary": "US third-quarter worker productivity was revised sharply higher."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTUk3VURZY1ZnOWdlMnh3TmQwMjRWeXJzeXo2bkdmWEJOeXloWFU3VVlGVzdnRWtLcGdWanBJWGJXNXVZaVlvdHNNbEU2cFlRVnBxMWxiQU5ITV9xY0VBSHplUVFjYTNTY01PazVtMkdvTldTRXMxSXo5TTVBM042eTdrdEdlelZ6X2E1MGMwZWUzSEt1WHFmNk0zdWowUTd6MEs0ekpJdjI4ZU1nNFZpaXFrc3ZHS1ZKbEFhUF9BM3dPaHFEWEhZZzBLVnVpNlFXTUVDbG0zNXMtUDVCc2F1UmtkbjhacHgxb2xkQVZUbXJLQQ?oc=5",
+     "source": "Les Echos",
+     "feed_name": "Les Echos Finance",
+     "via": "Google News",
+     "published": "2026-12-08T15:29:32+00:00",
+     "new": true,
+     "key": "25db2838c67eca6c",
+     "title": "Trafigura posts strong profit amid Iran war",
+     "summary": "Trafigura recorded a strong profit amid the war in Iran."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVaaTU2QmJWR2xnYm1BNzNtc0xTWGladWhuRzZJV3ZEV0JyZ1FManFabzg0N1oxUzJzZEQzUUJkSHJOTU1zUlM1enh5WDVfWXJLZ2kzVTdxM2V3VWNCVEExeDJJNjFPeFpxblVBVlBRQU1KSnJqY3d1VWh0Z3JJckpEenJKSWtBOEFKUmRHTzJ0dWNZbFZFSVhMVVlRM0t5QmFQV196dDdhakVNbDRGNE9IaWxSdw?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-08T15:20:00+00:00",
+     "new": true,
+     "key": "c64984f8e9af1fd1",
+     "title": "Macron announces eight more French nuclear reactors",
+     "summary": "Macron announced plans for eight additional French nuclear reactors despite cost and climate concerns."
+    },
+    {
+     "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-08T17:45:57+00:00",
+     "new": true,
+     "key": "51dbdfa377c414f5",
+     "title": "NSA says foreign actors are actively targeting leading US AI companies",
+     "summary": "The NSA said foreign actors are actively targeting leading US AI companies, amid growing cybersecurity concerns."
+    },
+    {
+     "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-08T17:15:41+00:00",
+     "new": true,
+     "key": "aca48ad804130474",
+     "title": "US alleges Super Micro executive conspired to smuggle Nvidia chips",
+     "summary": "The US Justice Department linked a Super Micro executive to an alleged Nvidia chip export-smuggling scheme."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2026-12-08T18:01:21.833039+00:00",
+   "input_fingerprint": "sha256:9641cbc5f9d8838e8223b741d1f03d0cefa544d4a5dfd2334436180ece2ab4b9",
+   "last_success_at": "2026-12-08T18:01:21.833039+00:00",
+   "error": "Source check failed: Bloomberg (via Google News), CoinDesk",
    "tickers": [
     {
      "symbol": "ZURN.SW",
@@ -1315,8 +1260,8 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 46795.48,
-     "change_pct": -1.28,
+     "price": 46866.33,
+     "change_pct": -1.13,
      "currency": "USD",
      "as_of": "2026-12-08T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1326,8 +1271,8 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1419.74,
-     "change_pct": -1.55,
+     "price": 1425.8,
+     "change_pct": -1.13,
      "currency": "USD",
      "as_of": "2026-12-08T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1335,8 +1280,8 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 319,
-   "new_count": 8
+   "candidate_count": 241,
+   "new_count": 6
   },
   "media": {
    "briefing": "",
@@ -1348,7 +1293,7 @@
      "kind": "video",
      "published": "2026-12-08T12:26:41+00:00",
      "duration_s": null,
-     "new": true,
+     "new": false,
      "key": "51d3d9700c134c2f"
     },
     {
@@ -1404,10 +1349,10 @@
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-12-08T17:49:49.469460+00:00",
+   "source_checked_at": "2026-12-08T18:01:21.833039+00:00",
    "candidate_count": 6,
-   "new_count": 1
+   "new_count": 0
   }
  },
- "scheduled_slot": "2026-12-08T12:00:00Z"
+ "scheduled_slot": "2026-12-08T18:00:00.000Z"
 }
