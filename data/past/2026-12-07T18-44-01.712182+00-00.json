@@ -1,0 +1,1425 @@
+{
+ "schema_version": 2,
+ "edition_id": "ed-20261207T184401712182Z",
+ "generated_at": "2026-12-07T18:44:01.712182+00:00",
+ "generated_local": "Mon 07 Dec 2026, 19:44",
+ "source_checked_at": "2026-12-07T18:44:01.712182+00:00",
+ "timezone": "Europe/Rome",
+ "schedule": {
+  "timezone": "Europe/Rome",
+  "hours": [
+   7,
+   13,
+   19
+  ],
+  "minute": 0,
+  "grace_minutes": 45
+ },
+ "trigger": "scheduled",
+ "request_ids": [
+  "run-2026-12-07T18:44:01.712182+00:00"
+ ],
+ "quality": {
+  "overall": "degraded"
+ },
+ "refresh": {
+  "outcome": "generated",
+  "completed_at": "2026-12-07T18:44:01.712182+00:00"
+ },
+ "mode": "llm",
+ "model": "gpt-6-luna",
+ "feed_health": [
+  {
+   "name": "BBC World",
+   "section": "news",
+   "status": "ok",
+   "item_count": 33,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 33,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "The Guardian World",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/plain; charset=utf-8",
+    "body_prefix": "Forbidden"
+   }
+  },
+  {
+   "name": "Le Monde",
+   "section": "news",
+   "status": "ok",
+   "item_count": 16,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 16,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "ANSA Top News",
+   "section": "news",
+   "status": "ok",
+   "item_count": 10,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 10,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere della Sera",
+   "section": "news",
+   "status": "ok",
+   "item_count": 69,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 69,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere Esteri",
+   "section": "news",
+   "status": "ok",
+   "item_count": 49,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 49,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere Economia",
+   "section": "news",
+   "status": "ok",
+   "item_count": 23,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 23,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: AI",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Topic: insurance industry",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Topic: Zurich Insurance",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Topic: reinsurance",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Topic: European Central Bank",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Topic: Milano",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Team: PSG",
+   "section": "sport",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Team: équipe de France football",
+   "section": "sport",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Team: XV de France rugby",
+   "section": "sport",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Team: Champions League",
+   "section": "sport",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Team: Team Vitality Counter-Strike",
+   "section": "sport",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "CulturePSG",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 50,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 50,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "L'Équipe",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 50,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 50,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "HLTV",
+   "section": "sport",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
+   }
+  },
+  {
+   "name": "Zurich Insurance",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 18,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 18,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "S&P 500 (iShares Core)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "S&P 500 Equal Weight (Xtrackers)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "MSCI ACWI (SPDR)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Stoxx Europe 600 (Amundi)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "MSCI EM IMI (iShares)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Smart Grid (First Trust)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 1,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 1,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "PPFB",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Bitcoin",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 19,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 19,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Ethereum",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 20,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 20,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 12,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 12,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT Markets",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 25,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 25,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT (via Google News)",
+   "section": "finance",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Reuters Business (via Google News)",
+   "section": "finance",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Bloomberg (via Google News)",
+   "section": "finance",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "CNBC Markets",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 30,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 30,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Il Sole 24 Ore Finanza",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 9,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 9,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Les Echos Finance",
+   "section": "finance",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/html",
+    "body_prefix": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;services&#46;lesechos&#"
+   }
+  },
+  {
+   "name": "CoinDesk",
+   "section": "finance",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=utf-8",
+    "body_prefix": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam"
+   }
+  },
+  {
+   "name": "Wiloo",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Crypto Currently",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "VisualPolitik EN",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Preston Stewart",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Marques Brownlee",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The Christo Files",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Making Sense with Sam Harris",
+   "section": "media",
+   "status": "ok",
+   "item_count": 523,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 523,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The DeFi Report",
+   "section": "media",
+   "status": "ok",
+   "item_count": 49,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 49,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Lex Fridman Podcast",
+   "section": "media",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "response exceeds 2000000 bytes",
+   "failure": "oversize",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Bankless",
+   "section": "media",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "response exceeds 2000000 bytes",
+   "failure": "oversize",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Podcast de CulturePSG",
+   "section": "media",
+   "status": "ok",
+   "item_count": 548,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 548,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Dwarkesh Podcast",
+   "section": "media",
+   "status": "ok",
+   "item_count": 150,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 150,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The Daily Gwei",
+   "section": "media",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  }
+ ],
+ "usage": {
+  "price_table_version": "2026-09-23",
+  "calls": 3,
+  "attempts": 3,
+  "unknown": false,
+  "unreported_cost": false,
+  "est_cost_usd": 0.002291,
+  "est_month_usd": 0.21,
+  "forecast_month_usd": 0.21,
+  "forecast_basis": "3 editions/day x 30, labelled forecast",
+  "sections": [
+   {
+    "section": "news",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 8523,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_0cfff76c7f2ab636016b16fec7760087d2b481ce3c0b11d958"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3510,
+    "output_tokens": 884,
+    "reasoning_tokens": 250
+   },
+   {
+    "section": "sport",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 3566,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_08542c651205281a016b16fecf281c87d192b6958f6ed1291c"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3553,
+    "output_tokens": 441,
+    "reasoning_tokens": 0
+   },
+   {
+    "section": "finance",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 4896,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_0f0133f5409ee0f5016b16fed2c69487d2a18c8769844f37e5"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3512,
+    "output_tokens": 612,
+    "reasoning_tokens": 273
+   }
+  ],
+  "input_tokens": 9,
+  "cached_input_tokens": 0,
+  "cache_write_tokens": 10575,
+  "output_tokens": 1937,
+  "reasoning_tokens": 523,
+  "recorded_month_to_date": {
+   "month_utc": "2026-12",
+   "recorded_runs": 34,
+   "attempts": 102,
+   "known_cost_usd": 0.074677,
+   "unknown_cost_runs": 0,
+   "coverage": "committed runs only; token-priced lower bound, not an invoice"
+  }
+ },
+ "sections": {
+  "news": {
+   "briefing": [
+    {
+     "text": "The European Commission is revising merger rules to weigh competitiveness and innovation, potentially making it easier for European companies to grow into global competitors.",
+     "sources": [
+      {
+       "key": "ae0e55fd615268b4",
+       "title": "La Commission européenne change les règles de fusions et acquisitions pour favoriser l’émergence de « champions mondiaux »",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/07/la-commission-europeenne-change-les-regles-de-fusions-et-acquisitions-pour-favoriser-l-emergence-de-champions-mondiaux_6819143_3234.html",
+       "source": "Le Monde",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Markets are watching the Fed after an Italian report said investors expect a possible rate increase; Wall Street was lower, while European markets closed mixed.",
+     "sources": [
+      {
+       "key": "9703d30579531f49",
+       "title": "La Fed verso l'aumento dei tassi, Trump alla finestra",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/la-fed-verso-laumento-dei-tassi-trump-alla-finestra_904d81d5-dc8b-4e25-8edb-1d0c81630b09.html",
+       "source": "ANSA Top News",
+       "via": null
+      },
+      {
+       "key": "afbded692299a51b",
+       "title": "Borsa: Europa volatile, in chiusura arretra con tecnologici e industria",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/borsa-europa-volatile-in-chiusura-arretra-con-tecnologici-e-industria_cd6cf4c6-fba4-4039-842a-e06bf787d871.html",
+       "source": "ANSA Top News",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Italy’s 10-year bond yield was reported at 4.2%, with the BTP-Bund spread at 99.4 basis points.",
+     "sources": [
+      {
+       "key": "db71a227e684cca9",
+       "title": "Lo spread Btp-Bund a 99,4 punti",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/lo-spread-btp-bund-a-994-punti_6a0ba9d9-07e5-4283-be9c-fa84db19d00f.html",
+       "source": "ANSA Top News",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "The Israel opposition’s Gadi Eisenkot is seeking to broaden a coalition that could unseat Benjamin Netanyahu, ahead of a confidence vote.",
+     "sources": [
+      {
+       "key": "cdab1ff3fdcf9df9",
+       "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+       "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Iran’s foreign minister said at the Doha Forum that Iran was prepared for a possible new offensive, amid renewed threats of war.",
+     "sources": [
+      {
+       "key": "55cbf8da122dfa1d",
+       "title": "Au Qatar, l’Iran affiche son assurance malgré les menaces d’une nouvelle guerre",
+       "url": "https://www.lemonde.fr/international/article/2026/12/07/au-qatar-l-iran-affiche-son-assurance-malgre-les-menaces-d-une-nouvelle-guerre_6819122_3210.html",
+       "source": "Le Monde",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Tesla and SpaceX have ended talks on a potential merger that would have ranked among the largest ever.",
+     "sources": [
+      {
+       "key": "01549ef386cfb846",
+       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+       "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
+       "via": null
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.lemonde.fr/economie/article/2026/12/07/la-commission-europeenne-change-les-regles-de-fusions-et-acquisitions-pour-favoriser-l-emergence-de-champions-mondiaux_6819143_3234.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-07T16:48:57+00:00",
+     "new": true,
+     "key": "ae0e55fd615268b4",
+     "title": "EU changes merger rules to foster global champions",
+     "summary": "The European Commission unveiled a competition-policy overhaul that puts greater emphasis on competitiveness and companies’ ability to innovate."
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/la-fed-verso-laumento-dei-tassi-trump-alla-finestra_904d81d5-dc8b-4e25-8edb-1d0c81630b09.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-07T18:34:05+00:00",
+     "new": true,
+     "key": "9703d30579531f49",
+     "title": "Markets await Fed moves as rate expectations shift",
+     "summary": "Wall Street fell as investors awaited Kevin Warsh’s moves, while Trump called for a large rate cut."
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/lo-spread-btp-bund-a-994-punti_6a0ba9d9-07e5-4283-be9c-fa84db19d00f.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-07T17:04:23+00:00",
+     "new": true,
+     "key": "db71a227e684cca9",
+     "title": "Italy’s BTP-Bund spread at 99.4 basis points",
+     "summary": "Italy’s 10-year bond yield was 4.2%, compared with 3.2% for Germany’s."
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/borsa-europa-volatile-in-chiusura-arretra-con-tecnologici-e-industria_cd6cf4c6-fba4-4039-842a-e06bf787d871.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-07T16:58:44+00:00",
+     "new": true,
+     "key": "afbded692299a51b",
+     "title": "European shares close mixed",
+     "summary": "European markets retreated at the close, with London and Paris nearly flat and Frankfurt down 0.4%."
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "feed_name": "BBC World",
+     "via": null,
+     "published": "2026-12-07T15:21:07+00:00",
+     "new": true,
+     "key": "cdab1ff3fdcf9df9",
+     "title": "Eisenkot seeks coalition partners ahead of Israeli confidence vote",
+     "summary": "Gadi Eisenkot has been negotiating with former Netanyahu coalition partners as he seeks to form a government."
+    },
+    {
+     "url": "https://www.lemonde.fr/international/article/2026/12/07/au-qatar-l-iran-affiche-son-assurance-malgre-les-menaces-d-une-nouvelle-guerre_6819122_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-07T14:27:12+00:00",
+     "new": true,
+     "key": "55cbf8da122dfa1d",
+     "title": "Iran signals readiness for possible new conflict",
+     "summary": "Iran’s foreign minister said at the Doha Forum that the country was prepared to face a possible new US offensive."
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "feed_name": "BBC World",
+     "via": null,
+     "published": "2026-12-07T14:50:45+00:00",
+     "new": true,
+     "key": "01549ef386cfb846",
+     "title": "Tesla and SpaceX end merger talks",
+     "summary": "Elon Musk’s Tesla and SpaceX have called off discussions on a potential mega-merger."
+    },
+    {
+     "url": "https://www.lemonde.fr/international/article/2026/12/07/bloque-dans-le-noir-tu-ne-sais-jamais-ce-qu-il-y-a-en-face-de-toi-en-ukraine-dans-la-region-de-kharkiv-la-bataille-souterraine_6819126_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-07T14:51:56+00:00",
+     "new": true,
+     "key": "1c982d32afd36a13",
+     "title": "Ukraine’s underground battle in the Kharkiv region",
+     "summary": "Fighting against Russia has increasingly involved a network of Soviet-era pipelines in the Kharkiv region."
+    },
+    {
+     "url": "https://www.lemonde.fr/international/article/2026/12/07/l-allemagne-a-la-veille-d-un-scrutin-historique-qui-pourrait-porter-au-pouvoir-le-premier-dirigeant-regional-issu-de-l-extreme-droite_6819157_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-07T18:00:27+00:00",
+     "new": true,
+     "key": "c5274ccef282fe5b",
+     "title": "AfD candidate could take power in German regional election",
+     "summary": "The AfD candidate who led the September 6 regional election could become the first far-right regional leader in Germany."
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "feed_name": "BBC World",
+     "via": null,
+     "published": "2026-12-07T11:56:44+00:00",
+     "new": true,
+     "key": "5b7ca63d523e3740",
+     "title": "Wall Street trading expands to 23 hours a day",
+     "summary": "A new 23-hour trading schedule lets investors in major Asian financial hubs trade US shares more easily during their workday."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2026-12-07T18:44:01.712182+00:00",
+   "input_fingerprint": "sha256:2c3c37781c7622abcbc6dd3f3f63171c93fa88ea4b8294333d2c225a79662fd4",
+   "last_success_at": "2026-12-07T18:44:01.712182+00:00",
+   "error": "Source check failed: Reuters (via Google News), The Guardian World, Topic: AI, Topic: insurance industry, Topic: Zurich Insurance",
+   "candidate_count": 57,
+   "new_count": 10
+  },
+  "sport": {
+   "briefing": [
+    {
+     "text": "PSG travel to Aston Villa for a Champions League match, with Luis Enrique and Nuno Mendes due to speak before kickoff. Ibrahim Mbaye is reportedly still only around 50% ready for a starting role.",
+     "sources": [
+      {
+       "key": "c3d82d64fac3dc1f",
+       "title": "Luis Enrique et Mendes devant la presse à 18h avant Aston Villa/PSG (live video)",
+       "url": "https://www.culturepsg.com/news/match/luis-enrique-et-mendes-devant-la-presse-a-18h-avant-aston-villa-psg-live-video/61802",
+       "source": "CulturePSG",
+       "via": null
+      },
+      {
+       "key": "1f5b05c6095d4b53",
+       "title": "Un Mbaye « encore à 50% » avant Aston Villa/PSG",
+       "url": "https://www.culturepsg.com/news/match/un-mbaye-encore-a-50-avant-aston-villa-psg/61805",
+       "source": "CulturePSG",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Adrien Rabiot’s thigh injury is expected to keep him out for AC Milan until early January, a notable setback for the Milan-based reader’s local club.",
+     "sources": [
+      {
+       "key": "72516a9d85500ec3",
+       "title": "Blessé à une cuisse avec l'AC Milan, Adrien Rabiot ne devrait pas rejouer avant début janvier",
+       "url": "https://www.lequipe.fr/Football/Actualites/Blesse-a-une-cuisse-avec-l-ac-milan-adrien-rabiot-sera-absent-au-moins-dix-jours/1749086#at_medium=RSS_feeds",
+       "source": "L'Équipe",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "France’s Under-17s reached the World Cup semi-finals after edging Japan in a demanding match.",
+     "sources": [
+      {
+       "key": "a1c049cf7c438303",
+       "title": "Les Bleuets arrachent la victoire contre le Japon au terme d'un match éprouvant et se hissent en demi-finales de la Coupe du monde U17",
+       "url": "https://www.lequipe.fr/Football/Actualites/Les-bleuets-arrachent-la-victoire-contre-le-japon-au-terme-d-un-match-eprouvant-et-se-hissent-en-demi-finales-de-la-coupe-du-monde-u17/1749107#at_medium=RSS_feeds",
+       "source": "L'Équipe",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "The Premier League’s independent football regulator has opened an inquiry into the suitability of some Manchester City executives.",
+     "sources": [
+      {
+       "key": "b53aa213d53bb095",
+       "title": "L'instance de régulation financière du football anglais enquête à son tour sur des dirigeants de Manchester City",
+       "url": "https://www.lequipe.fr/Football/Actualites/L-instance-de-regulation-financiere-du-football-anglais-enquete-a-son-tour-sur-des-dirigeants-de-manchester-city/1749145#at_medium=RSS_feeds",
+       "source": "L'Équipe",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "The LFP is delaying a decision on Ligue 1 broadcast rights while it reviews improved offers from beIN Sports and Disney+.",
+     "sources": [
+      {
+       "key": "15bd20a28c41ecbd",
+       "title": "Malgré de nouvelles offres de beIN Sports et Disney+, la LFP veut patienter pour trancher",
+       "url": "https://www.lequipe.fr/Medias/Actualites/Malgre-de-nouvelles-offres-de-bein-sports-et-disney-la-lfp-veut-patienter-pour-trancher/1749172#at_medium=RSS_feeds",
+       "source": "L'Équipe",
+       "via": null
+      },
+      {
+       "key": "c68d7e018ddb0159",
+       "title": "Disney+ a aussi rehaussé son offre et présenté un plan pour élargir le public de la Ligue 1",
+       "url": "https://www.lequipe.fr/Medias/Actualites/Disney-a-aussi-rehausse-son-offre-et-presente-un-plan-pour-elargir-le-public-de-la-ligue-1/1749089#at_medium=RSS_feeds",
+       "source": "L'Équipe",
+       "via": null
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.culturepsg.com/news/podcast/podcast-culturepsg-a-22h-toulouse-psg-0-2-et-aston-villa-psg/61806",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-07T18:27:01+00:00",
+     "new": true,
+     "key": "263d71e851470a0a",
+     "title": "Podcast CulturePSG à 22h : Toulouse/PSG (0-2) et Aston Villa/PSG",
+     "summary": "CulturePSG va débattre ce lundi à partir de 22h avec plusieurs intervenants à propos de deux thèmes : la victoire 2-0 à Toulouse et l'alléchant Aston Villa/PSG à venir."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/match/cotes-et-pronostics-aston-villa-psg-notre-analyse-complete/61798",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-07T09:56:00+00:00",
+     "new": true,
+     "key": "4287ecb9b3277cc4",
+     "title": "Cotes et pronostics Aston Villa PSG : notre analyse complète",
+     "summary": "Pour la première affiche du mois de décembre, Aston Villa et le PSG se croisent mardi soir (21h) sur la pelouse de Villa Park. Avant cette affiche entre deux des meilleurs entraîneurs du Vieux Continent, voici notre analyse des cotes et pronostics du match Aston Villa - PSG proposés par Unibet,…"
+    },
+    {
+     "url": "https://www.culturepsg.com/news/match/luis-enrique-et-mendes-devant-la-presse-a-18h-avant-aston-villa-psg-live-video/61802",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-07T16:50:00+00:00",
+     "new": false,
+     "key": "c3d82d64fac3dc1f",
+     "title": "Luis Enrique and Nuno Mendes speak before Aston Villa–PSG",
+     "summary": "Luis Enrique and Nuno Mendes are scheduled to address the media before PSG’s Champions League match at Aston Villa."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/match/un-mbaye-encore-a-50-avant-aston-villa-psg/61805",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-07T16:05:00+00:00",
+     "new": false,
+     "key": "1f5b05c6095d4b53",
+     "title": "Ibrahim Mbaye still only 50% ready",
+     "summary": "Ibrahim Mbaye is not yet considered ready to start against Aston Villa, according to the report."
+    },
+    {
+     "url": "https://www.lequipe.fr/Football/Actualites/Blesse-a-une-cuisse-avec-l-ac-milan-adrien-rabiot-sera-absent-au-moins-dix-jours/1749086#at_medium=RSS_feeds",
+     "source": "L'Équipe",
+     "feed_name": "L'Équipe",
+     "via": null,
+     "published": "2026-12-07T13:34:40+00:00",
+     "new": true,
+     "key": "72516a9d85500ec3",
+     "title": "Rabiot out until early January with thigh injury",
+     "summary": "Adrien Rabiot is expected to miss AC Milan matches until early January after suffering a thigh injury."
+    },
+    {
+     "url": "https://www.lequipe.fr/Football/Actualites/Les-bleuets-arrachent-la-victoire-contre-le-japon-au-terme-d-un-match-eprouvant-et-se-hissent-en-demi-finales-de-la-coupe-du-monde-u17/1749107#at_medium=RSS_feeds",
+     "source": "L'Équipe",
+     "feed_name": "L'Équipe",
+     "via": null,
+     "published": "2026-12-07T15:24:34+00:00",
+     "new": true,
+     "key": "a1c049cf7c438303",
+     "title": "France U17 reach World Cup semi-finals",
+     "summary": "France’s Under-17 team beat Japan to book a place in the World Cup semi-finals."
+    },
+    {
+     "url": "https://www.lequipe.fr/Football/Actualites/L-instance-de-regulation-financiere-du-football-anglais-enquete-a-son-tour-sur-des-dirigeants-de-manchester-city/1749145#at_medium=RSS_feeds",
+     "source": "L'Équipe",
+     "feed_name": "L'Équipe",
+     "via": null,
+     "published": "2026-12-07T16:40:35+00:00",
+     "new": true,
+     "key": "b53aa213d53bb095",
+     "title": "English football regulator examines Manchester City executives",
+     "summary": "The independent football regulator is investigating the suitability of some Manchester City executives."
+    },
+    {
+     "url": "https://www.lequipe.fr/Medias/Actualites/Malgre-de-nouvelles-offres-de-bein-sports-et-disney-la-lfp-veut-patienter-pour-trancher/1749172#at_medium=RSS_feeds",
+     "source": "L'Équipe",
+     "feed_name": "L'Équipe",
+     "via": null,
+     "published": "2026-12-07T18:26:27+00:00",
+     "new": true,
+     "key": "15bd20a28c41ecbd",
+     "title": "LFP delays decision on Ligue 1 rights offers",
+     "summary": "The LFP board will take more time to review new broadcast-rights offers from Disney+ and beIN Sports."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2026-12-07T18:44:01.712182+00:00",
+   "input_fingerprint": "sha256:32a42f573953e6e65f85b1af8c3da254f76c86faf95f247a89863a5e77f8ac0f",
+   "last_success_at": "2026-12-07T18:44:01.712182+00:00",
+   "error": "Source check failed: Team: PSG, Team: équipe de France football, Team: XV de France rugby, Team: Champions League, Team: Team Vitality Counter-Strike",
+   "candidate_count": 64,
+   "new_count": 6
+  },
+  "finance": {
+   "briefing": [
+    {
+     "text": "U.S. equity futures and ETFs were lower before the bell, with the report pointing to AI-related concerns and a delayed Nvidia filing; your S&P 500 and global-equity holdings were also down today.",
+     "sources": [
+      {
+       "key": "58fb07cf78be1405",
+       "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html?.tsrc=rss",
+       "source": "Ethereum",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "The proposed Glencore–Rio Tinto combination remains on the table, with Glencore’s chief executive saying the strategic rationale has not changed.",
+     "sources": [
+      {
+       "key": "60475749a018d5ad",
+       "title": "Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’",
+       "url": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1",
+       "source": "FT Markets",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Tesla has ended merger discussions with SpaceX after the companies failed to agree on terms, according to the report.",
+     "sources": [
+      {
+       "key": "b128da928ae76fbe",
+       "title": "Tesla ends SpaceX merger talks",
+       "url": "http://videos.coindesk.com/previews/yPeVXzVf?.tsrc=rss",
+       "source": "Bitcoin",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Bitcoin rebounded after a week of losses, but the report says renewed concern about AI and encryption security had contributed to the sell-off.",
+     "sources": [
+      {
+       "key": "5d999b17858475f1",
+       "title": "Bitcoin and banks face AI encryption threat: Which assets are most at risk?",
+       "url": "https://www.euronews.com/2026/12/07/bitcoin-and-banks-face-ai-encryption-threat-which-assets-are-most-at-risk?.tsrc=rss",
+       "source": "Ethereum",
+       "via": null
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html?.tsrc=rss",
+     "source": "Ethereum",
+     "feed_name": "Ethereum",
+     "via": null,
+     "published": "2026-12-07T14:18:01+00:00",
+     "new": true,
+     "key": "58fb07cf78be1405",
+     "title": "Equity futures lower amid AI concerns and delayed Nvidia filing",
+     "summary": "Equity futures and ETFs fell before the bell as AI concerns deepened and a delayed Nvidia filing drew attention."
+    },
+    {
+     "url": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1",
+     "source": "FT Markets",
+     "feed_name": "FT Markets",
+     "via": null,
+     "published": "2026-12-07T15:24:47+00:00",
+     "new": true,
+     "key": "60475749a018d5ad",
+     "title": "Glencore chief says case for Rio Tinto merger remains unchanged",
+     "summary": "Glencore chief executive Gary Nagle said the underlying case for combining with Rio Tinto had not changed."
+    },
+    {
+     "url": "http://videos.coindesk.com/previews/yPeVXzVf?.tsrc=rss",
+     "source": "Bitcoin",
+     "feed_name": "Bitcoin",
+     "via": null,
+     "published": "2026-12-07T17:09:34+00:00",
+     "new": true,
+     "key": "b128da928ae76fbe",
+     "title": "Tesla ends SpaceX merger talks",
+     "summary": "Tesla ended discussions on a potential business combination with SpaceX after the companies could not agree on terms."
+    },
+    {
+     "url": "https://www.euronews.com/2026/12/07/bitcoin-and-banks-face-ai-encryption-threat-which-assets-are-most-at-risk?.tsrc=rss",
+     "source": "Ethereum",
+     "feed_name": "Ethereum",
+     "via": null,
+     "published": "2026-12-07T15:07:11+00:00",
+     "new": true,
+     "key": "5d999b17858475f1",
+     "title": "Bitcoin rebounds after AI encryption concerns drive sell-off",
+     "summary": "Bitcoin rose Monday after a week of losses sparked in part by U.S. warnings about AI and encryption security."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2026-12-07T18:44:01.712182+00:00",
+   "input_fingerprint": "sha256:d563d05655fa426bcf8ad78de20925253270165c1a52f379764e9fd0caf64068",
+   "last_success_at": "2026-12-07T18:44:01.712182+00:00",
+   "error": "Source check failed: FT (via Google News), Reuters Business (via Google News), Bloomberg (via Google News), Les Echos Finance, CoinDesk",
+   "tickers": [
+    {
+     "symbol": "ZURN.SW",
+     "label": "Zurich Insurance",
+     "price": 670.2,
+     "change_pct": 1.39,
+     "currency": "CHF",
+     "as_of": "2026-12-06T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "SXR8.DE",
+     "label": "S&P 500 (iShares Core)",
+     "price": 717.98,
+     "change_pct": -1.69,
+     "currency": "EUR",
+     "as_of": "2026-12-06T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "XDEW.DE",
+     "label": "S&P 500 Equal Weight (Xtrackers)",
+     "price": 112.0,
+     "change_pct": -1.44,
+     "currency": "EUR",
+     "as_of": "2026-12-06T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "SPYY.DE",
+     "label": "MSCI ACWI (SPDR)",
+     "price": 282.95,
+     "change_pct": -1.6,
+     "currency": "EUR",
+     "as_of": "2026-12-06T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "MEUD.PA",
+     "label": "Stoxx Europe 600 (Amundi)",
+     "price": 324.0,
+     "change_pct": -0.34,
+     "currency": "EUR",
+     "as_of": "2026-12-06T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "AYEM.DE",
+     "label": "MSCI EM IMI (iShares)",
+     "price": 8.45,
+     "change_pct": -2.49,
+     "currency": "EUR",
+     "as_of": "2026-12-06T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "GRID.DE",
+     "label": "Smart Grid (First Trust)",
+     "price": 50.1,
+     "change_pct": -3.15,
+     "currency": "EUR",
+     "as_of": "2026-12-06T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "PPFB.DE",
+     "label": "PPFB",
+     "price": 67.06,
+     "change_pct": -0.1,
+     "currency": "EUR",
+     "as_of": "2026-12-06T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "BTC-USD",
+     "label": "Bitcoin",
+     "price": 47837.18,
+     "change_pct": 3.08,
+     "currency": "USD",
+     "as_of": "2026-12-07T00:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "ETH-USD",
+     "label": "Ethereum",
+     "price": 1466.62,
+     "change_pct": 2.47,
+     "currency": "USD",
+     "as_of": "2026-12-07T00:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    }
+   ],
+   "candidate_count": 74,
+   "new_count": 4
+  },
+  "media": {
+   "briefing": "",
+   "items": [
+    {
+     "title": "Russia Just Lost the Most Territory Since 2022",
+     "url": "https://www.youtube.com/watch?v=tbdl_NT7PSQ",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-07T18:00:31+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "3289ad901388ba7e"
+    },
+    {
+     "title": "AI Found 38,000 Flaws And Only 217 Got Fixed: That's Why The Internet Is Crashing | VisualPolitik EN",
+     "url": "https://www.youtube.com/watch?v=MTPbSNpnq7I",
+     "source": "VisualPolitik EN",
+     "kind": "video",
+     "published": "2026-12-07T18:00:23+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "710ea2c8d1742f51"
+    },
+    {
+     "title": "Is Motorola... Back?",
+     "url": "https://www.youtube.com/watch?v=m4sSThxGQL4",
+     "source": "Marques Brownlee",
+     "kind": "video",
+     "published": "2026-12-06T20:48:09+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "d8062d0ebd1e0afe"
+    },
+    {
+     "title": "This is Insane",
+     "url": "https://www.youtube.com/watch?v=0KYPHA06Wk4",
+     "source": "Crypto Currently",
+     "kind": "video",
+     "published": "2026-12-05T21:25:18+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "79508a85624e14bf"
+    }
+   ],
+   "reviewed_count": 0,
+   "state": "skipped",
+   "source_checked_at": "2026-12-07T18:44:01.712182+00:00",
+   "candidate_count": 4,
+   "new_count": 0
+  }
+ },
+ "scheduled_slot": "2026-12-07T18:00:00Z"
+}
