@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261209T032358378243Z",
- "generated_at": "2026-12-09T03:23:58.378243+00:00",
- "generated_local": "Wed 09 Dec 2026, 04:23",
- "source_checked_at": "2026-12-09T03:23:58.378243+00:00",
+ "edition_id": "ed-20261209T060124732002Z",
+ "generated_at": "2026-12-09T06:01:24.732002+00:00",
+ "generated_local": "Wed 09 Dec 2026, 07:01",
+ "source_checked_at": "2026-12-09T06:01:24.732002+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-12-09T03:23:58.378243+00:00"
+  "run-2026-12-09T06:01:24.732002+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-12-09T03:23:58.378243+00:00"
+  "completed_at": "2026-12-09T06:01:24.732002+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -44,14 +44,19 @@
   {
    "name": "Reuters (via Google News)",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "The Guardian World",
@@ -134,10 +139,10 @@
    "name": "Topic: AI",
    "section": "news",
    "status": "ok",
-   "item_count": 104,
+   "item_count": 106,
    "reason": null,
    "failure": null,
-   "parsed_count": 104,
+   "parsed_count": 106,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -145,14 +150,19 @@
   {
    "name": "Topic: insurance industry",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Topic: Zurich Insurance",
@@ -182,10 +192,10 @@
    "name": "Topic: European Central Bank",
    "section": "news",
    "status": "ok",
-   "item_count": 102,
+   "item_count": 101,
    "reason": null,
    "failure": null,
-   "parsed_count": 102,
+   "parsed_count": 101,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -194,10 +204,10 @@
    "name": "Topic: Milano",
    "section": "news",
    "status": "ok",
-   "item_count": 109,
+   "item_count": 110,
    "reason": null,
    "failure": null,
-   "parsed_count": 109,
+   "parsed_count": 110,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -398,10 +408,10 @@
    "name": "Bitcoin",
    "section": "finance",
    "status": "ok",
-   "item_count": 20,
+   "item_count": 19,
    "reason": null,
    "failure": null,
-   "parsed_count": 20,
+   "parsed_count": 19,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -422,10 +432,10 @@
    "name": "FT",
    "section": "finance",
    "status": "ok",
-   "item_count": 9,
+   "item_count": 10,
    "reason": null,
    "failure": null,
-   "parsed_count": 9,
+   "parsed_count": 10,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -534,14 +544,14 @@
   {
    "name": "Wiloo",
    "section": "media",
-   "status": "ok",
-   "item_count": 15,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 15,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null
   },
   {
    "name": "Crypto Currently",
@@ -570,14 +580,14 @@
   {
    "name": "Preston Stewart",
    "section": "media",
-   "status": "ok",
-   "item_count": 15,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 15,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null
   },
   {
    "name": "Marques Brownlee",
@@ -594,14 +604,14 @@
   {
    "name": "The Christo Files",
    "section": "media",
-   "status": "ok",
-   "item_count": 15,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 15,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null
   },
   {
    "name": "Making Sense with Sam Harris",
@@ -694,7 +704,7 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.002235,
+  "est_cost_usd": 0.002246,
   "est_month_usd": 0.2,
   "forecast_month_usd": 0.2,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
@@ -704,60 +714,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5955,
+    "latency_ms": 6139,
     "unknown": false,
     "provider_request_ids": [
-     "resp_04bbe28b53215682016b18c9d7c88c87d1bd220f8efa21be8b"
+     "resp_0648063822588ea2016b18eebc0b8087d2baa0bc127881e7c9"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3196,
-    "output_tokens": 695,
-    "reasoning_tokens": 169
+    "cache_write_tokens": 3314,
+    "output_tokens": 701,
+    "reasoning_tokens": 149
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4810,
+    "latency_ms": 4307,
     "unknown": false,
     "provider_request_ids": [
-     "resp_085caa98c16e179e016b18c9dd6a9487d0be5d37e32a59c965"
+     "resp_0d70650002d307b3016b18eec1606487d2b6090a87289f16b3"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3501,
-    "output_tokens": 528,
-    "reasoning_tokens": 271
+    "cache_write_tokens": 3704,
+    "output_tokens": 603,
+    "reasoning_tokens": 281
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5247,
+    "latency_ms": 4015,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0081cd93285c6f1c016b18c9e19aa087d2bbbd63b01fa9d76c"
+     "resp_0b58921b06d65270016b18eec5a98c87d29d1f67cb89a16991"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3259,
-    "output_tokens": 756,
-    "reasoning_tokens": 225
+    "cache_write_tokens": 3274,
+    "output_tokens": 613,
+    "reasoning_tokens": 137
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 9956,
-  "output_tokens": 1979,
-  "reasoning_tokens": 665,
+  "cache_write_tokens": 10292,
+  "output_tokens": 1917,
+  "reasoning_tokens": 567,
   "recorded_month_to_date": {
    "month_utc": "2026-12",
-   "recorded_runs": 39,
-   "attempts": 117,
-   "known_cost_usd": 0.085926,
+   "recorded_runs": 40,
+   "attempts": 120,
+   "known_cost_usd": 0.088172,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -766,217 +776,80 @@
   "news": {
    "briefing": [
     {
-     "text": "Global debt has reached a record $372 trillion, with sovereign borrowers and AI companies competing for funding—a significant backdrop for rates and credit markets.",
+     "text": "Ukraine’s security picture shifted on two fronts: Sweden has deployed Patriot units in Poland to protect the Rzeszów hub, while Russia says it struck military and metallurgical facilities in Ukraine.",
      "sources": [
       {
-       "key": "90051bd09e515067",
-       "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "A Houthi attack damaged Riyadh’s Kingdom Tower and injured 13, marking a sharp escalation in the regional conflict.",
-     "sources": [
+       "key": "c2982016e587ae9d",
+       "title": "EN DIRECT, guerre en Ukraine : la Suède a déployé pour la première fois son système de défense aérienne Patriot en Pologne",
+       "url": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-suede-a-deploye-pour-la-premiere-fois-son-systeme-de-defense-aerienne-patriot-en-pologne_6818765_3210.html",
+       "source": "Le Monde",
+       "via": null
+      },
       {
-       "key": "0544d944bf82aebe",
-       "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "President Trump is pressing for the lowest US interest rates globally just hours before a Federal Reserve announcement, renewing focus on central-bank independence.",
-     "sources": [
-      {
-       "key": "d050a4229e2f2934",
-       "title": "Trump al board della Fed, 'Usa dovrebbero avere i tassi più bassi al mondo'",
-       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/trump-al-board-della-fed-usa-dovrebbero-avere-i-tassi-piu-bassi_064a31e7-c112-4c3a-be0c-a614859093ce.html",
+       "key": "d386b3f3255a6903",
+       "title": "Mosca, 'lanciato massiccio attacco nelle regioni di Kiev e Zaporizhzhia'",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/mosca-lanciato-massiccio-attacco-nelle-regioni-di-kiev-e-zaporizhzhia_7b23873b-3405-44f1-88fb-ccdab6de595a.html",
        "source": "ANSA Top News",
        "via": null
       }
      ]
     },
     {
-     "text": "US officials allege a Chinese executive worked with Megaspeed to divert Nvidia technology to China, underscoring continuing scrutiny of AI-chip exports.",
+     "text": "France’s 2027 budget debate is entering a high-stakes phase, with Prime Minister Sébastien Lecornu relying on Article 49.3 and hoping to avoid a no-confidence vote.",
      "sources": [
       {
-       "key": "44686bc5614dcc27",
-       "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Insurance-market developments include Chaucer’s specialist energy-storage consortium and GIC Re’s first global catastrophe-bond issuance.",
-     "sources": [
-      {
-       "key": "69ecb5fd648dd331",
-       "title": "Chaucer launches specialist energy storage insurance consortium - Asia Insurance Review",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVNiSUlLU2V4bG50YWZXbVhac3BfZjdaSzZGUHZkdmJhQmNXbkMyblk0a1JuSkRSc0RRV0ZpWFpCUjJHMVRiVEp2R0cwT1k0MmpWZ3IwUzFfVVVZR3ZKU2prS2dGTmMxYWtnclVNblZtMG56WEc2VGc3ZXp6WGcyUE5iVXhXNVZ4cUFOU1NGM24zbmNKeDFwSUNsNXZHUDJzSDNVd1hOUkJBS204MDRRajVUY2k0UXZTMFdjcV9pbDNneUd1dS1LYUQ1VVdyQTZJTC12OTlUclc2TlB0SnlSeQ?oc=5",
-       "source": "Asia Insurance Review",
-       "via": "Google News"
-      },
-      {
-       "key": "90b100464cf47aa6",
-       "title": "GIC Re makes its global CAT bond debut - Asia Insurance Review",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlk2QTk0U3dRNTk2Q3VkXzJtZGdRMHNZNmhmZU5mVTMxM2RvTkl5amdqWGxaYndCUDNEN0pMYnU2NmwyMi11aUFlcURDMklqaVBtRVdZenhRZ0ZuMW9xNlRaLVR2WTlvRXRCbGE3VkNTTVRPcVVGZEtNRm42SEtkOTdOWm1pa2d0UkZITTNmNWRDVloySGNHc1FiUjRvZVhtU3NQOVhkeUNJck1IV2IzYVlYT3Y4YVNYTEJhbnd0dw?oc=5",
-       "source": "Asia Insurance Review",
-       "via": "Google News"
-      }
-     ]
-    }
-   ],
-   "items": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-09T01:05:49+00:00",
-     "new": true,
-     "key": "90051bd09e515067",
-     "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
-     "summary": "Global debt reached a record $372 trillion as AI companies and sovereign borrowers compete for funding."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-09T02:13:32+00:00",
-     "new": true,
-     "key": "0544d944bf82aebe",
-     "title": "Houthi attack damages Riyadh’s Kingdom Tower, injuring 13",
-     "summary": "A Houthi attack damaged Riyadh’s Kingdom Tower and injured 13 people."
-    },
-    {
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/trump-al-board-della-fed-usa-dovrebbero-avere-i-tassi-piu-bassi_064a31e7-c112-4c3a-be0c-a614859093ce.html",
-     "source": "ANSA Top News",
-     "feed_name": "ANSA Top News",
-     "via": null,
-     "published": "2026-12-09T00:41:50+00:00",
-     "new": true,
-     "key": "d050a4229e2f2934",
-     "title": "Trump says US should have the world’s lowest interest rates",
-     "summary": "Trump said the United States should have the lowest interest rates globally ahead of a Federal Reserve announcement."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-09T02:44:48+00:00",
-     "new": true,
-     "key": "44686bc5614dcc27",
-     "title": "US alleges Chinese CEO helped divert Nvidia technology to China",
-     "summary": "US officials allege a Chinese CEO worked with Megaspeed to divert Nvidia technology to China."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVNiSUlLU2V4bG50YWZXbVhac3BfZjdaSzZGUHZkdmJhQmNXbkMyblk0a1JuSkRSc0RRV0ZpWFpCUjJHMVRiVEp2R0cwT1k0MmpWZ3IwUzFfVVVZR3ZKU2prS2dGTmMxYWtnclVNblZtMG56WEc2VGc3ZXp6WGcyUE5iVXhXNVZ4cUFOU1NGM24zbmNKeDFwSUNsNXZHUDJzSDNVd1hOUkJBS204MDRRajVUY2k0UXZTMFdjcV9pbDNneUd1dS1LYUQ1VVdyQTZJTC12OTlUclc2TlB0SnlSeQ?oc=5",
-     "source": "Asia Insurance Review",
-     "feed_name": "Topic: insurance industry",
-     "via": "Google News",
-     "published": "2026-12-09T02:19:35+00:00",
-     "new": true,
-     "key": "69ecb5fd648dd331",
-     "title": "Chaucer launches energy-storage insurance consortium",
-     "summary": "Chaucer launched a specialist insurance consortium for energy storage."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlk2QTk0U3dRNTk2Q3VkXzJtZGdRMHNZNmhmZU5mVTMxM2RvTkl5amdqWGxaYndCUDNEN0pMYnU2NmwyMi11aUFlcURDMklqaVBtRVdZenhRZ0ZuMW9xNlRaLVR2WTlvRXRCbGE3VkNTTVRPcVVGZEtNRm42SEtkOTdOWm1pa2d0UkZITTNmNWRDVloySGNHc1FiUjRvZVhtU3NQOVhkeUNJck1IV2IzYVlYT3Y4YVNYTEJhbnd0dw?oc=5",
-     "source": "Asia Insurance Review",
-     "feed_name": "Topic: reinsurance",
-     "via": "Google News",
-     "published": "2026-12-09T02:18:47+00:00",
-     "new": true,
-     "key": "90b100464cf47aa6",
-     "title": "GIC Re makes global catastrophe-bond debut",
-     "summary": "GIC Re made its first global catastrophe-bond issuance."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-09T02:34:52+00:00",
-     "new": true,
-     "key": "060eede23e636d3f",
-     "title": "China producer-price inflation eases in November",
-     "summary": "China’s producer-price inflation eased in November amid lower oil prices and weak demand."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnFQM2MwYTNxa1QzeTN2VWNxd1VjVHNIY2FVM2g2MUZpSnBPbFJHbTk0ZXpfYjkzVG54dmV0VnJYU2xyQW9SRThpdWxMVEtsdnJ4Y19RQTNqRVp2YWpnRFBWempjdktub0dIR3Y3TzVTVWpHdEtaYzlRVXNHbHprYXJ2cmRpSFlKMDZHQ3AtOUJ4VGtrZDBpU1J4d3ZYRkxkZGl1OVI4TGItM3U4Y2c?oc=5",
-     "source": "Il Sole 24 ORE",
-     "feed_name": "Topic: Milano",
-     "via": "Google News",
-     "published": "2026-12-09T01:09:40+00:00",
-     "new": true,
-     "key": "9651953ba5aba5e0",
-     "title": "European shares rise, with Milan leading gains",
-     "summary": "European shares rose at midday, with Milan up 0.9% and leading markets as banks advanced."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
-     "source": "The Washington Post",
-     "feed_name": "Topic: AI",
-     "via": "Google News",
-     "published": "2026-12-09T03:12:48+00:00",
-     "new": true,
-     "key": "5496f22f8fdd3755",
-     "title": "CIA shares secret economic intelligence with AI companies",
-     "summary": "The CIA is sharing secret economic intelligence with leading AI companies, according to officials."
-    }
-   ],
-   "reviewed_count": 35,
-   "state": "degraded",
-   "source_checked_at": "2026-12-09T03:23:58.378243+00:00",
-   "input_fingerprint": "sha256:a30125ee2d16d00a1616322e66b3829bb881d3e1a2f72b7b36ebfde99b1f11dc",
-   "last_success_at": "2026-12-09T03:23:58.378243+00:00",
-   "error": "Source check failed: The Guardian World",
-   "candidate_count": 460,
-   "new_count": 9
-  },
-  "sport": {
-   "briefing": [
-    {
-     "text": "PSG escaped Birmingham with a 1-1 draw after being heavily dominated for long stretches; Willian Pacho’s late equaliser and goalkeeper Matvei Safonov’s saves spared them defeat.",
-     "sources": [
-      {
-       "key": "111a010eed8a9841",
-       "title": "Aston Villa/PSG (1-1), les performances individuelles",
-       "url": "https://www.culturepsg.com/news/match/aston-villa-psg-1-1-les-performances-individuelles/61833",
-       "source": "CulturePSG",
+       "key": "0c62772f6384ee62",
+       "title": "Budget 2027 : Sébastien Lecornu entame son marathon de 49.3 en espérant échapper à la censure grâce au RN",
+       "url": "https://www.lemonde.fr/politique/article/2026/12/09/budget-2027-sebastien-lecornu-entame-son-marathon-de-49-3-en-esperant-echapper-a-la-censure-grace-au-rn_6819723_823448.html",
+       "source": "Le Monde",
        "via": null
       }
      ]
     },
     {
-     "text": "Slavia Prague stunned Bayern Munich 5-3 in a major Champions League upset.",
+     "text": "Treasuries rose across the curve as investors weighed risks around the AI trade, a sign that technology-sector concerns are influencing broader market positioning.",
      "sources": [
       {
-       "key": "4f753d8b7350facb",
-       "title": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany - Al Jazeera",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNXlKMjIzRVFFZ2gxcHpOWnVuaWRrUFVDMlJGa2Y4QjFoa0xkLVc3N1YzeEQ0YnRXXy1wTDJQNkRtbkFQU1NXTTJLQTh0QnYzVEtVWmUtRFJ5dkJwckpZdWh0UHRtdjU5YnE1ZTd1REczUG9wMDN0VEpZTWQwNGRxb2dFekFvcU1nSUtoenBVRFVXMURqLVpRZDdzOEdScER6RG9BeG12aThIWXJ2RzltUHdrZjHSAboBQVVfeXFMTTJCZ3dVc0l4anhPNU5lM1NKSldWMFdNWC04UDBnMllBaEgtRG01QlNyNnZqWk5ITHNMRzVOcjRpTTVram1YN3BsYm9DNEg2MGd5TW9fRUFSYUxpWFdETFJhc0lsV3c0ZjM5MllsZ1BydkF2VE4xS3lQS01aQmdhcVAxR2xQWVdxTTZ5dFlIQURZaWZBQnd6ZGphUkhuWWRDOFd5d2VPSEY2WHZyTXlkcFBUNXkxVmpnN0hB?oc=5",
+       "key": "531b3bed4fec78b5",
+       "title": "Treasuries Gain Across the Curve as Traders Eye AI Trade Risks - Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN09yNE1lb19QMTNuSDJmOU5IOEtaOGFLOGlFd3dXZ2RIRl9lbG1PVUpWRnhQWDA4dlRsT3VwYlp6eEZaN1pCSVl3V0tIcW9OOTZqOGdrNTZVc3gwaDU4dzh5WUE4c3pnbngxd0VpdHpCWVdGMW5QeEd4ZjV5WF9iQUNoMkRobTNTV0ZKNkIzX3g4NkhWbVBWcUUyTlZpNV9fU0drbEhodTJTUS1wZGZvU0s5Yw?oc=5",
+       "source": "Bloomberg.com",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "A Trump aide reportedly emailed the Federal Reserve board seeking a rate cut, raising fresh questions about political pressure on the central bank.",
+     "sources": [
+      {
+       "key": "41e47b42091c1a30",
+       "title": "Cnbc, 'assistente Trump ha scritto al board della Fed per chiedere taglio tassi'",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/cnbc-assistente-trump-ha-scritto-al-board-della-fed-per-chiedere-taglio_24fa481f-6c58-4412-bb15-d1d6648250b7.html",
+       "source": "ANSA Top News",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "A senior Microsoft executive warned that AI is slipping beyond human control and called for urgent regulation, adding to debate over safeguards for powerful systems.",
+     "sources": [
+      {
+       "key": "b29629f591afee2a",
+       "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns - Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFp5YmJ0M0xtUUtRT3B5WFRPY1dmYlRwRzgtWktwcTc3YWVNQWFsLWVubFQ2bTFxNG9PeTdqX25nUFg1T2lzb1hJa0NYakRxWGItZWJka1FfRW83TXl2VDVoNVVEaUtUTHdrMUFNcmdVQnM5cS1yR0h4dV9NeWd4S2NCM1lJeHBHRGhxN2xiYno1QWJJZW0yenRHSWdHOHlkX1ZIck16Q2FjbU3SAbABQVVfeXFMT05aQWFySkw1UEJIZVprLWJOUnd2ckltVjNmcS0wOWZTVFprU09PRHZnaUFmMTdTXzMxdXhJZWRlcHBMNlJlSFI0UWJQaWl5LUx5WmZHalFjQ1ZYWEcwZ2JyTVNGcGhhQThJM2M1SVRQdkJVSmhMM3U4U2dxMXpURnZoVEV3ZGhZZnFBazZneV9Mc1VfbTdEcUxxOXBnV1U4VG5DRDFlSEp1MFhYLW1QcUY?oc=5",
        "source": "Al Jazeera",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Barcelona beat Manchester City 2-1 and moved top of the Champions League league phase, according to UEFA’s round-up.",
+     "text": "Reuters reports that Australia is the latest country hit by a global rise in AI-fuelled hacks, highlighting a growing cyber-risk channel for businesses.",
      "sources": [
       {
-       "key": "3475873815bad1e6",
-       "title": "Champions League highlights and round-up: Slavia Praha stun Bayern München in thriller, Barcelona go top by beating Manchester City - UEFA.com",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVS1teVV1SktFdk9oTU5Hd3B1Mm42d1BEXzFIZ3oteW9xZ2kwd1I5bEl4eGxfQ2hyNTllMnJXaFZoSWhnbk9WTExZSEJTaGlmMzhWZ1pnS0R5VzhpNkk5NGp2TllNVzdyYjBKQl8yWGVVMVZBeTVFRkU0Y3JCczQ3RHFyY1AyaXdzRWxwRzd1Zl9MWU5hUEMwRVJrRTJYRUdobi1veWh6bkJtSnRWdS1pSThKM1RzdEpNTmdieldUbmV5ZWdDQzlXWkRrdURYZGM0cWhNN2FGSWxWU00?oc=5",
-       "source": "UEFA.com",
+       "key": "dbb09980fc7bf6f9",
+       "title": "Australia latest victim in global surge of AI-fuelled hacks - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR?oc=5",
+       "source": "Reuters",
        "via": "Google News"
       }
      ]
@@ -984,249 +857,356 @@
    ],
    "items": [
     {
-     "url": "https://www.culturepsg.com/news/match/aston-villa-psg-1-1-les-performances-individuelles/61833",
-     "source": "CulturePSG",
-     "feed_name": "CulturePSG",
+     "url": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-suede-a-deploye-pour-la-premiere-fois-son-systeme-de-defense-aerienne-patriot-en-pologne_6818765_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
      "via": null,
-     "published": "2026-12-09T01:39:00+00:00",
+     "published": "2026-12-09T04:57:14+00:00",
      "new": true,
-     "key": "111a010eed8a9841",
-     "title": "Aston Villa 1-1 PSG: individual performances",
-     "summary": "PSG were outplayed for long periods but salvaged a draw through Willian Pacho and strong goalkeeping from Matvei Safonov."
+     "key": "c2982016e587ae9d",
+     "title": "Sweden deploys Patriot air defence in Poland as Ukraine war continues",
+     "summary": "Swedish Patriot units have taken over NATO protection of the Rzeszów base and nearby flight corridor in Poland."
     },
     {
-     "url": "https://www.culturepsg.com/news/match/ses-choix-son-agacement-dembele-mendes-etc-la-conf-de-luis-enrique-apres-aston-villa-psg-1-1/61830",
-     "source": "CulturePSG",
-     "feed_name": "CulturePSG",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/mosca-lanciato-massiccio-attacco-nelle-regioni-di-kiev-e-zaporizhzhia_7b23873b-3405-44f1-88fb-ccdab6de595a.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
      "via": null,
-     "published": "2026-12-09T00:34:00+00:00",
+     "published": "2026-12-09T05:23:24+00:00",
      "new": true,
-     "key": "a3af28a422d3978f",
-     "title": "Ses choix, son agacement, Dembélé, Mendes, etc, la conf de Luis Enrique après Aston Villa/PSG (1-1)",
-     "summary": "Après avoir arraché le nul à Aston Villa (1-1), c'est un Luis Enrique soulagé mais déçu qui s'est exprimé en conférence de presse. Pour la deuxième fois d'affilée en Ligue des champions, le PSG est tenu en échec et l'entraîneur avait une idée assez précise de ce qui n'a pas été. Voici ses propos…"
+     "key": "d386b3f3255a6903",
+     "title": "Russia says it struck military and metallurgical sites in Ukraine",
+     "summary": "Russia’s Defence Ministry said its forces hit military facilities and metallurgical plants in Ukraine."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNXlKMjIzRVFFZ2gxcHpOWnVuaWRrUFVDMlJGa2Y4QjFoa0xkLVc3N1YzeEQ0YnRXXy1wTDJQNkRtbkFQU1NXTTJLQTh0QnYzVEtVWmUtRFJ5dkJwckpZdWh0UHRtdjU5YnE1ZTd1REczUG9wMDN0VEpZTWQwNGRxb2dFekFvcU1nSUtoenBVRFVXMURqLVpRZDdzOEdScER6RG9BeG12aThIWXJ2RzltUHdrZjHSAboBQVVfeXFMTTJCZ3dVc0l4anhPNU5lM1NKSldWMFdNWC04UDBnMllBaEgtRG01QlNyNnZqWk5ITHNMRzVOcjRpTTVram1YN3BsYm9DNEg2MGd5TW9fRUFSYUxpWFdETFJhc0lsV3c0ZjM5MllsZ1BydkF2VE4xS3lQS01aQmdhcVAxR2xQWVdxTTZ5dFlIQURZaWZBQnd6ZGphUkhuWWRDOFd5d2VPSEY2WHZyTXlkcFBUNXkxVmpnN0hB?oc=5",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/09/budget-2027-sebastien-lecornu-entame-son-marathon-de-49-3-en-esperant-echapper-a-la-censure-grace-au-rn_6819723_823448.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-09T04:32:11+00:00",
+     "new": true,
+     "key": "0c62772f6384ee62",
+     "title": "Lecornu begins use of Article 49.3 on France’s 2027 budget",
+     "summary": "The French prime minister is using Article 49.3 to advance the 2027 budget while seeking to avoid a no-confidence vote."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN09yNE1lb19QMTNuSDJmOU5IOEtaOGFLOGlFd3dXZ2RIRl9lbG1PVUpWRnhQWDA4dlRsT3VwYlp6eEZaN1pCSVl3V0tIcW9OOTZqOGdrNTZVc3gwaDU4dzh5WUE4c3pnbngxd0VpdHpCWVdGMW5QeEd4ZjV5WF9iQUNoMkRobTNTV0ZKNkIzX3g4NkhWbVBWcUUyTlZpNV9fU0drbEhodTJTUS1wZGZvU0s5Yw?oc=5",
+     "source": "Bloomberg.com",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-09T04:37:00+00:00",
+     "new": true,
+     "key": "531b3bed4fec78b5",
+     "title": "Treasuries gain as traders assess AI-trade risks",
+     "summary": "US Treasuries rose across the curve as traders considered risks to the AI-driven market trade."
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/cnbc-assistente-trump-ha-scritto-al-board-della-fed-per-chiedere-taglio_24fa481f-6c58-4412-bb15-d1d6648250b7.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-09T03:35:39+00:00",
+     "new": true,
+     "key": "41e47b42091c1a30",
+     "title": "Trump aide reportedly asks Fed board for a rate cut",
+     "summary": "CNBC reported that Trump aide Nathalie Harp emailed the Federal Reserve board over the weekend asking for a rate cut."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFp5YmJ0M0xtUUtRT3B5WFRPY1dmYlRwRzgtWktwcTc3YWVNQWFsLWVubFQ2bTFxNG9PeTdqX25nUFg1T2lzb1hJa0NYakRxWGItZWJka1FfRW83TXl2VDVoNVVEaUtUTHdrMUFNcmdVQnM5cS1yR0h4dV9NeWd4S2NCM1lJeHBHRGhxN2xiYno1QWJJZW0yenRHSWdHOHlkX1ZIck16Q2FjbU3SAbABQVVfeXFMT05aQWFySkw1UEJIZVprLWJOUnd2ckltVjNmcS0wOWZTVFprU09PRHZnaUFmMTdTXzMxdXhJZWRlcHBMNlJlSFI0UWJQaWl5LUx5WmZHalFjQ1ZYWEcwZ2JyTVNGcGhhQThJM2M1SVRQdkJVSmhMM3U4U2dxMXpURnZoVEV3ZGhZZnFBazZneV9Mc1VfbTdEcUxxOXBnV1U4VG5DRDFlSEp1MFhYLW1QcUY?oc=5",
      "source": "Al Jazeera",
-     "feed_name": "Team: Champions League",
+     "feed_name": "Topic: AI",
      "via": "Google News",
-     "published": "2026-12-08T23:58:54+00:00",
+     "published": "2026-12-09T03:05:14+00:00",
      "new": true,
-     "key": "4f753d8b7350facb",
-     "title": "Slavia Prague stun Bayern Munich with 5-3 win",
-     "summary": "Slavia Prague claimed a 5-3 Champions League victory over Bayern Munich in Germany."
+     "key": "b29629f591afee2a",
+     "title": "Microsoft executive calls for urgent AI regulation",
+     "summary": "A senior Microsoft executive warned that AI is slipping beyond human control and urged urgent regulation."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVS1teVV1SktFdk9oTU5Hd3B1Mm42d1BEXzFIZ3oteW9xZ2kwd1I5bEl4eGxfQ2hyNTllMnJXaFZoSWhnbk9WTExZSEJTaGlmMzhWZ1pnS0R5VzhpNkk5NGp2TllNVzdyYjBKQl8yWGVVMVZBeTVFRkU0Y3JCczQ3RHFyY1AyaXdzRWxwRzd1Zl9MWU5hUEMwRVJrRTJYRUdobi1veWh6bkJtSnRWdS1pSThKM1RzdEpNTmdieldUbmV5ZWdDQzlXWkRrdURYZGM0cWhNN2FGSWxWU00?oc=5",
-     "source": "UEFA.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR?oc=5",
+     "source": "Reuters",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-09T04:34:16+00:00",
+     "new": true,
+     "key": "dbb09980fc7bf6f9",
+     "title": "Australia latest target in global rise of AI-fuelled hacks",
+     "summary": "Reuters reports that Australia is the latest victim in a global surge of hacks powered by AI."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2026-12-09T06:01:24.732002+00:00",
+   "input_fingerprint": "sha256:fdf970d75c0039ecff57da5408d703819d5f0738e6d340572c000ad74b2df6eb",
+   "last_success_at": "2026-12-09T06:01:24.732002+00:00",
+   "error": "Source check failed: Reuters (via Google News), The Guardian World, Topic: insurance industry",
+   "candidate_count": 314,
+   "new_count": 7
+  },
+  "sport": {
+   "briefing": [
+    {
+     "text": "PSG escaped Villa Park with a 1-1 draw after being heavily pressured; Willian Pacho’s late equaliser salvaged a point in a difficult Champions League performance.",
+     "sources": [
+      {
+       "key": "44797b2b4269fde9",
+       "title": "Aston Villa/PSG (1-1), Paris encore miraculé à Villa",
+       "url": "https://www.culturepsg.com/news/match/aston-villa-psg-live-resume-buts-video-ligue-des-champions-2026-2027-6e-journee-phase-de-poule/61825",
+       "source": "CulturePSG",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Bayern’s defeat to Slavia Prague was a major Champions League surprise; coach Vincent Kompany said it should serve as a wake-up call.",
+     "sources": [
+      {
+       "key": "fb648b07985029e3",
+       "title": "Bayern's shock Champions League defeat by Slavia should be wake-up call, Kompany says - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSURUMDJidWwwXzM4UDlEdERXek11N3JtU1lpRnMtaDRQVXh6VTd0c0djcnpIT25QTElXTkFCZlpuZURUWngycWNvTXVTV0Z6QmIzWVVZMlpoWFdPRDhxWWFZQy1YQ3NBTkkwZlEzSG0xTDl5Nkc2NVFuZk1jeHZUYUdDMEdNZFNNSFRrRFZqMmRUeXNLcC1iYXhjUlRxZkFfSHl4UWF3ZzMxR1Z6cTdocTZHQ0xIRDlRcThDYi1iMDBEQW1BUUFj?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Lille have a chance to build on their recent momentum when they face Stuttgart in the Champions League on Wednesday.",
+     "sources": [
+      {
+       "key": "7c49201ca86432e9",
+       "title": "À Stuttgart, le LOSC a l'occasion de changer le cours de sa saison",
+       "url": "https://www.lequipe.fr/Football/Article/A-stuttgart-le-losc-a-l-occasion-de-changer-le-cours-de-sa-saison/1749416#at_medium=RSS_feeds",
+       "source": "L'Équipe",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "France and South Africa meet again this weekend in the Champions Cup, renewing a prominent international rugby matchup.",
+     "sources": [
+      {
+       "key": "fdaed3c2e2a48062",
+       "title": "Champions Cup : On joue un nouveau France - Afrique du Sud ce week-end ! - Actu.fr",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYXpfRS14aWNSMG9acVJkY2laRTdiaU5yM0l6QjYzbkNsZUl3d1BKNmZkSXlkMG5HYk05aHVvMkVrMFFreG5LSFp2QVRLN2V2N2hXSktLbXRvaW5NWlZINXBfWHk4Yml4OUVqVkFERDRRd0tzOGI0OHgzOFpOOGdLTGZ1UV9TRTdyN25FUWsyWFBtQlhEWXBpbjdoOGR2aXBvd3VJeU9lbUJJTW5iNlR6cHhPUkJ2M3l1dnZEWTFlWjU?oc=5",
+       "source": "Actu.fr",
+       "via": "Google News"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.culturepsg.com/news/match/aston-villa-psg-live-resume-buts-video-ligue-des-champions-2026-2027-6e-journee-phase-de-poule/61825",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-08T22:12:00+00:00",
+     "new": true,
+     "key": "44797b2b4269fde9",
+     "title": "PSG salvage 1-1 draw at Aston Villa",
+     "summary": "PSG were heavily tested at Villa Park but earned a draw after Willian Pacho equalised late."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/match/aston-villa-psg-1-1-le-resume-et-les-buts-en-video/61832",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-08T22:59:00+00:00",
+     "new": true,
+     "key": "2055d2389297643f",
+     "title": "Aston Villa/PSG (1-1), le résumé et les buts en video",
+     "summary": "Dans le cadre de la 6e journée de la Champions League, le PSG est allé chercher un match nul heureux à Aston Villa ce mardi soir, un but de Pacho répondant à celui de Goretzka. Retrouvez ci-dessous le résumé video de cet Aston Villa/PSG et les buts :"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSURUMDJidWwwXzM4UDlEdERXek11N3JtU1lpRnMtaDRQVXh6VTd0c0djcnpIT25QTElXTkFCZlpuZURUWngycWNvTXVTV0Z6QmIzWVVZMlpoWFdPRDhxWWFZQy1YQ3NBTkkwZlEzSG0xTDl5Nkc2NVFuZk1jeHZUYUdDMEdNZFNNSFRrRFZqMmRUeXNLcC1iYXhjUlRxZkFfSHl4UWF3ZzMxR1Z6cTdocTZHQ0xIRDlRcThDYi1iMDBEQW1BUUFj?oc=5",
+     "source": "Reuters",
      "feed_name": "Team: Champions League",
      "via": "Google News",
-     "published": "2026-12-09T00:00:00+00:00",
+     "published": "2026-12-09T05:25:19+00:00",
      "new": true,
-     "key": "3475873815bad1e6",
-     "title": "Champions League round-up: Slavia stun Bayern, Barcelona beat Manchester City",
-     "summary": "Barcelona beat Manchester City to go top while Slavia Prague stunned Bayern Munich."
+     "key": "fb648b07985029e3",
+     "title": "Kompany calls Slavia defeat a wake-up call for Bayern",
+     "summary": "Bayern coach Vincent Kompany said the shock Champions League loss to Slavia Prague should serve as a wake-up call."
+    },
+    {
+     "url": "https://www.lequipe.fr/Football/Article/A-stuttgart-le-losc-a-l-occasion-de-changer-le-cours-de-sa-saison/1749416#at_medium=RSS_feeds",
+     "source": "L'Équipe",
+     "feed_name": "L'Équipe",
+     "via": null,
+     "published": "2026-12-09T05:45:00+00:00",
+     "new": true,
+     "key": "7c49201ca86432e9",
+     "title": "Lille look to build momentum against Stuttgart",
+     "summary": "Lille seek to continue their climb in the Champions League standings when they visit Stuttgart."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYXpfRS14aWNSMG9acVJkY2laRTdiaU5yM0l6QjYzbkNsZUl3d1BKNmZkSXlkMG5HYk05aHVvMkVrMFFreG5LSFp2QVRLN2V2N2hXSktLbXRvaW5NWlZINXBfWHk4Yml4OUVqVkFERDRRd0tzOGI0OHgzOFpOOGdLTGZ1UV9TRTdyN25FUWsyWFBtQlhEWXBpbjdoOGR2aXBvd3VJeU9lbUJJTW5iNlR6cHhPUkJ2M3l1dnZEWTFlWjU?oc=5",
+     "source": "Actu.fr",
+     "feed_name": "Team: XV de France rugby",
+     "via": "Google News",
+     "published": "2026-12-09T05:30:02+00:00",
+     "new": true,
+     "key": "fdaed3c2e2a48062",
+     "title": "France–South Africa matchup returns in Champions Cup",
+     "summary": "A France–South Africa rugby matchup is scheduled for this weekend in the Champions Cup."
     }
    ],
    "reviewed_count": 35,
    "state": "healthy",
-   "source_checked_at": "2026-12-09T03:23:58.378243+00:00",
-   "input_fingerprint": "sha256:7d72fb8a500ddc02f1cb8ff7610d8a1d6d29ce3ae0cb4a57972e082be6e4a861",
-   "last_success_at": "2026-12-09T03:23:58.378243+00:00",
+   "source_checked_at": "2026-12-09T06:01:24.732002+00:00",
+   "input_fingerprint": "sha256:18867f69ea53d0432203c1976ca2c94467142c1dd45070558eb1cfcd58d7423c",
+   "last_success_at": "2026-12-09T06:01:24.732002+00:00",
    "candidate_count": 332,
-   "new_count": 4
+   "new_count": 5
   },
   "finance": {
    "briefing": [
     {
-     "text": "Global debt has reached a record $372 trillion, with sovereign borrowers and AI companies competing for capital—a backdrop that could intensify financing pressures.",
+     "text": "Markets are pricing borrowing costs to stay higher into 2029, diverging from economists’ expectations for easing inflation; that backdrop could keep pressure on duration-sensitive assets.",
      "sources": [
       {
-       "key": "90051bd09e515067",
-       "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Asian markets face an AI-related volatility test alongside the Fed’s rate decision; gold was also trading in a narrow range ahead of the announcement.",
-     "sources": [
-      {
-       "key": "c0930196437fb6fe",
-       "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
-      },
-      {
-       "key": "e71ec8b28c3e4f44",
-       "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUE9wS19OTDQwQV8yUWJVXzlqdzBHdF85QjE0MGJQZDlJeFd2MVFKS0gtR25IeFJLVU14TlBYNFhKTHEwTFU1X09LMnozN2RQTlhDUFhTTGpXalZNZm5iamVmOWl1MjdoQzk5V3dkaG9FLWhac0lTZkdzSHNMUHRwX3l4N0RycTk3UmQ1V1NST3BLdk5mN2JiVkRaX1M5WlktRXRnVzBaSnJ3eFZQc1FGajZtdHk?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Samsung has agreed to buy a US data-centre cooling group for $14.5 billion, a record-sized takeover for a South Korean company.",
-     "sources": [
-      {
-       "key": "d4b6e74807595a55",
-       "title": "Samsung seals record $14.5bn data centre cooling deal - Financial Times",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGxDY1V4NmxZTmhYM1k1d2w4WWhKajlRdVhteHVLVW5DMThKTVplaTlfTlhYLTJzTmN0NGdvSmFrZlVzYVV4MUx1Q3dXN3lEb0E4cmRiY3lJSkVlZHFQNnRSQXg2QTJhV3JiQnFwdmFsQ0c2dmR5dXV6b0h0ZUk3SVNpLUE?oc=5",
-       "source": "Financial Times",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "US authorities allege a Chinese executive worked with Megaspeed to divert Nvidia technology to China, keeping technology controls in focus.",
-     "sources": [
-      {
-       "key": "44686bc5614dcc27",
-       "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Oil markets remain on edge amid attacks on tankers in the Middle East, while a separate Houthi strike targeted Riyadh’s Kingdom Tower.",
-     "sources": [
-      {
-       "key": "1d5ea663f1c56e73",
-       "title": "Oil Steadies as Middle East Tanker Attacks Keep Market on Edge - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVlRqdU1rbkRvemZ3OU5BQjE5dS0xQzBFTGlkM0tpNjFwM1J3YU81NEJBbDVrNVRjeXhGYjlIeklEOUhYd1ZtUEJ0QUtsTTNyaFRtZWExZlF2OG5UWlVvSHRqc2FqN1g3MTlBWWtXcm1NZkFjcmNaVTd3YmRZd3hHMmFoUEdtLUpyN1pwVnQ0S2l3WXNmbUlWZHhhVF8?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
-      },
-      {
-       "key": "8722eedaddb75766",
-       "title": "Houthis attack Kingdom Tower in Saudi Arabian capital",
-       "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
+       "key": "be5e9a049138644b",
+       "title": "Investors bet on higher interest rates into 2029",
+       "url": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
        "source": "FT",
        "via": null
       }
      ]
     },
     {
-     "text": "Chinese stocks are looking to a key economic meeting for a fresh catalyst, as China Resources Land shares fell on a $3 billion rights issue.",
+     "text": "The dollar is strengthening as expectations of higher US rates rise, weighing on emerging-market and commodity currencies—a relevant headwind for diversified global portfolios.",
      "sources": [
       {
-       "key": "14bcf1f2251d3c71",
-       "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUVIOXdhQ2JCcUFJSmF0QUVibS1NXzU1SFZaRmVsSE5GUU1rWEN5NGNrMWlfT1JNclNGT1FkNndwc2JxcHVfS3hsNjVoZ0hra08yX1F2S3lnR0l6Zjk2d0loRGdpSE5sMEx2elByNnRtZGYyVXFqZDRhRktYUnRRM0lJZFhKMW4yQ1V5Z3hjbE1Ba2w2ZS1FZTcta0t2M01JcTYzZWtOM2dZNWJYamhHcA?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
-      },
+       "key": "79474dab8203616e",
+       "title": "Surging dollar hits lucrative carry trades",
+       "url": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "A Trump aide’s direct appeal to Fed officials for rate cuts has revived concerns about political pressure on central-bank independence.",
+     "sources": [
       {
-       "key": "d98b62c13b19c26e",
-       "title": "Chinese Developer CR Land Slumps on $3 Billion in Rights Issue - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaWoxdkJTZ0x0SjFlYzhxMHlZS0xIVXZCYmFOQ0puYktHbXNFOG5fQWJ5alVMdW41aXFRTVZWX2FCakhMVjZHNEJneDQtbTdvQ1R4QzRCb1kxR2U4djFHMEhXM2ZhRzFVdDFFTlVmNmtqRUhZQUJVRnA1Z01oVl9sSExRZHR5R2wyMGRUUXFrUkpvS29TRVZsM21GYlc4ZGNnZUg2VFNESTdpRl9LOHB1NGZLZHc?oc=5",
-       "source": "Bloomberg.com",
+       "key": "d1deb8476b547588",
+       "title": "Trump aide emails Fed board members seeking rate cuts, CNBC reports - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGtLbmtVNTViU3VmT0NjSzdCMG52X3h1OUE1NndXNC1iMkNwbXdjTy1FU052NlY1eGhtOHI2a1EtMmJyTTRPUktaeTBQTWdSNFNEN05XQmpWb1l3RWVqRVI5akUzcVdyVWRrZW9faGxpbUlfV05sdjhTTjVaU1FCMGRoLWZRVnFsdVI2dGswV05peUJwWmM5YTFxcUFsTV94eWNxakJ1ekI1Qmt3OXJUeg?oc=5",
+       "source": "Reuters",
        "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "The FT describes a second China-driven trade shock as challenging Western producers, with potential implications for global supply chains and corporate earnings.",
+     "sources": [
+      {
+       "key": "62c98588904e65b8",
+       "title": "China shock 2.0 is shaking global trade",
+       "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "US fiscal risks remain in focus: the outgoing CBO director warned of a reckoning over rising federal debt, while saying there is still time to avert the worst.",
+     "sources": [
+      {
+       "key": "6474803ad144237a",
+       "title": "US budget watchdog chief warns of reckoning over ballooning debt",
+       "url": "https://www.ft.com/content/ac867f55-1e5e-44ae-8e6f-cef9e7520d0b?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Crypto weakness is also hitting corporate balance sheets: Trump Media’s large bitcoin position is reportedly under pressure from falling prices and margin calls.",
+     "sources": [
+      {
+       "key": "9aa1a15d14aafc5a",
+       "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+       "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters Business (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-09T01:05:49+00:00",
-     "new": true,
-     "key": "90051bd09e515067",
-     "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
-     "summary": "Global debt reached $372 trillion as governments and AI-focused companies competed for funding."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-09T01:59:00+00:00",
-     "new": true,
-     "key": "c0930196437fb6fe",
-     "title": "Asian stocks face AI volatility and Fed rate test",
-     "summary": "Asian markets faced AI-related volatility ahead of a Fed rate decision."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGxDY1V4NmxZTmhYM1k1d2w4WWhKajlRdVhteHVLVW5DMThKTVplaTlfTlhYLTJzTmN0NGdvSmFrZlVzYVV4MUx1Q3dXN3lEb0E4cmRiY3lJSkVlZHFQNnRSQXg2QTJhV3JiQnFwdmFsQ0c2dmR5dXV6b0h0ZUk3SVNpLUE?oc=5",
-     "source": "Financial Times",
-     "feed_name": "FT (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-09T01:50:35+00:00",
-     "new": true,
-     "key": "d4b6e74807595a55",
-     "title": "Samsung seals $14.5bn data-centre cooling deal",
-     "summary": "Samsung agreed to buy a US data-centre cooling group for $14.5 billion."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters Business (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-09T02:44:48+00:00",
-     "new": true,
-     "key": "44686bc5614dcc27",
-     "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology",
-     "summary": "US authorities alleged a Chinese CEO worked with Megaspeed to divert Nvidia technology to China."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVlRqdU1rbkRvemZ3OU5BQjE5dS0xQzBFTGlkM0tpNjFwM1J3YU81NEJBbDVrNVRjeXhGYjlIeklEOUhYd1ZtUEJ0QUtsTTNyaFRtZWExZlF2OG5UWlVvSHRqc2FqN1g3MTlBWWtXcm1NZkFjcmNaVTd3YmRZd3hHMmFoUEdtLUpyN1pwVnQ0S2l3WXNmbUlWZHhhVF8?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-08T23:05:14+00:00",
-     "new": true,
-     "key": "1d5ea663f1c56e73",
-     "title": "Oil steadies as Middle East tanker attacks keep market on edge",
-     "summary": "Oil prices steadied as tanker attacks in the Middle East kept markets on alert."
-    },
-    {
-     "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
+     "url": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
      "source": "FT",
      "feed_name": "FT",
      "via": null,
-     "published": "2026-12-09T02:00:27+00:00",
+     "published": "2026-12-09T05:00:13+00:00",
      "new": true,
-     "key": "8722eedaddb75766",
-     "title": "Houthis attack Kingdom Tower in Saudi Arabian capital",
-     "summary": "A Houthi strike targeted Riyadh’s Kingdom Tower."
+     "key": "be5e9a049138644b",
+     "title": "Investors bet on higher interest rates into 2029",
+     "summary": "Markets expect borrowing costs to remain above current levels across major economies despite economists’ forecasts for easing inflation."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUVIOXdhQ2JCcUFJSmF0QUVibS1NXzU1SFZaRmVsSE5GUU1rWEN5NGNrMWlfT1JNclNGT1FkNndwc2JxcHVfS3hsNjVoZ0hra08yX1F2S3lnR0l6Zjk2d0loRGdpSE5sMEx2elByNnRtZGYyVXFqZDRhRktYUnRRM0lJZFhKMW4yQ1V5Z3hjbE1Ba2w2ZS1FZTcta0t2M01JcTYzZWtOM2dZNWJYamhHcA?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-09T00:00:00+00:00",
+     "url": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-09T04:00:02+00:00",
      "new": true,
-     "key": "14bcf1f2251d3c71",
-     "title": "Chinese stocks seek fresh catalyst from key economic meeting",
-     "summary": "Chinese stocks were looking to a key economic meeting for a fresh catalyst."
+     "key": "79474dab8203616e",
+     "title": "Surging dollar hits lucrative carry trades",
+     "summary": "Rising expectations of US rate increases have strengthened the dollar and weighed on emerging-market and commodity currencies."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaWoxdkJTZ0x0SjFlYzhxMHlZS0xIVXZCYmFOQ0puYktHbXNFOG5fQWJ5alVMdW41aXFRTVZWX2FCakhMVjZHNEJneDQtbTdvQ1R4QzRCb1kxR2U4djFHMEhXM2ZhRzFVdDFFTlVmNmtqRUhZQUJVRnA1Z01oVl9sSExRZHR5R2wyMGRUUXFrUkpvS29TRVZsM21GYlc4ZGNnZUg2VFNESTdpRl9LOHB1NGZLZHc?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGtLbmtVNTViU3VmT0NjSzdCMG52X3h1OUE1NndXNC1iMkNwbXdjTy1FU052NlY1eGhtOHI2a1EtMmJyTTRPUktaeTBQTWdSNFNEN05XQmpWb1l3RWVqRVI5akUzcVdyVWRrZW9faGxpbUlfV05sdjhTTjVaU1FCMGRoLWZRVnFsdVI2dGswV05peUJwWmM5YTFxcUFsTV94eWNxakJ1ekI1Qmt3OXJUeg?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
      "via": "Google News",
-     "published": "2026-12-09T02:34:00+00:00",
+     "published": "2026-12-09T03:13:01+00:00",
      "new": true,
-     "key": "d98b62c13b19c26e",
-     "title": "China Resources Land falls on $3bn rights issue",
-     "summary": "China Resources Land shares fell after a $3 billion rights issue."
+     "key": "d1deb8476b547588",
+     "title": "Trump aide emails Fed board members seeking rate cuts",
+     "summary": "Reuters reports that a Trump aide emailed Fed board members seeking rate cuts, citing CNBC."
+    },
+    {
+     "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-09T05:00:24+00:00",
+     "new": true,
+     "key": "62c98588904e65b8",
+     "title": "China shock 2.0 is shaking global trade",
+     "summary": "The FT says China’s dominance is challenging Western producers and reshaping global trade."
+    },
+    {
+     "url": "https://www.ft.com/content/ac867f55-1e5e-44ae-8e6f-cef9e7520d0b?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-09T05:00:24+00:00",
+     "new": true,
+     "key": "6474803ad144237a",
+     "title": "US budget watchdog chief warns of reckoning over ballooning debt",
+     "summary": "Outgoing CBO director Phillip Swagel warned of a reckoning over US debt while saying there is time to avert the worst."
+    },
+    {
+     "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-09T05:00:13+00:00",
+     "new": true,
+     "key": "9aa1a15d14aafc5a",
+     "title": "Trump Media’s $2.5bn bitcoin bet unravels",
+     "summary": "Falling cryptocurrency prices are squeezing Trump Media’s balance sheet and have triggered multiple margin calls."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-09T03:23:58.378243+00:00",
-   "input_fingerprint": "sha256:665ba1599fffe720a71cedd99876b21ed029db6db65a97ccb816350b73606e49",
-   "last_success_at": "2026-12-09T03:23:58.378243+00:00",
+   "source_checked_at": "2026-12-09T06:01:24.732002+00:00",
+   "input_fingerprint": "sha256:7cf9d5ed22e9e03a72b51d33c54f06a4bcda2eb9f3b01bbabe39dbd7004f9cdb",
+   "last_success_at": "2026-12-09T06:01:24.732002+00:00",
    "error": "Source check failed: CoinDesk",
    "tickers": [
     {
@@ -1320,8 +1300,8 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 46970.4,
-     "change_pct": -0.91,
+     "price": 47458.94,
+     "change_pct": 0.12,
      "currency": "USD",
      "as_of": "2026-12-09T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1331,8 +1311,8 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1411.65,
-     "change_pct": -2.11,
+     "price": 1417.27,
+     "change_pct": -1.72,
      "currency": "USD",
      "as_of": "2026-12-09T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1340,42 +1320,12 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 290,
-   "new_count": 8
+   "candidate_count": 280,
+   "new_count": 6
   },
   "media": {
    "briefing": "",
    "items": [
-    {
-     "title": "What's Behind Ukraine's Sudden Battlefield Wins?",
-     "url": "https://www.youtube.com/watch?v=_1JavoDYSX0",
-     "source": "Preston Stewart",
-     "kind": "video",
-     "published": "2026-12-08T22:00:22+00:00",
-     "duration_s": null,
-     "new": true,
-     "key": "ba0068c0147c735b"
-    },
-    {
-     "title": "US F-16 Goes Down Over the Strait of Hormuz",
-     "url": "https://www.youtube.com/watch?v=8zsntK2bCes",
-     "source": "Preston Stewart",
-     "kind": "video",
-     "published": "2026-12-08T18:00:23+00:00",
-     "duration_s": null,
-     "new": true,
-     "key": "884abe980980ee3d"
-    },
-    {
-     "title": "🤯 Cette semaine de LDC...",
-     "url": "https://www.youtube.com/watch?v=OHsEKhtU5ZQ",
-     "source": "Wiloo",
-     "kind": "video",
-     "published": "2026-12-08T12:26:41+00:00",
-     "duration_s": null,
-     "new": false,
-     "key": "51d3d9700c134c2f"
-    },
     {
      "title": "Podcast 07/12/26 : TFC/PSG (0-2) & Aston Villa/PSG",
      "url": "https://shows.acast.com/culturepsg/episodes/podcast-081226-tfcpsg-0-2-aston-villapsg",
@@ -1385,16 +1335,6 @@
      "duration_s": 6688,
      "new": false,
      "key": "3e39e82cc8e82fb3"
-    },
-    {
-     "title": "Russia Just Lost the Most Territory Since 2022",
-     "url": "https://www.youtube.com/watch?v=tbdl_NT7PSQ",
-     "source": "Preston Stewart",
-     "kind": "video",
-     "published": "2026-12-07T18:00:31+00:00",
-     "duration_s": null,
-     "new": false,
-     "key": "3289ad901388ba7e"
     },
     {
      "title": "Banks, Planes And Even The NSA: AI Is Breaking The Internet Without Attacking It | VisualPolitik EN",
@@ -1419,10 +1359,10 @@
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-12-09T03:23:58.378243+00:00",
-   "candidate_count": 7,
-   "new_count": 2
+   "source_checked_at": "2026-12-09T06:01:24.732002+00:00",
+   "candidate_count": 3,
+   "new_count": 0
   }
  },
- "scheduled_slot": "2026-12-08T18:00:00Z"
+ "scheduled_slot": "2026-12-09T06:00:00.000Z"
 }
