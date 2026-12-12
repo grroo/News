@@ -1,0 +1,1426 @@
+{
+ "schema_version": 2,
+ "edition_id": "ed-20261212T120126540246Z",
+ "generated_at": "2026-12-12T12:01:26.540246+00:00",
+ "generated_local": "Sat 12 Dec 2026, 13:01",
+ "source_checked_at": "2026-12-12T12:01:26.540246+00:00",
+ "timezone": "Europe/Rome",
+ "schedule": {
+  "timezone": "Europe/Rome",
+  "hours": [
+   7,
+   13,
+   19
+  ],
+  "minute": 0,
+  "grace_minutes": 45
+ },
+ "trigger": "scheduled",
+ "request_ids": [
+  "run-2026-12-12T12:01:26.540246+00:00"
+ ],
+ "quality": {
+  "overall": "degraded"
+ },
+ "refresh": {
+  "outcome": "generated",
+  "completed_at": "2026-12-12T12:01:26.540246+00:00"
+ },
+ "mode": "llm",
+ "model": "gpt-6-luna",
+ "feed_health": [
+  {
+   "name": "BBC World",
+   "section": "news",
+   "status": "ok",
+   "item_count": 31,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 31,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
+  },
+  {
+   "name": "The Guardian World",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/plain; charset=utf-8",
+    "body_prefix": "Forbidden"
+   }
+  },
+  {
+   "name": "Le Monde",
+   "section": "news",
+   "status": "ok",
+   "item_count": 16,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 16,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "ANSA Top News",
+   "section": "news",
+   "status": "ok",
+   "item_count": 10,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 10,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere della Sera",
+   "section": "news",
+   "status": "ok",
+   "item_count": 69,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 69,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere Esteri",
+   "section": "news",
+   "status": "ok",
+   "item_count": 49,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 49,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere Economia",
+   "section": "news",
+   "status": "ok",
+   "item_count": 23,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 23,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: AI",
+   "section": "news",
+   "status": "ok",
+   "item_count": 104,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 104,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: insurance industry",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
+  },
+  {
+   "name": "Topic: Zurich Insurance",
+   "section": "news",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: reinsurance",
+   "section": "news",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: European Central Bank",
+   "section": "news",
+   "status": "ok",
+   "item_count": 102,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 102,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: Milano",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
+  },
+  {
+   "name": "Team: PSG",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 104,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 104,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: équipe de France football",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 104,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 104,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: XV de France rugby",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: Champions League",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 103,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 103,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: Team Vitality Counter-Strike",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "CulturePSG",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 50,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 50,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "L'Équipe",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 50,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 50,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "HLTV",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 10,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 10,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Zurich Insurance",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 17,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 17,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "S&P 500 (iShares Core)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "S&P 500 Equal Weight (Xtrackers)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "MSCI ACWI (SPDR)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Stoxx Europe 600 (Amundi)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "MSCI EM IMI (iShares)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Smart Grid (First Trust)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 1,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 1,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "PPFB",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Bitcoin",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 20,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 20,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Ethereum",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 20,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 20,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 10,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 10,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT Markets",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 25,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 25,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT (via Google News)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Reuters Business (via Google News)",
+   "section": "finance",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
+  },
+  {
+   "name": "Bloomberg (via Google News)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "CNBC Markets",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 30,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 30,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Il Sole 24 Ore Finanza",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 9,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 9,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Les Echos Finance",
+   "section": "finance",
+   "status": "fallback",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "CoinDesk",
+   "section": "finance",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=utf-8",
+    "body_prefix": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam"
+   }
+  },
+  {
+   "name": "Wiloo",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Crypto Currently",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "VisualPolitik EN",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Preston Stewart",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Marques Brownlee",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The Christo Files",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Making Sense with Sam Harris",
+   "section": "media",
+   "status": "ok",
+   "item_count": 524,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 524,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The DeFi Report",
+   "section": "media",
+   "status": "ok",
+   "item_count": 50,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 50,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Lex Fridman Podcast",
+   "section": "media",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "response exceeds 2000000 bytes",
+   "failure": "oversize",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Bankless",
+   "section": "media",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "response exceeds 2000000 bytes",
+   "failure": "oversize",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Podcast de CulturePSG",
+   "section": "media",
+   "status": "ok",
+   "item_count": 550,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 550,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Dwarkesh Podcast",
+   "section": "media",
+   "status": "ok",
+   "item_count": 150,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 150,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The Daily Gwei",
+   "section": "media",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  }
+ ],
+ "usage": {
+  "price_table_version": "2026-09-23",
+  "calls": 3,
+  "attempts": 3,
+  "unknown": false,
+  "unreported_cost": false,
+  "est_cost_usd": 0.002141,
+  "est_month_usd": 0.19,
+  "forecast_month_usd": 0.19,
+  "forecast_basis": "3 editions/day x 30, labelled forecast",
+  "sections": [
+   {
+    "section": "news",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 5103,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_0389e322cef5cf36016b1d379c7b5487d29a7055929239547d"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3236,
+    "output_tokens": 565,
+    "reasoning_tokens": 185
+   },
+   {
+    "section": "sport",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 3759,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_05d1e73c2ce904ab016b1d37a0fa5487d286e184d30f681972"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3612,
+    "output_tokens": 570,
+    "reasoning_tokens": 221
+   },
+   {
+    "section": "finance",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 4434,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_0b3f85532374df4e016b1d37a4b22887d28d068e39fb8bdb5d"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3174,
+    "output_tokens": 640,
+    "reasoning_tokens": 159
+   }
+  ],
+  "input_tokens": 9,
+  "cached_input_tokens": 0,
+  "cache_write_tokens": 10022,
+  "output_tokens": 1775,
+  "reasoning_tokens": 565,
+  "recorded_month_to_date": {
+   "month_utc": "2026-12",
+   "recorded_runs": 56,
+   "attempts": 168,
+   "known_cost_usd": 0.124779,
+   "unknown_cost_runs": 0,
+   "coverage": "committed runs only; token-priced lower bound, not an invoice"
+  }
+ },
+ "sections": {
+  "news": {
+   "briefing": [
+    {
+     "text": "An explosion at a Serbian explosives factory has left more than 1,000 people injured, including 90 children, according to the health ministry; the latest report does not specify a death toll.",
+     "sources": [
+      {
+       "key": "dccc1890b826bbed",
+       "title": "Oltre mille i feriti, tra cui 90 bambini nell'esplosione della fabbrica serba",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/oltre-mille-i-feriti-tra-cui-90-bambini-nellesplosione-della-fabbrica-serba_beadedd2-7273-447f-bfef-5bfca8dde512.html",
+       "source": "ANSA Top News",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Israeli bombardments in Gaza have killed four people, according to emergency services, in attacks reported amid a fragile sense of optimism after Israel’s new prime minister took office.",
+     "sources": [
+      {
+       "key": "c3e986a5cff9f04f",
+       "title": "Dans la bande de Gaza, des bombardements israéliens font 4 morts, selon les secours",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/dans-la-bande-de-gaza-des-bombardements-israeliens-font-4-morts-selon-les-secours_6821158_3210.html",
+       "source": "Le Monde",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "EU institutions have reached agreement on a digital euro, a significant step toward a European public digital payment option.",
+     "sources": [
+      {
+       "key": "e68bef702bfcb4ac",
+       "title": "'Finally a European way to pay': EU finds agreement on digital euro - The Brussels Times",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEpJYjZTNUV3aGVnWkxDVFl1cjRhY2R5cVZtWUJKdlJhQnJxOU9XcWtvYi1EM0NRLVB3Y2FiZ2dHd3dlaDA2djJhVGlpUm96RmVkeTNZU2hDZmRldmpkUnZHVmVfU19kM0M2Mlc0YzRCR3lBMG41NUpoN01ocnJpNjNFTWJOUnM3Wm5iSGs4UElmY3pwQ1MxSUlYZkhGajhlb0g4RlUtZzNIV242MlRZ?oc=5",
+       "source": "The Brussels Times",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Two new pieces raise questions about AI’s economic and financial foundations: Bloomberg challenges the scale of the projected growth boom, while Fortune reports a data-center project stall exposing a weakness in Nvidia-linked financing.",
+     "sources": [
+      {
+       "key": "feec681ada0e25a0",
+       "title": "Why the AI Growth-Boom Scenario Requires a Leap of Faith - Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObUR1aFRtdGktODdJVVR5NGZOY3lEcHFpTWNycmVqbmJEMTBhdUVXZ1pfN0Jlbm55Y2kzdEJIbC1FOXB6aGRlQWxwSXBENlhqQjZRSHZoMnctODBFV0V3UTBMb2NzNDRwYkVrWHJ6akd2WVBzS2Z2TUl0RzJuWFpBSkpWODdGVlYxNnpMZWJpSC1wTWFubTZla0tPdnJnNXBtOV82XzBLdEtKNUotWHhlbDBhZEtLZTQ?oc=5",
+       "source": "Bloomberg",
+       "via": "Google News"
+      },
+      {
+       "key": "2a587b772aef99e3",
+       "title": "Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire - Fortune",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYzMtb1ppV1BEUE9CZm5QOENjR2VOUW5zcjBFUGhVbEFLU2tWNFhJM2dPX2g1MElna18zRzhkcHd0MG80Y0ZzcDFBdzU5QWhaMWwwVFpZTjg2a0pkNk9PVFMtTE1rMllYamZZcllfRnNPMW8yVDFsaFlRSHhobEtvUGlEeXlqSWliYW9Pdk5ESXhUbmc?oc=5",
+       "source": "Fortune",
+       "via": "Google News"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/oltre-mille-i-feriti-tra-cui-90-bambini-nellesplosione-della-fabbrica-serba_beadedd2-7273-447f-bfef-5bfca8dde512.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-12T11:42:23+00:00",
+     "new": true,
+     "key": "dccc1890b826bbed",
+     "title": "Serbian explosives-factory blast injures more than 1,000, including 90 children",
+     "summary": "The health ministry reported more than 1,000 injured, including 90 children, after an explosion at an explosives factory."
+    },
+    {
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/dans-la-bande-de-gaza-des-bombardements-israeliens-font-4-morts-selon-les-secours_6821158_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-12T11:36:10+00:00",
+     "new": true,
+     "key": "c3e986a5cff9f04f",
+     "title": "Israeli bombardments in Gaza kill four, according to emergency services",
+     "summary": "Emergency services reported four deaths in Israeli bombardments in Gaza."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEpJYjZTNUV3aGVnWkxDVFl1cjRhY2R5cVZtWUJKdlJhQnJxOU9XcWtvYi1EM0NRLVB3Y2FiZ2dHd3dlaDA2djJhVGlpUm96RmVkeTNZU2hDZmRldmpkUnZHVmVfU19kM0M2Mlc0YzRCR3lBMG41NUpoN01ocnJpNjNFTWJOUnM3Wm5iSGs4UElmY3pwQ1MxSUlYZkhGajhlb0g4RlUtZzNIV242MlRZ?oc=5",
+     "source": "The Brussels Times",
+     "feed_name": "Topic: European Central Bank",
+     "via": "Google News",
+     "published": "2026-12-12T11:37:30+00:00",
+     "new": true,
+     "key": "e68bef702bfcb4ac",
+     "title": "EU reaches agreement on digital euro",
+     "summary": "The EU has reached agreement on a digital euro."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObUR1aFRtdGktODdJVVR5NGZOY3lEcHFpTWNycmVqbmJEMTBhdUVXZ1pfN0Jlbm55Y2kzdEJIbC1FOXB6aGRlQWxwSXBENlhqQjZRSHZoMnctODBFV0V3UTBMb2NzNDRwYkVrWHJ6akd2WVBzS2Z2TUl0RzJuWFpBSkpWODdGVlYxNnpMZWJpSC1wTWFubTZla0tPdnJnNXBtOV82XzBLdEtKNUotWHhlbDBhZEtLZTQ?oc=5",
+     "source": "Bloomberg",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-12T11:45:01+00:00",
+     "new": true,
+     "key": "feec681ada0e25a0",
+     "title": "Why the AI growth-boom scenario requires a leap of faith",
+     "summary": "Bloomberg questions the assumptions behind an AI-driven growth boom."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYzMtb1ppV1BEUE9CZm5QOENjR2VOUW5zcjBFUGhVbEFLU2tWNFhJM2dPX2g1MElna18zRzhkcHd0MG80Y0ZzcDFBdzU5QWhaMWwwVFpZTjg2a0pkNk9PVFMtTE1rMllYamZZcllfRnNPMW8yVDFsaFlRSHhobEtvUGlEeXlqSWliYW9Pdk5ESXhUbmc?oc=5",
+     "source": "Fortune",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-12T10:00:00+00:00",
+     "new": true,
+     "key": "2a587b772aef99e3",
+     "title": "Data-center stall exposes a weak link in Nvidia’s AI financing",
+     "summary": "A stalled data-center project involving Nscale and Anthropic highlights a potential weakness in Nvidia-linked AI financing."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2026-12-12T12:01:26.540246+00:00",
+   "input_fingerprint": "sha256:d3ef15a16157d2270f497856d23df44bf1df3074918bed78f38061b04eb3ba25",
+   "last_success_at": "2026-12-12T12:01:26.540246+00:00",
+   "error": "Source check failed: Reuters (via Google News), The Guardian World, Topic: insurance industry, Topic: Milano",
+   "candidate_count": 194,
+   "new_count": 5
+  },
+  "sport": {
+   "briefing": [
+    {
+     "text": "PSG host Paris FC in the Paris derby with Fabián Ruiz back in the squad and a surprise absence; the club is set to reach 200 consecutive sell-outs at the Parc des Princes.",
+     "sources": [
+      {
+       "key": "e6a835b7811ba54b",
+       "title": "Le groupe pour PSG/Paris FC avec un absent surprise et un retour",
+       "url": "https://www.culturepsg.com/news/match/le-groupe-pour-psg-paris-fc-avec-un-absent-surprise-et-un-retour/61867",
+       "source": "CulturePSG",
+       "via": null
+      },
+      {
+       "key": "5347f4ff05c8d58f",
+       "title": "Le PSG chipe un record au Bayern et vise des standards américains",
+       "url": "https://www.culturepsg.com/news/club/le-psg-chipe-un-record-au-bayern-et-vise-des-standards-americains/61865",
+       "source": "CulturePSG",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Hugo Lloris, France’s record international appearance-maker and captain, has retired from professional football.",
+     "sources": [
+      {
+       "key": "a59f401415576a22",
+       "title": "Football : Hugo Lloris, recordman de sélections et de capitanats en équipe de France, prend sa retraite sportive - L'Humanité",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYnM3NWVHbTdEQ3ZVWUgyUVgyYVRrQ1NKQjJUODBHS3M0NVlLUHMtU3RnazdxT2R5TkNpUDFoQVRCUmVjNWNkd3NGaHNCU1JDLTVDWVNEY2t6OUJ0M3k5LWFnRW0yV0djWkdfajU4cnNfTnEtejdFLUgxMHJoZHJKbHI4N0RSV01MdEp4T2dXc1ltRFZlQ3JiTDRjV24xU1V4QTlwSXFzRjg5amRzYXU0MU1icDVyQzhPcG5PTWlJcGFocWJvY09PZ3Q5cXlmTkxJaDI0eGg0M1E0Wng0QXZ1S0NRUlBxUQ?oc=5",
+       "source": "L'Humanité",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "NAVI beat G2 to reach the Singapore Major final, moving within one win of a third Major title for the organisation.",
+     "sources": [
+      {
+       "key": "3234de30baf09d26",
+       "title": "NAVI beat G2 to reach Singapore Major final",
+       "url": "https://www.hltv.org/news/46235/navi-beat-g2-to-reach-singapore-major-final",
+       "source": "HLTV",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "The French Rugby Federation has returned to profitability after a decade of deficits.",
+     "sources": [
+      {
+       "key": "614d04bf7e49dd6b",
+       "title": "La Fédération française de rugby de retour dans le vert après dix ans de déficit - Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZDI2bGViTHRpQW9FVnBSWHpxdVIzOWMyY0Q1aHRpZS1PNWlwLUI5blhwOTk2TU51QXh2VmRvU1FheTU0ZjBWN3RFbzZmRmthbTl1SHpwNmxGa1BRQ2dkTXdBelpwNEZMNXF4Q2VJWmdZdVVtMXBTbEcyNkh4QkRNWGZmRVRyZVdvM2tHMFFtOVVPMHYzTjFuTThCN3FGNk5TcnhDREd6YnZjaHB1emdNTWl4OHJfbFNvSmROa2NtX1lIWXVla01RVFNvVWZiTTN5cktBS2VhN1EyeHFXdVJtRDJOUQ?oc=5",
+       "source": "Les Echos",
+       "via": "Google News"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.culturepsg.com/news/match/le-groupe-pour-psg-paris-fc-avec-un-absent-surprise-et-un-retour/61867",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-12T09:34:00+00:00",
+     "new": true,
+     "key": "e6a835b7811ba54b",
+     "title": "PSG squad for Paris FC derby includes Fabián Ruiz return and surprise absence",
+     "summary": "Luis Enrique named a 21-player squad for the derby, with Fabián Ruiz returning and one unexpected absence."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/club/le-psg-chipe-un-record-au-bayern-et-vise-des-standards-americains/61865",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-12T09:04:00+00:00",
+     "new": true,
+     "key": "5347f4ff05c8d58f",
+     "title": "PSG set for 200th consecutive Parc des Princes sell-out",
+     "summary": "The Paris FC match is set to be PSG’s 200th consecutive home game played to a full Parc des Princes."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYnM3NWVHbTdEQ3ZVWUgyUVgyYVRrQ1NKQjJUODBHS3M0NVlLUHMtU3RnazdxT2R5TkNpUDFoQVRCUmVjNWNkd3NGaHNCU1JDLTVDWVNEY2t6OUJ0M3k5LWFnRW0yV0djWkdfajU4cnNfTnEtejdFLUgxMHJoZHJKbHI4N0RSV01MdEp4T2dXc1ltRFZlQ3JiTDRjV24xU1V4QTlwSXFzRjg5amRzYXU0MU1icDVyQzhPcG5PTWlJcGFocWJvY09PZ3Q5cXlmTkxJaDI0eGg0M1E0Wng0QXZ1S0NRUlBxUQ?oc=5",
+     "source": "L'Humanité",
+     "feed_name": "Team: équipe de France football",
+     "via": "Google News",
+     "published": "2026-12-12T11:27:20+00:00",
+     "new": true,
+     "key": "a59f401415576a22",
+     "title": "Hugo Lloris retires from professional football",
+     "summary": "France’s record appearance-maker and captain has announced his retirement from professional football."
+    },
+    {
+     "url": "https://www.hltv.org/news/46235/navi-beat-g2-to-reach-singapore-major-final",
+     "source": "HLTV",
+     "feed_name": "HLTV",
+     "via": null,
+     "published": "2026-12-12T11:14:00+00:00",
+     "new": true,
+     "key": "3234de30baf09d26",
+     "title": "NAVI reach Singapore Major final",
+     "summary": "NAVI beat G2 to move within one win of the organisation’s third Major title."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZDI2bGViTHRpQW9FVnBSWHpxdVIzOWMyY0Q1aHRpZS1PNWlwLUI5blhwOTk2TU51QXh2VmRvU1FheTU0ZjBWN3RFbzZmRmthbTl1SHpwNmxGa1BRQ2dkTXdBelpwNEZMNXF4Q2VJWmdZdVVtMXBTbEcyNkh4QkRNWGZmRVRyZVdvM2tHMFFtOVVPMHYzTjFuTThCN3FGNk5TcnhDREd6YnZjaHB1emdNTWl4OHJfbFNvSmROa2NtX1lIWXVla01RVFNvVWZiTTN5cktBS2VhN1EyeHFXdVJtRDJOUQ?oc=5",
+     "source": "Les Echos",
+     "feed_name": "Team: XV de France rugby",
+     "via": "Google News",
+     "published": "2026-12-12T11:37:26+00:00",
+     "new": true,
+     "key": "614d04bf7e49dd6b",
+     "title": "French Rugby Federation returns to profit",
+     "summary": "The FFR has returned to profitability after ten years of deficits."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "healthy",
+   "source_checked_at": "2026-12-12T12:01:26.540246+00:00",
+   "input_fingerprint": "sha256:4f371b873ba966b4b15a0b3c5c3eb4cafbd584739f934cc0de193d25d0d2953a",
+   "last_success_at": "2026-12-12T12:01:26.540246+00:00",
+   "candidate_count": 324,
+   "new_count": 5
+  },
+  "finance": {
+   "briefing": [
+    {
+     "text": "Markets are under pressure, with Nvidia’s recent rally fading as investors turn more cautious; the available reports do not specify the broader market drivers.",
+     "sources": [
+      {
+       "key": "b5c08fcbb3af804c",
+       "title": "Actions, crédit, matières premières… Cette tempête qui balaye les marchés mondiaux - Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNlNlSS0wVzk5clpBMWRLc0hpTmIzWU81c3Vlbmd5YXo5THpvSEplWEt2UUZFVnNOeUxGWDFiNk9CQk9XZGxQTWp1YzhlT0JNaFpMRlJxRHRydGZjLW5HWGdLaTI2ck1rejI4U0YwT09fSzBpTTV0UGVhMG5PNjg2MFFDUlo3VWVqV1BqUm9QQzJwbmFRWjdKVGtoNGtVZEx3dXU2SVBVd2ZkU2dlYXlua0JaZGpPcUVaMEFrVjRxOE81WTZLUkVkT3VkT1E4UFY5eVhHV1BOVl9SYnBYYURj?oc=5",
+       "source": "Les Echos",
+       "via": "Google News"
+      },
+      {
+       "key": "d87a48078f2e7d42",
+       "title": "Nvidia’s $952 Billion Rally Fades as Markets Turn - Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUk4M3N3YXFrRS01VHBkYUNlUnFHblNKM2lzWS03RHVEcWMxWU1hbm5zTE5GV1NrNXllOEFYdWUwdTdXZjEwSVBrQjZtMmVYaU94RGhuLUNOeXdWYlJleDNld3o0ME1TMk1KMk5CNUJTUXVBa0RjS3pWMm53U1doaXlrSTlWRDYyX0VCaDZDUnZneThGTmdBYnFYbEI4cW5KVXRsbA?oc=5",
+       "source": "Bloomberg",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Italy’s opposition to extending the EU emissions-trading system has helped derail the proposed extension, adding uncertainty to the bloc’s carbon-policy framework.",
+     "sources": [
+      {
+       "key": "8c10f63ff2514299",
+       "title": "Meloni scuppers extension of EU carbon trading system",
+       "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "BlackRock and Pictet expect European equities to lag in an AI-led market revival, a cautious view for the region’s shares.",
+     "sources": [
+      {
+       "key": "5c965c4a12f343de",
+       "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival - Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd04tRXBsZDY1RG01Y1ZkV2N2UVZ0UktBN1NMbjMtU2g0T1JnSTBOUUZvcXFkS2RxcFhPLWRSVHd2MXZWbnlPWlZXUWdsOWdfdEJkRDdCdUxGM011OF9HQ2FyNWxTajNZWjlxLTlleExLSG11c2tPN01wLUVDc0xNYVlXcXlSRzhDM1R2NzFIR3ZOcTJ6QWhzMUgwMzg2N3IzX3ktR0lDcEoxbG5mZWZZ?oc=5",
+       "source": "Bloomberg",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "China has ordered state firms to support the property sector while pushing reforms, signalling continued official intervention in a weak market.",
+     "sources": [
+      {
+       "key": "76e7996f1267daf7",
+       "title": "China Orders State Firms to Back Property, Push Reforms - Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzRTczg4aHVWUDB5SGFJSlZrRVVvUTc5SXpKeXEwQTdLNFlES2dpQWtaZzkxQ293bThKYzBnQzQwX3g5cXo3WEZDcGtqNHhrM1YyaWlmQjNwZGpROTBJNjB0UlZwZHh5YlNObFRnb2c5bk9oeERJbUZPVkRFWmhLNmNrTmFteUVCd3hnVjZZUlg2RnJITDhMbzBuSUtseDFmUW1vOS1fU3c?oc=5",
+       "source": "Bloomberg",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Vistry faces resistance from shareholders over its proposed £500mn cash call, a financing risk for the UK housebuilder.",
+     "sources": [
+      {
+       "key": "5ae358fd99d6e66c",
+       "title": "Vistry shareholders balk at housebuilder’s £500mn cash call",
+       "url": "https://www.ft.com/content/edff627c-f6c5-44bb-9bd1-9abda7748310?syn-25a6b1a6=1",
+       "source": "FT Markets",
+       "via": null
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNlNlSS0wVzk5clpBMWRLc0hpTmIzWU81c3Vlbmd5YXo5THpvSEplWEt2UUZFVnNOeUxGWDFiNk9CQk9XZGxQTWp1YzhlT0JNaFpMRlJxRHRydGZjLW5HWGdLaTI2ck1rejI4U0YwT09fSzBpTTV0UGVhMG5PNjg2MFFDUlo3VWVqV1BqUm9QQzJwbmFRWjdKVGtoNGtVZEx3dXU2SVBVd2ZkU2dlYXlua0JaZGpPcUVaMEFrVjRxOE81WTZLUkVkT3VkT1E4UFY5eVhHV1BOVl9SYnBYYURj?oc=5",
+     "source": "Les Echos",
+     "feed_name": "Les Echos Finance",
+     "via": "Google News",
+     "published": "2026-12-12T11:30:10+00:00",
+     "new": true,
+     "key": "b5c08fcbb3af804c",
+     "title": "Global markets hit by a broad sell-off",
+     "summary": "Les Echos describes a storm sweeping global shares, credit and commodities."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUk4M3N3YXFrRS01VHBkYUNlUnFHblNKM2lzWS03RHVEcWMxWU1hbm5zTE5GV1NrNXllOEFYdWUwdTdXZjEwSVBrQjZtMmVYaU94RGhuLUNOeXdWYlJleDNld3o0ME1TMk1KMk5CNUJTUXVBa0RjS3pWMm53U1doaXlrSTlWRDYyX0VCaDZDUnZneThGTmdBYnFYbEI4cW5KVXRsbA?oc=5",
+     "source": "Bloomberg",
+     "feed_name": "Bloomberg (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-12T10:23:05+00:00",
+     "new": true,
+     "key": "d87a48078f2e7d42",
+     "title": "Nvidia’s rally fades as markets turn",
+     "summary": "Nvidia’s $952bn rally has faded as markets turn."
+    },
+    {
+     "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-12T11:14:31+00:00",
+     "new": true,
+     "key": "8c10f63ff2514299",
+     "title": "Meloni scuppers extension of EU carbon trading system",
+     "summary": "Italy’s prime minister is among opponents of extending the EU cap-and-trade system."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd04tRXBsZDY1RG01Y1ZkV2N2UVZ0UktBN1NMbjMtU2g0T1JnSTBOUUZvcXFkS2RxcFhPLWRSVHd2MXZWbnlPWlZXUWdsOWdfdEJkRDdCdUxGM011OF9HQ2FyNWxTajNZWjlxLTlleExLSG11c2tPN01wLUVDc0xNYVlXcXlSRzhDM1R2NzFIR3ZOcTJ6QWhzMUgwMzg2N3IzX3ktR0lDcEoxbG5mZWZZ?oc=5",
+     "source": "Bloomberg",
+     "feed_name": "Bloomberg (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-12T09:00:00+00:00",
+     "new": true,
+     "key": "5c965c4a12f343de",
+     "title": "BlackRock and Pictet see European stocks trailing in AI revival",
+     "summary": "BlackRock and Pictet expect European equities to trail in an AI-led revival."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzRTczg4aHVWUDB5SGFJSlZrRVVvUTc5SXpKeXEwQTdLNFlES2dpQWtaZzkxQ293bThKYzBnQzQwX3g5cXo3WEZDcGtqNHhrM1YyaWlmQjNwZGpROTBJNjB0UlZwZHh5YlNObFRnb2c5bk9oeERJbUZPVkRFWmhLNmNrTmFteUVCd3hnVjZZUlg2RnJITDhMbzBuSUtseDFmUW1vOS1fU3c?oc=5",
+     "source": "Bloomberg",
+     "feed_name": "Bloomberg (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-12T03:33:00+00:00",
+     "new": true,
+     "key": "76e7996f1267daf7",
+     "title": "China orders state firms to back property and push reforms",
+     "summary": "China has ordered state firms to support the property sector and advance reforms."
+    },
+    {
+     "url": "https://www.ft.com/content/edff627c-f6c5-44bb-9bd1-9abda7748310?syn-25a6b1a6=1",
+     "source": "FT Markets",
+     "feed_name": "FT Markets",
+     "via": null,
+     "published": "2026-12-12T05:00:37+00:00",
+     "new": true,
+     "key": "5ae358fd99d6e66c",
+     "title": "Vistry shareholders balk at £500mn cash call",
+     "summary": "Some investors say they will not support the housebuilder’s fundraising."
+    },
+    {
+     "url": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35",
+     "source": "FT Markets",
+     "feed_name": "FT Markets",
+     "via": null,
+     "published": "2026-12-12T05:00:37+00:00",
+     "new": true,
+     "key": "62d34b390235bd1d",
+     "title": "MPs’ pension fund pulls BlackRock equity investments",
+     "summary": "A mandate representing more than 18% of the £895.9mn fund was transferred to Legal & General in June."
+    },
+    {
+     "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-12T11:00:08+00:00",
+     "new": true,
+     "key": "afaa9ab3d5eaa2a9",
+     "title": "US consumers stockpile goods and cancel flights after tech outages",
+     "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2026-12-12T12:01:26.540246+00:00",
+   "input_fingerprint": "sha256:555cc2be819a4613a763855226ea1335e095bd9481f14e01cf17857f0508c273",
+   "last_success_at": "2026-12-12T12:01:26.540246+00:00",
+   "error": "Source check failed: Reuters Business (via Google News), CoinDesk",
+   "tickers": [
+    {
+     "symbol": "ZURN.SW",
+     "label": "Zurich Insurance",
+     "price": 652.4,
+     "change_pct": -1.63,
+     "currency": "CHF",
+     "as_of": "2026-12-10T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "SXR8.DE",
+     "label": "S&P 500 (iShares Core)",
+     "price": 713.62,
+     "change_pct": 0.04,
+     "currency": "EUR",
+     "as_of": "2026-12-10T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "XDEW.DE",
+     "label": "S&P 500 Equal Weight (Xtrackers)",
+     "price": 111.04,
+     "change_pct": 0.31,
+     "currency": "EUR",
+     "as_of": "2026-12-10T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "SPYY.DE",
+     "label": "MSCI ACWI (SPDR)",
+     "price": 280.7,
+     "change_pct": -0.18,
+     "currency": "EUR",
+     "as_of": "2026-12-10T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "MEUD.PA",
+     "label": "Stoxx Europe 600 (Amundi)",
+     "price": 318.75,
+     "change_pct": -0.61,
+     "currency": "EUR",
+     "as_of": "2026-12-10T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "AYEM.DE",
+     "label": "MSCI EM IMI (iShares)",
+     "price": 8.47,
+     "change_pct": -0.04,
+     "currency": "EUR",
+     "as_of": "2026-12-10T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "GRID.DE",
+     "label": "Smart Grid (First Trust)",
+     "price": 49.65,
+     "change_pct": -0.35,
+     "currency": "EUR",
+     "as_of": "2026-12-10T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "PPFB.DE",
+     "label": "PPFB",
+     "price": 66.72,
+     "change_pct": -0.58,
+     "currency": "EUR",
+     "as_of": "2026-12-10T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "BTC-USD",
+     "label": "Bitcoin",
+     "price": 47645.2,
+     "change_pct": 1.52,
+     "currency": "USD",
+     "as_of": "2026-12-12T00:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "ETH-USD",
+     "label": "Ethereum",
+     "price": 1463.59,
+     "change_pct": 1.03,
+     "currency": "USD",
+     "as_of": "2026-12-12T00:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    }
+   ],
+   "candidate_count": 171,
+   "new_count": 8
+  },
+  "media": {
+   "briefing": "",
+   "items": [
+    {
+     "title": "Ukrainian General Targeted in Kyiv",
+     "url": "https://www.youtube.com/watch?v=8sS2YBRR0aM",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-11T22:00:24+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "2263d74a8d84437c"
+    },
+    {
+     "title": "How FPV Drone Teams Hunt Russian Soldiers",
+     "url": "https://www.youtube.com/watch?v=9I6Q9VAF1-s",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-11T18:00:30+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "4306b4b4907462d1"
+    },
+    {
+     "title": "#507 — What We Get Wrong About Gun Violence",
+     "url": "https://wakingup.libsyn.com/507-what-we-get-wrong-about-gun-violence",
+     "source": "Making Sense with Sam Harris",
+     "kind": "podcast",
+     "published": "2026-12-11T16:50:00+00:00",
+     "duration_s": 751,
+     "new": false,
+     "key": "87797f6cfb033542"
+    },
+    {
+     "title": "Something Changed in Moscow",
+     "url": "https://www.youtube.com/watch?v=Zd7EZCFWEeA",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-10T23:00:31+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "935e8a5ed39f3434"
+    },
+    {
+     "title": "A Small Terror Group Is Wreaking Havoc in Congo",
+     "url": "https://www.youtube.com/watch?v=Rfkv2ZiOSpE",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-10T18:00:31+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "f7404ef9dcf34672"
+    },
+    {
+     "title": "😲😲😲 La brutalité...",
+     "url": "https://www.youtube.com/watch?v=b-yF9jmcNCo",
+     "source": "Wiloo",
+     "kind": "video",
+     "published": "2026-12-10T13:41:21+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "20df939de75b946d"
+    },
+    {
+     "title": "Podcast 09/12/26 : Aston Villa/PSG (1-1)",
+     "url": "https://shows.acast.com/culturepsg/episodes/podcast-091226-aston-villapsg-1-1",
+     "source": "Podcast de CulturePSG",
+     "kind": "podcast",
+     "published": "2026-12-10T00:07:07+00:00",
+     "duration_s": 6798,
+     "new": false,
+     "key": "11734eda2982eae4"
+    },
+    {
+     "title": "Even Russian Reporters Can't Believe This Map",
+     "url": "https://www.youtube.com/watch?v=trU5pnnmNtA",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-09T22:30:36+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "baeebb15ff0a6798"
+    },
+    {
+     "title": "10Gbps!",
+     "url": "https://www.youtube.com/shorts/E-LHnS-93Do",
+     "source": "Marques Brownlee",
+     "kind": "video",
+     "published": "2026-12-09T19:40:07+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "6839d8f8cf50439e"
+    },
+    {
+     "title": "Bitcoin’s Historic Capitulation...Is the $40K Bottom In?",
+     "url": "https://share.transistor.fm/s/dcab5ba0",
+     "source": "The DeFi Report",
+     "kind": "podcast",
+     "published": "2026-12-09T18:52:55+00:00",
+     "duration_s": 2750,
+     "new": false,
+     "key": "243138a0c97349d3"
+    }
+   ],
+   "reviewed_count": 0,
+   "state": "skipped",
+   "source_checked_at": "2026-12-12T12:01:26.540246+00:00",
+   "candidate_count": 10,
+   "new_count": 0
+  }
+ },
+ "scheduled_slot": "2026-12-12T12:00:00.000Z"
+}
