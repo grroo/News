@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261213T180120327431Z",
- "generated_at": "2026-12-13T18:01:20.327431+00:00",
- "generated_local": "Sun 13 Dec 2026, 19:01",
- "source_checked_at": "2026-12-13T18:01:20.327431+00:00",
+ "edition_id": "ed-20261213T210153893135Z",
+ "generated_at": "2026-12-13T21:01:53.893135+00:00",
+ "generated_local": "Sun 13 Dec 2026, 22:01",
+ "source_checked_at": "2026-12-13T21:01:53.893135+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-12-13T18:01:20.327431+00:00"
+  "run-2026-12-13T21:01:53.893135+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-12-13T18:01:20.327431+00:00"
+  "completed_at": "2026-12-13T21:01:53.893135+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -33,10 +33,10 @@
    "name": "BBC World",
    "section": "news",
    "status": "ok",
-   "item_count": 27,
+   "item_count": 28,
    "reason": null,
    "failure": null,
-   "parsed_count": 27,
+   "parsed_count": 28,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -74,10 +74,10 @@
    "name": "Le Monde",
    "section": "news",
    "status": "ok",
-   "item_count": 15,
+   "item_count": 16,
    "reason": null,
    "failure": null,
-   "parsed_count": 15,
+   "parsed_count": 16,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -134,10 +134,10 @@
    "name": "Topic: AI",
    "section": "news",
    "status": "ok",
-   "item_count": 100,
+   "item_count": 102,
    "reason": null,
    "failure": null,
-   "parsed_count": 100,
+   "parsed_count": 102,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -181,14 +181,19 @@
   {
    "name": "Topic: European Central Bank",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Topic: Milano",
@@ -206,16 +211,28 @@
    "name": "Team: PSG",
    "section": "sport",
    "status": "ok",
-   "item_count": 106,
+   "item_count": 110,
    "reason": null,
    "failure": null,
-   "parsed_count": 106,
+   "parsed_count": 110,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
   },
   {
    "name": "Team: équipe de France football",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 102,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 102,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: XV de France rugby",
    "section": "sport",
    "status": "unavailable",
    "item_count": 0,
@@ -232,25 +249,13 @@
    }
   },
   {
-   "name": "Team: XV de France rugby",
-   "section": "sport",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
-   "dropped_future": 0,
-   "dropped_freshness": 0,
-   "cache": "refreshed"
-  },
-  {
    "name": "Team: Champions League",
    "section": "sport",
    "status": "ok",
-   "item_count": 102,
+   "item_count": 106,
    "reason": null,
    "failure": null,
-   "parsed_count": 102,
+   "parsed_count": 106,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -294,14 +299,19 @@
   {
    "name": "HLTV",
    "section": "sport",
-   "status": "ok",
-   "item_count": 10,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 10,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
+   }
   },
   {
    "name": "Zurich Insurance",
@@ -427,10 +437,10 @@
    "name": "FT",
    "section": "finance",
    "status": "ok",
-   "item_count": 10,
+   "item_count": 9,
    "reason": null,
    "failure": null,
-   "parsed_count": 10,
+   "parsed_count": 9,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -474,19 +484,14 @@
   {
    "name": "Bloomberg (via Google News)",
    "section": "finance",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "CNBC Markets",
@@ -515,14 +520,19 @@
   {
    "name": "Les Echos Finance",
    "section": "finance",
-   "status": "fallback",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/html",
+    "body_prefix": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;services&#46;lesechos&#"
+   }
   },
   {
    "name": "CoinDesk",
@@ -704,7 +714,7 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.002002,
+  "est_cost_usd": 0.001958,
   "est_month_usd": 0.18,
   "forecast_month_usd": 0.18,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
@@ -714,60 +724,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5200,
+    "latency_ms": 3998,
     "unknown": false,
     "provider_request_ids": [
-     "resp_02ae97757f7bde64016b1edd792e2487d1b58fe61752688374"
+     "resp_0d17db11ee8cb54b016b1f07c8b10087d09cf65aeac612b08c"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3424,
-    "output_tokens": 662,
-    "reasoning_tokens": 129
+    "cache_write_tokens": 3342,
+    "output_tokens": 457,
+    "reasoning_tokens": 198
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 3962,
+    "latency_ms": 3388,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0826bdf714ab7bfc016b1edd7dafdc87d19916c24e3cf5ad73"
+     "resp_003580030699e4c5016b1f07cc35bc87d098f7833a52ed8ad7"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3416,
-    "output_tokens": 560,
-    "reasoning_tokens": 237
+    "cache_write_tokens": 3508,
+    "output_tokens": 461,
+    "reasoning_tokens": 222
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 2108,
+    "latency_ms": 4312,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0206954cf86468fc016b1edd819f0887d1b2950931932b7c57"
+     "resp_0aeb01700f4ba626016b1f07d0351887d0a7ccdb61136b005c"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3268,
-    "output_tokens": 255,
+    "cache_write_tokens": 3215,
+    "output_tokens": 479,
     "reasoning_tokens": 0
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 10108,
-  "output_tokens": 1477,
-  "reasoning_tokens": 366,
+  "cache_write_tokens": 10065,
+  "output_tokens": 1397,
+  "reasoning_tokens": 420,
   "recorded_month_to_date": {
    "month_utc": "2026-12",
-   "recorded_runs": 61,
-   "attempts": 183,
-   "known_cost_usd": 0.135305,
+   "recorded_runs": 62,
+   "attempts": 186,
+   "known_cost_usd": 0.137263,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -776,208 +786,109 @@
   "news": {
    "briefing": [
     {
-     "text": "Ukraine’s Zelenskiy is urging allies not to look away as Russian attacks intensify, keeping the war and support for Kyiv high on the agenda. (10)",
+     "text": "An explosion at a Serbian explosives factory has killed 14 people; the country has begun three days of national mourning, while the cause remains unconfirmed.",
      "sources": [
       {
-       "key": "a3940bf2912ffc84",
-       "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "World leaders are gathering in Miami for the G20; Reuters previews the summit’s expected agenda, while Xi Jinping has arrived to attend. (27, 31)",
-     "sources": [
-      {
-       "key": "6d516956305ba336",
-       "title": "What to expect from this week's G20 summit - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
+       "key": "95b4ce6c5a021671",
+       "title": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+       "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+       "source": "Le Monde",
+       "via": null
       },
       {
-       "key": "ae305a816667d4bd",
-       "title": "Xi arrivato a Miami per il G20",
-       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/xi-arrivato-a-miami-per-il-g20_98df8645-9d2c-4acd-946f-c5f77c19fe13.html",
-       "source": "ANSA Top News",
+       "key": "f08121e1250ec342",
+       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
        "via": null
       }
      ]
     },
     {
-     "text": "The EU says it is ready to reset ties with Israel after Ursula von der Leyen congratulated the country’s new leader, Isaac Eisenkot. (13)",
+     "text": "A Syrian security-force member was killed in an operation against Islamic State in Aleppo, according to state news agency SANA.",
      "sources": [
       {
-       "key": "7354486aa11b5d1c",
-       "title": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbGNmVHpHcGlVU3JINGFZN1BueXdjZDNFUmZERTZFMXhBWFFqeWhqUnBubGNGMUNxUGwyOTZEZTlSSmUwUVJiZ19ZOFg5ZkxCZ183U0xsZFd4ZGdPVWN0OGxyaUxIZ2R1V0FXbVpWY21jaHJMR3YzNDU0bE9VaFk5WGpWWnB2QUJxRUhzYTFvWmxnNzAtLWVsbzZfZFczQndzcU1NX2h0YVZIbG9wbGhfYmowR3pEakZWUEtSMW9CbW1JVVIyOGxWdm5ycw?oc=5",
+       "key": "4c9e1bec92b0042e",
+       "title": "Syrian security force member killed in operation against Islamic State in Aleppo, SANA news agency reports - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbnVVZjVuVUlxNktrQ21iejRPWVZGbkphbjZYb2xhNmdBSjVYcFk0RzBUdlZic1NmSTBGYmNFcU5PNm54VU5MYlVuam1xM2EwWXc3MG9RRWV2cHBIajIyZHc5VDVNZmFkX0JyLURlaEpFZExTNWV6QzdDOG5mQUswbzU5Z2E2S3k5RHhldzc2Rmg2Q2hVQ1hOVVV3RWM0UTZiaHdhbGYwd01MTC1OM2VVRFY2bHVDRktObzY0akdhSGhoUnM3OWYw?oc=5",
        "source": "Reuters",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Zurich has launched a cyber offering for SMEs on Guidewire Cloud for its Swiss property-and-casualty business. (11)",
+     "text": "Israel’s new foreign minister, Yair Lapid, has struck a notably different tone on Gaza, describing residents’ suffering as a human tragedy.",
      "sources": [
       {
-       "key": "8a64135a3444a517",
-       "title": "Zurich Rolls Out Cyber SME on Guidewire Cloud for Its Swiss P&C Arm - Briefs Finance",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUFnU1dONlk5b2dRUWpWcUVwQnBTdXBQSHp1bHpNNkFnOXVPdk9KX3JVZzRJSm1GNTRLWmRVX0g1NWE0ZGs3N1BtQnVUTnVBeF94WnpMLU5kb2hEaW5LVGtMcGwtZl9tRVlJZnVZbzJ5TW9sVXZfb2QwZzF2XzhJYXAyZnUzZVRIMGQ0cjNrV3I?oc=5",
-       "source": "Briefs Finance",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "A proposed one-millisecond test could determine whether Nvidia AI chips can be exported to China, highlighting the scrutiny around advanced-chip trade. (21)",
-     "sources": [
-      {
-       "key": "e3befb0e52d36dcc",
-       "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China - WSJ",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ?oc=5",
-       "source": "WSJ",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Fed policymaker Neel Kashkari says he sees no signs that the AI industry is in a bubble. (28)",
-     "sources": [
-      {
-       "key": "153d7d4ec6c3ac11",
-       "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble - Yahoo Finance",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY2tKaVV2R1VoUERqVXg4QW1HX2JPbjhhalVoTm1TSHl3eFp4amVjQWxZRTIzdlpEUjc2TUUwLXM5OWYzQzRjbzlidkFoUmc5R3NDdUFjNkhTTWhBc010NHBLRUxUa1p5Zlp6SUE3LUQtVGNXQXB0bmRQek5STVF0dkNXMjdZMG4tUFpTYmFnSDRYRTItQXFRUQ?oc=5",
-       "source": "Yahoo Finance",
-       "via": "Google News"
+       "key": "d66b7821befe027f",
+       "title": "« Les souffrances des habitants de Gaza constituent une tragédie humaine » : le virage diplomatique du gouvernement Eisenkot",
+       "url": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
+       "source": "Le Monde",
+       "via": null
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-13T17:21:53+00:00",
-     "new": true,
-     "key": "a3940bf2912ffc84",
-     "title": "Zelenskiy urges allies not to ignore intensifying Russian attacks",
-     "summary": "Ukraine’s president called on allies to keep focus on intensifying Russian attacks."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-13T16:48:50+00:00",
-     "new": true,
-     "key": "6d516956305ba336",
-     "title": "What to expect from this week’s G20 summit",
-     "summary": "Reuters previews the issues expected to feature at this week’s G20 summit."
-    },
-    {
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/xi-arrivato-a-miami-per-il-g20_98df8645-9d2c-4acd-946f-c5f77c19fe13.html",
-     "source": "ANSA Top News",
-     "feed_name": "ANSA Top News",
+     "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
      "via": null,
-     "published": "2026-12-13T16:41:56+00:00",
+     "published": "2026-12-13T18:36:04+00:00",
      "new": true,
-     "key": "ae305a816667d4bd",
-     "title": "Xi arrives in Miami for the G20",
-     "summary": "China’s president arrived in Miami to attend the 21st G20 leaders’ summit."
+     "key": "95b4ce6c5a021671",
+     "title": "Serbia factory explosion kills 14; country begins national mourning",
+     "summary": "An explosion at a Serbian factory making military and civilian explosives killed 14 people, prompting three days of national mourning."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbGNmVHpHcGlVU3JINGFZN1BueXdjZDNFUmZERTZFMXhBWFFqeWhqUnBubGNGMUNxUGwyOTZEZTlSSmUwUVJiZ19ZOFg5ZkxCZ183U0xsZFd4ZGdPVWN0OGxyaUxIZ2R1V0FXbVpWY21jaHJMR3YzNDU0bE9VaFk5WGpWWnB2QUJxRUhzYTFvWmxnNzAtLWVsbzZfZFczQndzcU1NX2h0YVZIbG9wbGhfYmowR3pEakZWUEtSMW9CbW1JVVIyOGxWdm5ycw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbnVVZjVuVUlxNktrQ21iejRPWVZGbkphbjZYb2xhNmdBSjVYcFk0RzBUdlZic1NmSTBGYmNFcU5PNm54VU5MYlVuam1xM2EwWXc3MG9RRWV2cHBIajIyZHc5VDVNZmFkX0JyLURlaEpFZExTNWV6QzdDOG5mQUswbzU5Z2E2S3k5RHhldzc2Rmg2Q2hVQ1hOVVV3RWM0UTZiaHdhbGYwd01MTC1OM2VVRFY2bHVDRktObzY0akdhSGhoUnM3OWYw?oc=5",
      "source": "Reuters",
      "feed_name": "Reuters (via Google News)",
      "via": "Google News",
-     "published": "2026-12-13T17:09:24+00:00",
+     "published": "2026-12-13T20:29:26+00:00",
      "new": true,
-     "key": "7354486aa11b5d1c",
-     "title": "EU’s von der Leyen signals readiness to reset ties with Israel",
-     "summary": "Ursula von der Leyen congratulated Israel’s Isaac Eisenkot and said Europe was ready to reset relations."
+     "key": "4c9e1bec92b0042e",
+     "title": "Syrian security-force member killed in operation against Islamic State",
+     "summary": "A Syrian security-force member was killed during an operation against Islamic State in Aleppo, SANA reported."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUFnU1dONlk5b2dRUWpWcUVwQnBTdXBQSHp1bHpNNkFnOXVPdk9KX3JVZzRJSm1GNTRLWmRVX0g1NWE0ZGs3N1BtQnVUTnVBeF94WnpMLU5kb2hEaW5LVGtMcGwtZl9tRVlJZnVZbzJ5TW9sVXZfb2QwZzF2XzhJYXAyZnUzZVRIMGQ0cjNrV3I?oc=5",
-     "source": "Briefs Finance",
-     "feed_name": "Topic: Zurich Insurance",
-     "via": "Google News",
-     "published": "2026-12-13T17:15:00+00:00",
+     "url": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
+     "source": "Le Monde",
+     "feed_name": "Le Monde",
+     "via": null,
+     "published": "2026-12-13T19:32:00+00:00",
      "new": true,
-     "key": "8a64135a3444a517",
-     "title": "Zurich launches cyber SME offering on Guidewire Cloud",
-     "summary": "Zurich rolled out a cyber product for small and medium-sized businesses on Guidewire Cloud in Switzerland."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ?oc=5",
-     "source": "WSJ",
-     "feed_name": "Topic: AI",
-     "via": "Google News",
-     "published": "2026-12-13T17:00:00+00:00",
-     "new": true,
-     "key": "e3befb0e52d36dcc",
-     "title": "The test designed to keep Nvidia AI chips out of China",
-     "summary": "A proposed one-millisecond test could help determine whether Nvidia AI chips can be exported to China."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY2tKaVV2R1VoUERqVXg4QW1HX2JPbjhhalVoTm1TSHl3eFp4amVjQWxZRTIzdlpEUjc2TUUwLXM5OWYzQzRjbzlidkFoUmc5R3NDdUFjNkhTTWhBc010NHBLRUxUa1p5Zlp6SUE3LUQtVGNXQXB0bmRQek5STVF0dkNXMjdZMG4tUFpTYmFnSDRYRTItQXFRUQ?oc=5",
-     "source": "Yahoo Finance",
-     "feed_name": "Topic: AI",
-     "via": "Google News",
-     "published": "2026-12-13T16:46:20+00:00",
-     "new": true,
-     "key": "153d7d4ec6c3ac11",
-     "title": "Kashkari sees no signs of an AI-industry bubble",
-     "summary": "Fed policymaker Neel Kashkari said he is not seeing signs that the AI industry is a bubble."
+     "key": "d66b7821befe027f",
+     "title": "Israel’s new foreign minister shifts tone on Gaza",
+     "summary": "Yair Lapid described the suffering of Gaza residents as a human tragedy in his first speech as foreign minister."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-13T18:01:20.327431+00:00",
-   "input_fingerprint": "sha256:9594de1808c4115b54ab6824b618194d4fd580d8f217a435836e2735e90a7951",
-   "last_success_at": "2026-12-13T18:01:20.327431+00:00",
-   "error": "Source check failed: The Guardian World",
-   "candidate_count": 286,
-   "new_count": 7
+   "source_checked_at": "2026-12-13T21:01:53.893135+00:00",
+   "input_fingerprint": "sha256:43ea843de0d43491150e25ae0a5f05d92a4c193785b74a98494df69bdbba9572",
+   "last_success_at": "2026-12-13T21:01:53.893135+00:00",
+   "error": "Source check failed: The Guardian World, Topic: European Central Bank",
+   "candidate_count": 270,
+   "new_count": 3
   },
   "sport": {
    "briefing": [
     {
-     "text": "PSG beat Paris FC 2-0 in the Ligue 1 derby, with Vitinha and Quentin Ndjantou scoring.",
+     "text": "PSG beat Paris FC 2–0 in their final home match of the calendar year, in a dominant Ligue 1 performance.",
      "sources": [
       {
-       "key": "02913343c07806d6",
-       "title": "PSG/Paris FC (2-0), le résumé et les buts en video",
-       "url": "https://www.culturepsg.com/news/mercato/psg-paris-fc-2-0-le-resume-et-les-buts-en-video/61878",
+       "key": "1046545e1c7b7794",
+       "title": "PSG/Paris FC (2-0), Paris est évidemment rouge et bleu",
+       "url": "https://www.culturepsg.com/news/match/psg-paris-fc-live-resume-buts-video-ligue-1-2026-2027-14e-journee/61874",
        "source": "CulturePSG",
        "via": null
       }
      ]
     },
     {
-     "text": "The team now heads to Doha for the Intercontinental Cup final; the announced squad includes several surprises.",
-     "sources": [
-      {
-       "key": "9a5eb7c3acf0ec38",
-       "title": "Une finale mais pas que pour le PSG à Doha",
-       "url": "https://www.culturepsg.com/news/club/une-finale-mais-pas-que-pour-le-psg-a-doha/61888",
-       "source": "CulturePSG",
-       "via": null
-      },
-      {
-       "key": "4d96794c7b610709",
-       "title": "Plusieurs surprises dans la liste du PSG pour la Coupe Intercontinentale",
-       "url": "https://www.culturepsg.com/news/match/plusieurs-surprises-dans-la-liste-du-psg-pour-la-coupe-intercontinentale/61889",
-       "source": "CulturePSG",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "Thiago Silva received a farewell tribute at the Parc des Princes before the derby.",
+     "text": "Thiago Silva received a Parc des Princes farewell before kickoff, six years after leaving the club.",
      "sources": [
       {
        "key": "a7021c6c355979c8",
@@ -989,51 +900,40 @@
      ]
     },
     {
-     "text": "Ndjantou’s display has strengthened PSG’s belief in the young forward’s potential, according to Le Parisien.",
+     "text": "Lucas Beraldo’s absence from the squad for the derby was unexpected; the other listed absences had been anticipated.",
      "sources": [
       {
-       "key": "90e134a56f83f4b8",
-       "title": "« On tient un joueur de très haut niveau » : pourquoi le PSG croit fort en Quentin Ndjantou - Le Parisien",
-       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeTlPbGNsSWZlb0ZBNnQzX2hFX2NYdDR4d2VZS0hIMFZFV3ptNjRfTHRPc0VYUWl0UXpGX3lsVjdXSFRmNVVJR2dZMnRrbmdlYlJhendOczh3blZ2aG9iakFfbmxpVTYwMGlhRVBUN1FvNTF4QThPMmE3RzNnTkNpbjRqSjdVX0dmVzdiWVR4U1RRUlVtNW5xallnM0JkcWlPMURBU1JXXzltazE1Nm9yNHFEaHRkc0hJZUlWUGdTay10a2g4dTFrV2xEUW9Na3NsLUNqQXFvcTRkTlc5NzgtRGwwb3FSLURBTV9VbW42b0VNSkowLTVDY25UUkhjQnRrVWZv?oc=5",
-       "source": "Le Parisien",
-       "via": "Google News"
+       "key": "e74ae38f1b815e76",
+       "title": "Pourquoi Beraldo n'est pas convoqué pour PSG/Paris FC",
+       "url": "https://www.culturepsg.com/news/match/pourquoi-beraldo-n-est-pas-convoque-pour-psg-paris-fc/61868",
+       "source": "CulturePSG",
+       "via": null
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.culturepsg.com/news/club/une-finale-mais-pas-que-pour-le-psg-a-doha/61888",
+     "url": "https://www.culturepsg.com/news/match/psg-paris-fc-live-resume-buts-video-ligue-1-2026-2027-14e-journee/61874",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-13T14:40:00+00:00",
+     "published": "2026-12-12T18:13:00+00:00",
      "new": true,
-     "key": "9a5eb7c3acf0ec38",
-     "title": "PSG head to Doha for the Intercontinental Cup final",
-     "summary": "After beating Paris FC, PSG travel to Doha for the Intercontinental Cup final."
+     "key": "1046545e1c7b7794",
+     "title": "PSG 2–0 Paris FC: Paris stays red and blue",
+     "summary": "PSG dominated Paris FC to win 2–0 in their Ligue 1 derby at the Parc des Princes."
     },
     {
-     "url": "https://www.culturepsg.com/news/match/plusieurs-surprises-dans-la-liste-du-psg-pour-la-coupe-intercontinentale/61889",
+     "url": "https://www.culturepsg.com/news/match/pourquoi-beraldo-n-est-pas-convoque-pour-psg-paris-fc/61868",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-13T14:38:00+00:00",
+     "published": "2026-12-12T09:39:00+00:00",
      "new": true,
-     "key": "4d96794c7b610709",
-     "title": "Surprises in PSG’s Intercontinental Cup squad",
-     "summary": "The squad announced for PSG’s final against Mamelodi Sundowns includes several surprises."
-    },
-    {
-     "url": "https://www.culturepsg.com/news/mercato/psg-paris-fc-2-0-le-resume-et-les-buts-en-video/61878",
-     "source": "CulturePSG",
-     "feed_name": "CulturePSG",
-     "via": null,
-     "published": "2026-12-12T18:16:00+00:00",
-     "new": true,
-     "key": "02913343c07806d6",
-     "title": "PSG beat Paris FC 2-0",
-     "summary": "Vitinha and Ndjantou scored as PSG comfortably defeated Paris FC in Ligue 1."
+     "key": "e74ae38f1b815e76",
+     "title": "Why Beraldo missed PSG’s squad against Paris FC",
+     "summary": "Beraldo’s absence from PSG’s squad surprised observers, while other absences had been expected."
     },
     {
      "url": "https://www.culturepsg.com/news/anciens/je-vous-aime-thiago-silva-a-fait-ses-adieux-au-parc-avant-psg-paris-fc/61875",
@@ -1041,112 +941,169 @@
      "feed_name": "CulturePSG",
      "via": null,
      "published": "2026-12-13T15:29:00+00:00",
-     "new": true,
+     "new": false,
      "key": "a7021c6c355979c8",
-     "title": "Thiago Silva receives Parc des Princes farewell",
-     "summary": "Thiago Silva was honoured at the Parc des Princes shortly before the PSG–Paris FC derby."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeTlPbGNsSWZlb0ZBNnQzX2hFX2NYdDR4d2VZS0hIMFZFV3ptNjRfTHRPc0VYUWl0UXpGX3lsVjdXSFRmNVVJR2dZMnRrbmdlYlJhendOczh3blZ2aG9iakFfbmxpVTYwMGlhRVBUN1FvNTF4QThPMmE3RzNnTkNpbjRqSjdVX0dmVzdiWVR4U1RRUlVtNW5xallnM0JkcWlPMURBU1JXXzltazE1Nm9yNHFEaHRkc0hJZUlWUGdTay10a2g4dTFrV2xEUW9Na3NsLUNqQXFvcTRkTlc5NzgtRGwwb3FSLURBTV9VbW42b0VNSkowLTVDY25UUkhjQnRrVWZv?oc=5",
-     "source": "Le Parisien",
-     "feed_name": "Team: PSG",
-     "via": "Google News",
-     "published": "2026-12-13T16:57:18+00:00",
-     "new": true,
-     "key": "90e134a56f83f4b8",
-     "title": "Why PSG believe in Quentin Ndjantou",
-     "summary": "Le Parisien reports that PSG regard the young forward as a player of very high level."
+     "title": "Thiago Silva bids farewell to the Parc des Princes",
+     "summary": "Thiago Silva was honoured at the Parc des Princes before PSG’s derby against Paris FC."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-13T18:01:20.327431+00:00",
-   "input_fingerprint": "sha256:c8edecb6b7291100c8aa3b2e51835de80cf56208dbf1a401ab9063426285677c",
-   "last_success_at": "2026-12-13T18:01:20.327431+00:00",
-   "error": "Source check failed: Team: équipe de France football",
-   "candidate_count": 273,
-   "new_count": 5
+   "source_checked_at": "2026-12-13T21:01:53.893135+00:00",
+   "input_fingerprint": "sha256:68356ace1fb7a47e40903b176ba264a4f169a54aae292c4dda31cf7d9b5603fa",
+   "last_success_at": "2026-12-13T21:01:53.893135+00:00",
+   "error": "Source check failed: Team: XV de France rugby, HLTV",
+   "candidate_count": 242,
+   "new_count": 2
   },
   "finance": {
    "briefing": [
     {
-     "text": "Exxon plans a $45bn LNG expansion spanning Mozambique and Papua New Guinea, aiming to diversify production away from the Middle East; this is a major energy-capex commitment.",
+     "text": "Catastrophe-bond investor Fermat reportedly gained 10% despite market turmoil, a notable signal for the insurance-linked securities market.",
      "sources": [
       {
-       "key": "39a7518d2f620b12",
-       "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
-       "url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
-       "source": "FT Markets",
-       "via": null
+       "key": "0dd500b1732c9ffa",
+       "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil - Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnh3RWZDNVRVVXBGRTdFYm9ndTBVemNrRlFDd19OLTl5ZkU2QjBLOUtvQVJ5c3M2OFZtYTBwazlXamtBekRGTHVBd0VaYW15eUFJVGlIaVN5ejBkcXVnMjQ3YVJFenc2SnBqUW1aRGRoT0M1V0x1Vk9xWVlTOGxFOWl2Zk1fOUt4WnZfNld3ZmI2d1FTOHExR1VwWFBhdW1YdFQ1MEY5TkViMC12QU9QcDZQQ2Jhdw?oc=5",
+       "source": "Bloomberg.com",
+       "via": "Google News"
       }
      ]
     },
     {
-     "text": "US-China AI discussions are stalled ahead of a Xi-Trump meeting, with chip-access rules and the Nvidia controversy complicating talks.",
+     "text": "Italy’s opposition has reached an impasse, strengthening Meloni’s political position and potentially reducing near-term pressure on her government.",
      "sources": [
       {
-       "key": "ad574841e2f69253",
-       "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
-       "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
-       "source": "FT",
-       "via": null
+       "key": "752671d0e2e835f1",
+       "title": "Italy’s leftist opposition hits an impasse in boost for Giorgia Meloni - Financial Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT0FmSFJwVVFiQUlYcmZsVEVLMnNKWnY4Q0pPMWE0Wlg2N0xhelZNTlk1RHpxQVdQdnlOYjFVMi1ZWHBfMnhsNEtEVkY0Y21CRUc3RHBYcWs1ZElRZE9MN3hBVFlzRlZDRHFXVFlNTzNzM0hobEQtenozWEdZZGI2UEdfYUg?oc=5",
+       "source": "Financial Times",
+       "via": "Google News"
       }
      ]
     },
     {
-     "text": "GameStop says it sold its entire Bitcoin treasury—3,858 BTC—for $328.7mn in the third quarter, a notable corporate retreat from crypto holdings.",
+     "text": "Armani may agree by year-end to sell an initial 15% stake, according to sources cited by Reuters.",
      "sources": [
       {
-       "key": "b84ea43c3f8a813b",
-       "title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
-       "url": "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/?.tsrc=rss",
-       "source": "Bitcoin",
-       "via": null
+       "key": "f52fbd5329fcc2ee",
+       "title": "Armani could seal by year-end deal for initial 15% stake sale, sources say - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeWtCTDBFQmxmTXdTTUtCdzdGRC1zQ1BtWW5NLV9GSmRuRGtKTWk5VHRNMS1vU0FIdGZCVGtxSjBtOFpaOXMzSks4MXhLUGx5YktrV0VXUDZobjE2ZGxqSUZ2d0MyTHFKckVfMlpqUU96X2d1cDFUMTczRk9VSmhSeGxLbDI3dU85TmxEMjJfN05fQmlUR0FFN211NDBFeWJYcnpHMlk4elZlRkRxMHpseU02UlFNazFabEJQOWRrWHJRRllQbHl5eQ?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Wall Street strategists see further scope for emerging-market gains, though the candidate provides no detail on their rationale or forecasts.",
+     "sources": [
+      {
+       "key": "f9eacac5d7d0876d",
+       "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say - Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVlfZ0Q0d05BckR5dExrYXYyanN0ZXpOdHVoMktiRVY2bWh4UTJqR24ySmNrbC1vdkdKWk85bFZLb3FfOUNxQ29WczgtbDhZcDRHZ3phZjlGVFlobEN6S1ZWeFhadllvRi1aS1ZrYjhON3ZyN0lfVEFubXp1c1l4em5jNHJqZy1lS2VNV2NCT1EtU05TbjJvMjVObU9TczRfcXktazhEeTJneFNEMThN?oc=5",
+       "source": "Bloomberg",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Fed official Neel Kashkari said he sees no signs that the AI industry is in a bubble, offering a cautiously reassuring view on AI-related market risk.",
+     "sources": [
+      {
+       "key": "ecd1721666a24673",
+       "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG43blFYM0VFNmFRUG5haVliNjJ2LV9BX1ppM0c3M0lnX3R1dFpaSW5uRlYyYmxTaTMtOTdaaUxYRFRXMjZaakN3ZHgyaVA4eGZsb2tlNGVyQ1NwQzZGd0k3Rno0Y0hXc0I0MmNzTmtQNHdDa3RxcHpwcHVaMWZFN0pYdjI3Ni1VZWhaSTUxeTBTUk8wMXd1TklQTzUybUJOY2ZSbUdDY1h1UGNi?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
-     "source": "FT Markets",
-     "feed_name": "FT Markets",
-     "via": null,
-     "published": "2026-12-13T12:00:08+00:00",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnh3RWZDNVRVVXBGRTdFYm9ndTBVemNrRlFDd19OLTl5ZkU2QjBLOUtvQVJ5c3M2OFZtYTBwazlXamtBekRGTHVBd0VaYW15eUFJVGlIaVN5ejBkcXVnMjQ3YVJFenc2SnBqUW1aRGRoT0M1V0x1Vk9xWVlTOGxFOWl2Zk1fOUt4WnZfNld3ZmI2d1FTOHExR1VwWFBhdW1YdFQ1MEY5TkViMC12QU9QcDZQQ2Jhdw?oc=5",
+     "source": "Bloomberg.com",
+     "feed_name": "Bloomberg (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-13T12:15:00+00:00",
      "new": true,
-     "key": "39a7518d2f620b12",
-     "title": "Exxon’s $45bn LNG expansion",
-     "summary": "Exxon plans major LNG investments in Mozambique and Papua New Guinea as it seeks to diversify global production."
+     "key": "0dd500b1732c9ffa",
+     "title": "Fermat Gains 10% as Catastrophe-Bond Bets Defy Market Turmoil",
+     "summary": "Catastrophe-bond investor Fermat gained 10% as market turmoil persisted."
     },
     {
-     "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2026-12-13T14:00:07+00:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT0FmSFJwVVFiQUlYcmZsVEVLMnNKWnY4Q0pPMWE0Wlg2N0xhelZNTlk1RHpxQVdQdnlOYjFVMi1ZWHBfMnhsNEtEVkY0Y21CRUc3RHBYcWs1ZElRZE9MN3hBVFlzRlZDRHFXVFlNTzNzM0hobEQtenozWEdZZGI2UEdfYUg?oc=5",
+     "source": "Financial Times",
+     "feed_name": "FT (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-13T13:39:37+00:00",
      "new": true,
-     "key": "ad574841e2f69253",
-     "title": "US-China AI dialogue stalls ahead of leaders’ meeting",
-     "summary": "Chip-access rules and the Nvidia controversy are complicating US-China AI discussions before the Xi-Trump meeting."
+     "key": "752671d0e2e835f1",
+     "title": "Italy’s Opposition Hits an Impasse, Boosting Meloni",
+     "summary": "The Italian leftist opposition has reached an impasse, a development that benefits Giorgia Meloni."
     },
     {
-     "url": "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/?.tsrc=rss",
-     "source": "Bitcoin",
-     "feed_name": "Bitcoin",
-     "via": null,
-     "published": "2026-12-13T16:44:37+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeWtCTDBFQmxmTXdTTUtCdzdGRC1zQ1BtWW5NLV9GSmRuRGtKTWk5VHRNMS1vU0FIdGZCVGtxSjBtOFpaOXMzSks4MXhLUGx5YktrV0VXUDZobjE2ZGxqSUZ2d0MyTHFKckVfMlpqUU96X2d1cDFUMTczRk9VSmhSeGxLbDI3dU85TmxEMjJfN05fQmlUR0FFN211NDBFeWJYcnpHMlk4elZlRkRxMHpseU02UlFNazFabEJQOWRrWHJRRllQbHl5eQ?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-13T14:06:09+00:00",
      "new": true,
-     "key": "b84ea43c3f8a813b",
-     "title": "GameStop exits Bitcoin holdings",
-     "summary": "GameStop sold its entire 3,858-Bitcoin treasury for $328.7 million during the third quarter."
+     "key": "f52fbd5329fcc2ee",
+     "title": "Armani Could Seal Initial 15% Stake Sale by Year-End",
+     "summary": "Armani could agree by year-end to sell an initial 15% stake, sources told Reuters."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVlfZ0Q0d05BckR5dExrYXYyanN0ZXpOdHVoMktiRVY2bWh4UTJqR24ySmNrbC1vdkdKWk85bFZLb3FfOUNxQ29WczgtbDhZcDRHZ3phZjlGVFlobEN6S1ZWeFhadllvRi1aS1ZrYjhON3ZyN0lfVEFubXp1c1l4em5jNHJqZy1lS2VNV2NCT1EtU05TbjJvMjVObU9TczRfcXktazhEeTJneFNEMThN?oc=5",
+     "source": "Bloomberg",
+     "feed_name": "Bloomberg (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-13T13:00:00+00:00",
+     "new": true,
+     "key": "f9eacac5d7d0876d",
+     "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+     "summary": "Wall Street banks say emerging-market gains may continue."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG43blFYM0VFNmFRUG5haVliNjJ2LV9BX1ppM0c3M0lnX3R1dFpaSW5uRlYyYmxTaTMtOTdaaUxYRFRXMjZaakN3ZHgyaVA4eGZsb2tlNGVyQ1NwQzZGd0k3Rno0Y0hXc0I0MmNzTmtQNHdDa3RxcHpwcHVaMWZFN0pYdjI3Ni1VZWhaSTUxeTBTUk8wMXd1TklQTzUybUJOY2ZSbUdDY1h1UGNi?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-13T16:46:35+00:00",
+     "new": true,
+     "key": "ecd1721666a24673",
+     "title": "Kashkari Sees No Signs of an AI Bubble",
+     "summary": "Fed official Neel Kashkari said he is not seeing signs of a bubble in the AI industry."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJ2VlRkdWVnVWE5MnFzR2dYZ2JMOFFzVk5Qc0hhZE9kWnNiYmRtVHF6MGpsVnVjdHFHSU0xc0s2U3h3NHZZUXA2Tk4wb3FpTEQtUEF4T0pKUWVleTAxb3lnSUhDVWRvdmRpbE1TWkFIaDRnRTljRE1qWWpfbm90NF84SGJuWGMycGN4Y3BrV21hNE1rWGdmOS1oUzd1dUlIdFBnbE9Ia1VMV19EeFF0WEpB?oc=5",
+     "source": "Bloomberg",
+     "feed_name": "Bloomberg (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-13T16:00:00+00:00",
+     "new": true,
+     "key": "a2fe4bd7f5ef10f8",
+     "title": "Wall Street Fears Deeper Washout Is Needed for Stocks Rebound",
+     "summary": "Bloomberg reports that investors fear stocks need a deeper washout before a rebound."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-13T13:07:02+00:00",
+     "new": true,
+     "key": "411c970bd00f7959",
+     "title": "Exxon to Approve Major LNG Plants, FT Reports",
+     "summary": "Reuters says Exxon is set to approve major LNG plants in Mozambique and Papua New Guinea, according to the Financial Times."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-13T18:01:20.327431+00:00",
-   "input_fingerprint": "sha256:55c1184976ffe89487bb0862537bd6b4cec35e05178f36dc93b5b21314fe6e38",
-   "last_success_at": "2026-12-13T18:01:20.327431+00:00",
-   "error": "Source check failed: Bloomberg (via Google News), CoinDesk",
+   "source_checked_at": "2026-12-13T21:01:53.893135+00:00",
+   "input_fingerprint": "sha256:04648bbeeab1609678a7e64848ae10fca19c79c7a3b3f204b2f02ee9e715e130",
+   "last_success_at": "2026-12-13T21:01:53.893135+00:00",
+   "error": "Source check failed: Les Echos Finance, CoinDesk",
    "tickers": [
     {
      "symbol": "ZURN.SW",
@@ -1239,8 +1196,8 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 47899.37,
-     "change_pct": 0.62,
+     "price": 47942.26,
+     "change_pct": 0.71,
      "currency": "USD",
      "as_of": "2026-12-13T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1250,8 +1207,8 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1475.87,
-     "change_pct": 1.25,
+     "price": 1478.42,
+     "change_pct": 1.42,
      "currency": "USD",
      "as_of": "2026-12-13T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1259,12 +1216,22 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 91,
-   "new_count": 3
+   "candidate_count": 99,
+   "new_count": 7
   },
   "media": {
    "briefing": "",
    "items": [
+    {
+     "title": "Russia's Fake Victory Is Falling Apart",
+     "url": "https://www.youtube.com/watch?v=GqPfPE0OO5I",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-13T20:00:18+00:00",
+     "duration_s": null,
+     "new": true,
+     "key": "9cac8dfba64ec450"
+    },
     {
      "title": "😳 C'est d'une violence...",
      "url": "https://www.youtube.com/watch?v=BYMbX73OPSs",
@@ -1272,7 +1239,7 @@
      "kind": "video",
      "published": "2026-12-13T14:10:19+00:00",
      "duration_s": null,
-     "new": true,
+     "new": false,
      "key": "8a5ff6a386292421"
     },
     {
@@ -1282,7 +1249,7 @@
      "kind": "video",
      "published": "2026-12-13T14:00:10+00:00",
      "duration_s": null,
-     "new": true,
+     "new": false,
      "key": "17abd24269ec37f7"
     },
     {
@@ -1328,10 +1295,10 @@
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-12-13T18:01:20.327431+00:00",
-   "candidate_count": 6,
-   "new_count": 2
+   "source_checked_at": "2026-12-13T21:01:53.893135+00:00",
+   "candidate_count": 7,
+   "new_count": 1
   }
  },
- "scheduled_slot": "2026-12-13T18:00:00.000Z"
+ "scheduled_slot": "2026-12-13T18:00:00Z"
 }
