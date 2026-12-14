@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261213T210153893135Z",
- "generated_at": "2026-12-13T21:01:53.893135+00:00",
- "generated_local": "Sun 13 Dec 2026, 22:01",
- "source_checked_at": "2026-12-13T21:01:53.893135+00:00",
+ "edition_id": "ed-20261214T060122290365Z",
+ "generated_at": "2026-12-14T06:01:22.290365+00:00",
+ "generated_local": "Mon 14 Dec 2026, 07:01",
+ "source_checked_at": "2026-12-14T06:01:22.290365+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-12-13T21:01:53.893135+00:00"
+  "run-2026-12-14T06:01:22.290365+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-12-13T21:01:53.893135+00:00"
+  "completed_at": "2026-12-14T06:01:22.290365+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -33,10 +33,10 @@
    "name": "BBC World",
    "section": "news",
    "status": "ok",
-   "item_count": 28,
+   "item_count": 32,
    "reason": null,
    "failure": null,
-   "parsed_count": 28,
+   "parsed_count": 32,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -44,14 +44,19 @@
   {
    "name": "Reuters (via Google News)",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "The Guardian World",
@@ -134,10 +139,10 @@
    "name": "Topic: AI",
    "section": "news",
    "status": "ok",
-   "item_count": 102,
+   "item_count": 107,
    "reason": null,
    "failure": null,
-   "parsed_count": 102,
+   "parsed_count": 107,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -211,10 +216,10 @@
    "name": "Team: PSG",
    "section": "sport",
    "status": "ok",
-   "item_count": 110,
+   "item_count": 106,
    "reason": null,
    "failure": null,
-   "parsed_count": 110,
+   "parsed_count": 106,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -223,10 +228,10 @@
    "name": "Team: équipe de France football",
    "section": "sport",
    "status": "ok",
-   "item_count": 102,
+   "item_count": 100,
    "reason": null,
    "failure": null,
-   "parsed_count": 102,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -234,28 +239,23 @@
   {
    "name": "Team: XV de France rugby",
    "section": "sport",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "Team: Champions League",
    "section": "sport",
    "status": "ok",
-   "item_count": 106,
+   "item_count": 104,
    "reason": null,
    "failure": null,
-   "parsed_count": 106,
+   "parsed_count": 104,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -299,19 +299,14 @@
   {
    "name": "HLTV",
    "section": "sport",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 403",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 10,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 10,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 403,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "Zurich Insurance",
@@ -460,14 +455,19 @@
   {
    "name": "FT (via Google News)",
    "section": "finance",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Reuters Business (via Google News)",
@@ -554,38 +554,38 @@
   {
    "name": "Wiloo",
    "section": "media",
-   "status": "ok",
-   "item_count": 15,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 15,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null
   },
   {
    "name": "Crypto Currently",
    "section": "media",
-   "status": "ok",
-   "item_count": 15,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 15,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null
   },
   {
    "name": "VisualPolitik EN",
    "section": "media",
-   "status": "ok",
-   "item_count": 15,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 15,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "RetryError",
+   "failure": "transport",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null
   },
   {
    "name": "Preston Stewart",
@@ -714,9 +714,9 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.001958,
-  "est_month_usd": 0.18,
-  "forecast_month_usd": 0.18,
+  "est_cost_usd": 0.001935,
+  "est_month_usd": 0.17,
+  "forecast_month_usd": 0.17,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
   "sections": [
    {
@@ -724,60 +724,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 3998,
+    "latency_ms": 5008,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0d17db11ee8cb54b016b1f07c8b10087d09cf65aeac612b08c"
+     "resp_05518f898870b47a016b1f86392f4887d287161d4f5bd13b3d"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3342,
-    "output_tokens": 457,
-    "reasoning_tokens": 198
+    "cache_write_tokens": 3192,
+    "output_tokens": 429,
+    "reasoning_tokens": 0
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 3388,
+    "latency_ms": 2867,
     "unknown": false,
     "provider_request_ids": [
-     "resp_003580030699e4c5016b1f07cc35bc87d098f7833a52ed8ad7"
+     "resp_04393fb43eebf73e016b1f863d7c4087d2a3680a53298c9bd1"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3508,
-    "output_tokens": 461,
-    "reasoning_tokens": 222
+    "cache_write_tokens": 3759,
+    "output_tokens": 408,
+    "reasoning_tokens": 0
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4312,
+    "latency_ms": 3066,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0aeb01700f4ba626016b1f07d0351887d0a7ccdb61136b005c"
+     "resp_0adafa259051dea8016b1f864054f487d28ce17c1d136cf4a4"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3215,
-    "output_tokens": 479,
+    "cache_write_tokens": 3265,
+    "output_tokens": 478,
     "reasoning_tokens": 0
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 10065,
-  "output_tokens": 1397,
-  "reasoning_tokens": 420,
+  "cache_write_tokens": 10216,
+  "output_tokens": 1315,
+  "reasoning_tokens": 0,
   "recorded_month_to_date": {
    "month_utc": "2026-12",
-   "recorded_runs": 62,
-   "attempts": 186,
-   "known_cost_usd": 0.137263,
+   "recorded_runs": 63,
+   "attempts": 189,
+   "known_cost_usd": 0.139198,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -786,233 +786,355 @@
   "news": {
    "briefing": [
     {
-     "text": "An explosion at a Serbian explosives factory has killed 14 people; the country has begun three days of national mourning, while the cause remains unconfirmed.",
+     "text": "Reuters reports growing doubts around Asia’s AI trade as governments intervene, putting a policy and market-risk angle on the chip and infrastructure boom.",
      "sources": [
       {
-       "key": "95b4ce6c5a021671",
-       "title": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
-       "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
-       "source": "Le Monde",
-       "via": null
-      },
-      {
-       "key": "f08121e1250ec342",
-       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-       "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "A Syrian security-force member was killed in an operation against Islamic State in Aleppo, according to state news agency SANA.",
-     "sources": [
-      {
-       "key": "4c9e1bec92b0042e",
-       "title": "Syrian security force member killed in operation against Islamic State in Aleppo, SANA news agency reports - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbnVVZjVuVUlxNktrQ21iejRPWVZGbkphbjZYb2xhNmdBSjVYcFk0RzBUdlZic1NmSTBGYmNFcU5PNm54VU5MYlVuam1xM2EwWXc3MG9RRWV2cHBIajIyZHc5VDVNZmFkX0JyLURlaEpFZExTNWV6QzdDOG5mQUswbzU5Z2E2S3k5RHhldzc2Rmg2Q2hVQ1hOVVV3RWM0UTZiaHdhbGYwd01MTC1OM2VVRFY2bHVDRktObzY0akdhSGhoUnM3OWYw?oc=5",
+       "key": "7178e474c8e1ef53",
+       "title": "Doubt abounds in Asia's once-hot AI trade as governments step in - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
        "source": "Reuters",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Israel’s new foreign minister, Yair Lapid, has struck a notably different tone on Gaza, describing residents’ suffering as a human tragedy.",
+     "text": "Anthropic’s CEO says none of the company’s models is too dangerous to release, while a separate BBC report highlights his admission that developers do not fully understand how models work.",
      "sources": [
       {
-       "key": "d66b7821befe027f",
-       "title": "« Les souffrances des habitants de Gaza constituent une tragédie humaine » : le virage diplomatique du gouvernement Eisenkot",
-       "url": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
+       "key": "3758e20aa9293800",
+       "title": "Anthropic CEO Says None of Its Models Too Dangerous to Release - Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
+       "source": "Bloomberg.com",
+       "via": "Google News"
+      },
+      {
+       "key": "94b70f15b78fc9fd",
+       "title": "Anthropic boss says 'we don't know how' AI models work - BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5",
+       "source": "BBC",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "South Korea plans a free, domestically developed AI service to challenge foreign competitors, another sign of governments pushing for national alternatives in AI.",
+     "sources": [
+      {
+       "key": "b14aff92706f5ece",
+       "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "At the G20 in Miami, European leaders are portrayed as spectators to Trump’s political show, with uncertainty over his next moves after Republicans’ midterm defeat.",
+     "sources": [
+      {
+       "key": "e14faf470f4cb14b",
+       "title": "Au G20 de Miami, les Européens spectateurs du « show » de Donald Trump",
+       "url": "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html",
        "source": "Le Monde",
        "via": null
       }
      ]
+    },
+    {
+     "text": "A 5.8-magnitude earthquake in China has killed 61 people and injured 116, according to ANSA.",
+     "sources": [
+      {
+       "key": "f2e4a677c668a2f7",
+       "title": "Terremoto in Cina, si aggrava il bilancio 61 i morti",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/terremoto-in-cina-si-aggrava-il-bilancio-61-i-morti_0795be92-ca89-4311-b6c8-b870a7ee1185.html",
+       "source": "ANSA Top News",
+       "via": null
+      }
+     ]
     }
    ],
    "items": [
     {
-     "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
-     "via": null,
-     "published": "2026-12-13T18:36:04+00:00",
-     "new": true,
-     "key": "95b4ce6c5a021671",
-     "title": "Serbia factory explosion kills 14; country begins national mourning",
-     "summary": "An explosion at a Serbian factory making military and civilian explosives killed 14 people, prompting three days of national mourning."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbnVVZjVuVUlxNktrQ21iejRPWVZGbkphbjZYb2xhNmdBSjVYcFk0RzBUdlZic1NmSTBGYmNFcU5PNm54VU5MYlVuam1xM2EwWXc3MG9RRWV2cHBIajIyZHc5VDVNZmFkX0JyLURlaEpFZExTNWV6QzdDOG5mQUswbzU5Z2E2S3k5RHhldzc2Rmg2Q2hVQ1hOVVV3RWM0UTZiaHdhbGYwd01MTC1OM2VVRFY2bHVDRktObzY0akdhSGhoUnM3OWYw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
      "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
+     "feed_name": "Topic: AI",
      "via": "Google News",
-     "published": "2026-12-13T20:29:26+00:00",
+     "published": "2026-12-14T05:31:17+00:00",
      "new": true,
-     "key": "4c9e1bec92b0042e",
-     "title": "Syrian security-force member killed in operation against Islamic State",
-     "summary": "A Syrian security-force member was killed during an operation against Islamic State in Aleppo, SANA reported."
+     "key": "7178e474c8e1ef53",
+     "title": "Doubts grow over Asia’s AI trade as governments intervene",
+     "summary": "Reuters reports that government intervention is adding uncertainty to Asia’s once-hot AI trade."
     },
     {
-     "url": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
+     "source": "Bloomberg.com",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-14T04:43:00+00:00",
+     "new": true,
+     "key": "3758e20aa9293800",
+     "title": "Anthropic CEO says none of its models is too dangerous to release",
+     "summary": "Anthropic’s CEO said none of the company’s models is too dangerous to release."
+    },
+    {
+     "url": "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html",
      "source": "Le Monde",
      "feed_name": "Le Monde",
      "via": null,
-     "published": "2026-12-13T19:32:00+00:00",
+     "published": "2026-12-14T04:30:47+00:00",
      "new": true,
-     "key": "d66b7821befe027f",
-     "title": "Israel’s new foreign minister shifts tone on Gaza",
-     "summary": "Yair Lapid described the suffering of Gaza residents as a human tragedy in his first speech as foreign minister."
+     "key": "e14faf470f4cb14b",
+     "title": "Europeans watch Trump’s G20 show from the sidelines",
+     "summary": "Le Monde reports European leaders are unsure what Trump plans after Republicans lost the midterm elections."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
+     "source": "Reuters",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-14T05:10:51+00:00",
+     "new": true,
+     "key": "b14aff92706f5ece",
+     "title": "South Korea plans free homegrown AI service",
+     "summary": "South Korea plans a free domestic AI service to compete with foreign rivals."
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/terremoto-in-cina-si-aggrava-il-bilancio-61-i-morti_0795be92-ca89-4311-b6c8-b870a7ee1185.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-14T05:37:37+00:00",
+     "new": true,
+     "key": "f2e4a677c668a2f7",
+     "title": "China earthquake death toll rises to 61",
+     "summary": "The 5.8-magnitude earthquake has killed 61 people and injured 116."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5",
+     "source": "BBC",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-14T04:45:19+00:00",
+     "new": true,
+     "key": "94b70f15b78fc9fd",
+     "title": "Anthropic boss says developers do not know how AI models work",
+     "summary": "The Anthropic chief said developers do not fully understand how AI models work."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-13T21:01:53.893135+00:00",
-   "input_fingerprint": "sha256:43ea843de0d43491150e25ae0a5f05d92a4c193785b74a98494df69bdbba9572",
-   "last_success_at": "2026-12-13T21:01:53.893135+00:00",
-   "error": "Source check failed: The Guardian World, Topic: European Central Bank",
-   "candidate_count": 270,
-   "new_count": 3
+   "source_checked_at": "2026-12-14T06:01:22.290365+00:00",
+   "input_fingerprint": "sha256:2ee233081ed8e86e852911d064cd88d726f7b2da36b82f715051b70506504f67",
+   "last_success_at": "2026-12-14T06:01:22.290365+00:00",
+   "error": "Source check failed: Reuters (via Google News), The Guardian World, Topic: European Central Bank",
+   "candidate_count": 221,
+   "new_count": 6
   },
   "sport": {
    "briefing": [
     {
-     "text": "PSG beat Paris FC 2–0 in their final home match of the calendar year, in a dominant Ligue 1 performance.",
+     "text": "PSG beat Paris FC 2-0 and remain on course to finish the year as Ligue 1’s autumn champions; the latest round also favored them.",
      "sources": [
       {
-       "key": "1046545e1c7b7794",
-       "title": "PSG/Paris FC (2-0), Paris est évidemment rouge et bleu",
-       "url": "https://www.culturepsg.com/news/match/psg-paris-fc-live-resume-buts-video-ligue-1-2026-2027-14e-journee/61874",
+       "key": "3050df0855913e10",
+       "title": "Ce qui manque encore au PSG pour être champion d'automne",
+       "url": "https://www.culturepsg.com/news/ligue1/ce-qui-manque-encore-au-psg-pour-etre-champion-d-automne/61891",
        "source": "CulturePSG",
        "via": null
       }
      ]
     },
     {
-     "text": "Thiago Silva received a Parc des Princes farewell before kickoff, six years after leaving the club.",
+     "text": "PSG’s win was followed by a trip to Doha for the Intercontinental Cup final, giving the club a chance to add a trophy before year-end.",
      "sources": [
       {
-       "key": "a7021c6c355979c8",
-       "title": "« Je vous aime », Thiago Silva a fait ses adieux au Parc avant PSG/Paris FC",
-       "url": "https://www.culturepsg.com/news/anciens/je-vous-aime-thiago-silva-a-fait-ses-adieux-au-parc-avant-psg-paris-fc/61875",
+       "key": "9a5eb7c3acf0ec38",
+       "title": "Une finale mais pas que pour le PSG à Doha",
+       "url": "https://www.culturepsg.com/news/club/une-finale-mais-pas-que-pour-le-psg-a-doha/61888",
        "source": "CulturePSG",
        "via": null
       }
      ]
     },
     {
-     "text": "Lucas Beraldo’s absence from the squad for the derby was unexpected; the other listed absences had been anticipated.",
+     "text": "Thiago Silva returned to the Parc des Princes for an emotional tribute before the derby against Paris FC.",
      "sources": [
       {
-       "key": "e74ae38f1b815e76",
-       "title": "Pourquoi Beraldo n'est pas convoqué pour PSG/Paris FC",
-       "url": "https://www.culturepsg.com/news/match/pourquoi-beraldo-n-est-pas-convoque-pour-psg-paris-fc/61868",
+       "key": "04d076e0e7b1476d",
+       "title": "Le retour à Paris et l'hommage à Thiago Silva en video",
+       "url": "https://www.culturepsg.com/news/anciens/le-retour-a-paris-et-l-hommage-a-thiago-silva-en-video/61890",
        "source": "CulturePSG",
        "via": null
+      }
+     ]
+    },
+    {
+     "text": "The XV de France coaching staff faces upheaval after William Servat’s departure, with reporting pointing to tensions and questions over the scrum unit.",
+     "sources": [
+      {
+       "key": "580eb806e9c8c6b5",
+       "title": "La mêlée dans le dur, le fantôme de Mendoza, les relations avec Sempéré... Servat, le départ du XV de France et l’onde de choc - Rugbyrama",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQendOSTkwOW9ZdW5iMGdJM2RpNkxMenVTQ1NnVGtOT1EwVEhLd2Z0dTRrbTY0UnFWZFFxeG5Ubk5SdHBxUVd3NTBkbWZoVG5jb0NlMFVLNWU3YnNlZmFpTVN4MkVwazRUd0IyUlUtY2VmNmVvWFRZWlB4MG5pME9LSDAyY214X3F1d1poZW9UMllmUE1NajVCTWttU2NZUWtHNV94R0VQTGNTd0JjSmtDVU8yZmxWbXJobXJqVDMzbFZoUm1HaU1vRE1NaEZiWVJ5eW4xRzJOUTV1STA3WVdVQTBmQ1dsVEVOaEVIT0hBT255ZzhKVDl2UlZ4b0F3emVVSkUzWTdkY0oxWHVkaVc3Yy1DWmJUTkN6?oc=5",
+       "source": "Rugbyrama",
+       "via": "Google News"
+      },
+      {
+       "key": "26ce61f4dbaae0bf",
+       "title": "En deux temps et deux mandats, la mêlée s’est effritée : quel est le bilan de Servat dans ce secteur ? - Rugbyrama",
+       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNWGJHcjJKVTNlV2s2alNHalBLNU1hT1VObDY5d3Q4VDRub2p0NGVaVE8wSV9MZFFfX0xUdVFzRUoyRjBxX3JpSGgwMFk2bkp2b3o3S21YTmdmaWs5a1JrVGhZbE5BNEJnSllJUC10bzBjTmd4Mjc1c0o1S0RvTV9WbTE4enA5bHh2Qk5MU2R4U1prYzI0R2l4YUh5dTl1Ty1oaXZ2ZVRfUVZTNHFTV1RsamNnOHA0Ty1oY3hFNjVtM2c2WXFyaVNqTExzbWVmQWx6UHZNYlhhSmdoRjVpMExXdkhJcFBDdkJ1UjBGd1R1a3ZlRFBkaVVGYmJNSjIwdmFreDZSMWkwR01JWF8z?oc=5",
+       "source": "Rugbyrama",
+       "via": "Google News"
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.culturepsg.com/news/match/psg-paris-fc-live-resume-buts-video-ligue-1-2026-2027-14e-journee/61874",
+     "url": "https://www.culturepsg.com/news/ligue1/ce-qui-manque-encore-au-psg-pour-etre-champion-d-automne/61891",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-12T18:13:00+00:00",
+     "published": "2026-12-13T23:12:00+00:00",
      "new": true,
-     "key": "1046545e1c7b7794",
-     "title": "PSG 2–0 Paris FC: Paris stays red and blue",
-     "summary": "PSG dominated Paris FC to win 2–0 in their Ligue 1 derby at the Parc des Princes."
+     "key": "3050df0855913e10",
+     "title": "What PSG still need to become autumn champions",
+     "summary": "PSG’s 2-0 win over Paris FC and results in Ligue 1’s 14th round strengthened their position in the title race."
     },
     {
-     "url": "https://www.culturepsg.com/news/match/pourquoi-beraldo-n-est-pas-convoque-pour-psg-paris-fc/61868",
+     "url": "https://www.culturepsg.com/news/anciens/le-retour-a-paris-et-l-hommage-a-thiago-silva-en-video/61890",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-12T09:39:00+00:00",
+     "published": "2026-12-13T21:55:33+00:00",
      "new": true,
-     "key": "e74ae38f1b815e76",
-     "title": "Why Beraldo missed PSG’s squad against Paris FC",
-     "summary": "Beraldo’s absence from PSG’s squad surprised observers, while other absences had been expected."
+     "key": "04d076e0e7b1476d",
+     "title": "Thiago Silva returns to Paris for a tribute",
+     "summary": "PSG honoured former captain Thiago Silva at the Parc des Princes before the Paris FC match."
     },
     {
-     "url": "https://www.culturepsg.com/news/anciens/je-vous-aime-thiago-silva-a-fait-ses-adieux-au-parc-avant-psg-paris-fc/61875",
+     "url": "https://www.culturepsg.com/news/club/une-finale-mais-pas-que-pour-le-psg-a-doha/61888",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-13T15:29:00+00:00",
+     "published": "2026-12-13T14:40:00+00:00",
      "new": false,
-     "key": "a7021c6c355979c8",
-     "title": "Thiago Silva bids farewell to the Parc des Princes",
-     "summary": "Thiago Silva was honoured at the Parc des Princes before PSG’s derby against Paris FC."
+     "key": "9a5eb7c3acf0ec38",
+     "title": "PSG head to Doha for the Intercontinental Cup final",
+     "summary": "After beating Paris FC 2-0, PSG travelled to Doha for the Intercontinental Cup final."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQendOSTkwOW9ZdW5iMGdJM2RpNkxMenVTQ1NnVGtOT1EwVEhLd2Z0dTRrbTY0UnFWZFFxeG5Ubk5SdHBxUVd3NTBkbWZoVG5jb0NlMFVLNWU3YnNlZmFpTVN4MkVwazRUd0IyUlUtY2VmNmVvWFRZWlB4MG5pME9LSDAyY214X3F1d1poZW9UMllmUE1NajVCTWttU2NZUWtHNV94R0VQTGNTd0JjSmtDVU8yZmxWbXJobXJqVDMzbFZoUm1HaU1vRE1NaEZiWVJ5eW4xRzJOUTV1STA3WVdVQTBmQ1dsVEVOaEVIT0hBT255ZzhKVDl2UlZ4b0F3emVVSkUzWTdkY0oxWHVkaVc3Yy1DWmJUTkN6?oc=5",
+     "source": "Rugbyrama",
+     "feed_name": "Team: XV de France rugby",
+     "via": "Google News",
+     "published": "2026-12-14T05:01:00+00:00",
+     "new": true,
+     "key": "580eb806e9c8c6b5",
+     "title": "Servat’s departure sends shockwaves through France’s rugby staff",
+     "summary": "William Servat’s exit has exposed tensions within the XV de France staff and raised questions about the scrum."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNWGJHcjJKVTNlV2s2alNHalBLNU1hT1VObDY5d3Q4VDRub2p0NGVaVE8wSV9MZFFfX0xUdVFzRUoyRjBxX3JpSGgwMFk2bkp2b3o3S21YTmdmaWs5a1JrVGhZbE5BNEJnSllJUC10bzBjTmd4Mjc1c0o1S0RvTV9WbTE4enA5bHh2Qk5MU2R4U1prYzI0R2l4YUh5dTl1Ty1oaXZ2ZVRfUVZTNHFTV1RsamNnOHA0Ty1oY3hFNjVtM2c2WXFyaVNqTExzbWVmQWx6UHZNYlhhSmdoRjVpMExXdkhJcFBDdkJ1UjBGd1R1a3ZlRFBkaVVGYmJNSjIwdmFreDZSMWkwR01JWF8z?oc=5",
+     "source": "Rugbyrama",
+     "feed_name": "Team: XV de France rugby",
+     "via": "Google News",
+     "published": "2026-12-14T05:01:00+00:00",
+     "new": true,
+     "key": "26ce61f4dbaae0bf",
+     "title": "The state of France’s scrum under Servat",
+     "summary": "A review of Servat’s tenure highlights a decline in the XV de France’s scrum performance."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/match/luis-enrique-je-suis-tres-content-de-voir-vitinha-marquer/61880",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-12T19:10:00+00:00",
+     "new": true,
+     "key": "6a78df54b4da6549",
+     "title": "Luis Enrique pleased to see Vitinha score",
+     "summary": "Luis Enrique praised Vitinha after PSG’s dominant 2-0 win over Paris FC."
     }
    ],
    "reviewed_count": 35,
-   "state": "degraded",
-   "source_checked_at": "2026-12-13T21:01:53.893135+00:00",
-   "input_fingerprint": "sha256:68356ace1fb7a47e40903b176ba264a4f169a54aae292c4dda31cf7d9b5603fa",
-   "last_success_at": "2026-12-13T21:01:53.893135+00:00",
-   "error": "Source check failed: Team: XV de France rugby, HLTV",
-   "candidate_count": 242,
-   "new_count": 2
+   "state": "healthy",
+   "source_checked_at": "2026-12-14T06:01:22.290365+00:00",
+   "input_fingerprint": "sha256:b86316f4607cb3f55d9a0810b9b9a5df3b1fb042f932c53ea904e820e0dc5a1e",
+   "last_success_at": "2026-12-14T06:01:22.290365+00:00",
+   "candidate_count": 248,
+   "new_count": 5
   },
   "finance": {
    "briefing": [
     {
-     "text": "Catastrophe-bond investor Fermat reportedly gained 10% despite market turmoil, a notable signal for the insurance-linked securities market.",
+     "text": "Markets are still contending with AI-related uncertainty: Asian equities face lingering jitters, while investors are questioning the durability of the region’s AI trade and SoftBank’s exposure.",
      "sources": [
       {
-       "key": "0dd500b1732c9ffa",
-       "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnh3RWZDNVRVVXBGRTdFYm9ndTBVemNrRlFDd19OLTl5ZkU2QjBLOUtvQVJ5c3M2OFZtYTBwazlXamtBekRGTHVBd0VaYW15eUFJVGlIaVN5ejBkcXVnMjQ3YVJFenc2SnBqUW1aRGRoT0M1V0x1Vk9xWVlTOGxFOWl2Zk1fOUt4WnZfNld3ZmI2d1FTOHExR1VwWFBhdW1YdFQ1MEY5TkViMC12QU9QcDZQQ2Jhdw?oc=5",
+       "key": "1e2c19aa66457bb1",
+       "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap - Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
+       "source": "Bloomberg.com",
+       "via": "Google News"
+      },
+      {
+       "key": "7178e474c8e1ef53",
+       "title": "Doubt abounds in Asia's once-hot AI trade as governments step in - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      },
+      {
+       "key": "2305f84c23233103",
+       "title": "SoftBank bet the house on AI. Now its gamble is under threat",
+       "url": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Japan’s business confidence has reached a multi-decade high, strengthening the case for further Bank of Japan rate increases.",
+     "sources": [
+      {
+       "key": "8661184df9cf633e",
+       "title": "Japan business mood hits 35-year high, cementing case for higher BOJ rates - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFCbVZOd1dwWS1scUtzNVJYSkh1SFlzOE4tcVJWbzRrbWM3SUo1TmV5SGJqZHRURmlqdThNRE45Tk02T3QyRDhzdjZaMnRTbHVkYlVjczUyTnM0dGtCc1FudnpYTkRZS3VCdjZvSlh6azJrNWZyVWhtZ25BeFpEM2NVcEoyUzIwcGFETjN1UGI0bmVOYmFiVGlMRmw?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Oil is hovering near recent lows as concerns about a supply glut outweigh geopolitical risks around the Strait of Hormuz.",
+     "sources": [
+      {
+       "key": "5eb186fd9ef48d08",
+       "title": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ?oc=5",
        "source": "Bloomberg.com",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Italy’s opposition has reached an impasse, strengthening Meloni’s political position and potentially reducing near-term pressure on her government.",
+     "text": "Chip-backed AI financing has topped $200bn, creating a growing credit exposure if the underlying chips lose value quickly.",
      "sources": [
       {
-       "key": "752671d0e2e835f1",
-       "title": "Italy’s leftist opposition hits an impasse in boost for Giorgia Meloni - Financial Times",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT0FmSFJwVVFiQUlYcmZsVEVLMnNKWnY4Q0pPMWE0Wlg2N0xhelZNTlk1RHpxQVdQdnlOYjFVMi1ZWHBfMnhsNEtEVkY0Y21CRUc3RHBYcWs1ZElRZE9MN3hBVFlzRlZDRHFXVFlNTzNzM0hobEQtenozWEdZZGI2UEdfYUg?oc=5",
-       "source": "Financial Times",
-       "via": "Google News"
+       "key": "58b053561318c498",
+       "title": "Chip-backed AI debt deals surpass $200bn",
+       "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
       }
      ]
     },
     {
-     "text": "Armani may agree by year-end to sell an initial 15% stake, according to sources cited by Reuters.",
+     "text": "BP’s North Sea exit will transfer assets to Serica in a deal worth up to $3.6bn, reshaping ownership of UK offshore production.",
      "sources": [
       {
-       "key": "f52fbd5329fcc2ee",
-       "title": "Armani could seal by year-end deal for initial 15% stake sale, sources say - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeWtCTDBFQmxmTXdTTUtCdzdGRC1zQ1BtWW5NLV9GSmRuRGtKTWk5VHRNMS1vU0FIdGZCVGtxSjBtOFpaOXMzSks4MXhLUGx5YktrV0VXUDZobjE2ZGxqSUZ2d0MyTHFKckVfMlpqUU96X2d1cDFUMTczRk9VSmhSeGxLbDI3dU85TmxEMjJfN05fQmlUR0FFN211NDBFeWJYcnpHMlk4elZlRkRxMHpseU02UlFNazFabEJQOWRrWHJRRllQbHl5eQ?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Wall Street strategists see further scope for emerging-market gains, though the candidate provides no detail on their rationale or forecasts.",
-     "sources": [
-      {
-       "key": "f9eacac5d7d0876d",
-       "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say - Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVlfZ0Q0d05BckR5dExrYXYyanN0ZXpOdHVoMktiRVY2bWh4UTJqR24ySmNrbC1vdkdKWk85bFZLb3FfOUNxQ29WczgtbDhZcDRHZ3phZjlGVFlobEN6S1ZWeFhadllvRi1aS1ZrYjhON3ZyN0lfVEFubXp1c1l4em5jNHJqZy1lS2VNV2NCT1EtU05TbjJvMjVObU9TczRfcXktazhEeTJneFNEMThN?oc=5",
-       "source": "Bloomberg",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Fed official Neel Kashkari said he sees no signs that the AI industry is in a bubble, offering a cautiously reassuring view on AI-related market risk.",
-     "sources": [
-      {
-       "key": "ecd1721666a24673",
-       "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG43blFYM0VFNmFRUG5haVliNjJ2LV9BX1ppM0c3M0lnX3R1dFpaSW5uRlYyYmxTaTMtOTdaaUxYRFRXMjZaakN3ZHgyaVA4eGZsb2tlNGVyQ1NwQzZGd0k3Rno0Y0hXc0I0MmNzTmtQNHdDa3RxcHpwcHVaMWZFN0pYdjI3Ni1VZWhaSTUxeTBTUk8wMXd1TklQTzUybUJOY2ZSbUdDY1h1UGNi?oc=5",
+       "key": "d8ccc0d4119f8a3a",
+       "title": "BP sells North Sea business to Serica Energy in deal worth up to $3.6 billion - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTF2MUI4cmFDR01hWDJNVHJUcU9VejA0ZVpIMmM5cDZfSjVCX1JobzV0ZDVwcXBoTzU2X2FVUjRLRGg4Mkw4OGJsWjV0YW56bERXQkVhT1I0ZGRTM3JZYnhLVnN6ekNydG1mckpKdDBpUzlFU2xOYmtXS045TlVSeE9uTDR3bUV2U2tDTDgtT0lBM2lwWWJ4S2l6RVd2Sk5LWkd6WURRVVB0MkdVeXJRcDU1TWMzUEp1M0x3ZFJzLVRjM3BoN09CclNlMm0?oc=5",
        "source": "Reuters",
        "via": "Google News"
       }
@@ -1021,89 +1143,100 @@
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnh3RWZDNVRVVXBGRTdFYm9ndTBVemNrRlFDd19OLTl5ZkU2QjBLOUtvQVJ5c3M2OFZtYTBwazlXamtBekRGTHVBd0VaYW15eUFJVGlIaVN5ejBkcXVnMjQ3YVJFenc2SnBqUW1aRGRoT0M1V0x1Vk9xWVlTOGxFOWl2Zk1fOUt4WnZfNld3ZmI2d1FTOHExR1VwWFBhdW1YdFQ1MEY5TkViMC12QU9QcDZQQ2Jhdw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
      "source": "Bloomberg.com",
      "feed_name": "Bloomberg (via Google News)",
      "via": "Google News",
-     "published": "2026-12-13T12:15:00+00:00",
+     "published": "2026-12-14T05:03:00+00:00",
      "new": true,
-     "key": "0dd500b1732c9ffa",
-     "title": "Fermat Gains 10% as Catastrophe-Bond Bets Defy Market Turmoil",
-     "summary": "Catastrophe-bond investor Fermat gained 10% as market turmoil persisted."
+     "key": "1e2c19aa66457bb1",
+     "title": "Asia stocks face lingering AI jitters",
+     "summary": "Asian equities are poised for a tight range as concerns about AI persist."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT0FmSFJwVVFiQUlYcmZsVEVLMnNKWnY4Q0pPMWE0Wlg2N0xhelZNTlk1RHpxQVdQdnlOYjFVMi1ZWHBfMnhsNEtEVkY0Y21CRUc3RHBYcWs1ZElRZE9MN3hBVFlzRlZDRHFXVFlNTzNzM0hobEQtenozWEdZZGI2UEdfYUg?oc=5",
-     "source": "Financial Times",
-     "feed_name": "FT (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-13T13:39:37+00:00",
-     "new": true,
-     "key": "752671d0e2e835f1",
-     "title": "Italy’s Opposition Hits an Impasse, Boosting Meloni",
-     "summary": "The Italian leftist opposition has reached an impasse, a development that benefits Giorgia Meloni."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeWtCTDBFQmxmTXdTTUtCdzdGRC1zQ1BtWW5NLV9GSmRuRGtKTWk5VHRNMS1vU0FIdGZCVGtxSjBtOFpaOXMzSks4MXhLUGx5YktrV0VXUDZobjE2ZGxqSUZ2d0MyTHFKckVfMlpqUU96X2d1cDFUMTczRk9VSmhSeGxLbDI3dU85TmxEMjJfN05fQmlUR0FFN211NDBFeWJYcnpHMlk4elZlRkRxMHpseU02UlFNazFabEJQOWRrWHJRRllQbHl5eQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
      "source": "Reuters",
      "feed_name": "Reuters Business (via Google News)",
      "via": "Google News",
-     "published": "2026-12-13T14:06:09+00:00",
+     "published": "2026-12-14T05:31:17+00:00",
      "new": true,
-     "key": "f52fbd5329fcc2ee",
-     "title": "Armani Could Seal Initial 15% Stake Sale by Year-End",
-     "summary": "Armani could agree by year-end to sell an initial 15% stake, sources told Reuters."
+     "key": "7178e474c8e1ef53",
+     "title": "Doubts grow over Asia’s AI trade",
+     "summary": "Governments’ interventions are contributing to doubts about Asia’s once-hot AI trade."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVlfZ0Q0d05BckR5dExrYXYyanN0ZXpOdHVoMktiRVY2bWh4UTJqR24ySmNrbC1vdkdKWk85bFZLb3FfOUNxQ29WczgtbDhZcDRHZ3phZjlGVFlobEN6S1ZWeFhadllvRi1aS1ZrYjhON3ZyN0lfVEFubXp1c1l4em5jNHJqZy1lS2VNV2NCT1EtU05TbjJvMjVObU9TczRfcXktazhEeTJneFNEMThN?oc=5",
-     "source": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFCbVZOd1dwWS1scUtzNVJYSkh1SFlzOE4tcVJWbzRrbWM3SUo1TmV5SGJqZHRURmlqdThNRE45Tk02T3QyRDhzdjZaMnRTbHVkYlVjczUyTnM0dGtCc1FudnpYTkRZS3VCdjZvSlh6azJrNWZyVWhtZ25BeFpEM2NVcEoyUzIwcGFETjN1UGI0bmVOYmFiVGlMRmw?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-14T02:12:39+00:00",
+     "new": true,
+     "key": "8661184df9cf633e",
+     "title": "Japan business mood hits 35-year high",
+     "summary": "Japan’s strong business sentiment strengthens the case for higher Bank of Japan rates."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ?oc=5",
+     "source": "Bloomberg.com",
      "feed_name": "Bloomberg (via Google News)",
      "via": "Google News",
-     "published": "2026-12-13T13:00:00+00:00",
+     "published": "2026-12-14T05:07:00+00:00",
      "new": true,
-     "key": "f9eacac5d7d0876d",
-     "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
-     "summary": "Wall Street banks say emerging-market gains may continue."
+     "key": "5eb186fd9ef48d08",
+     "title": "Oil near August lows as glut concerns dominate",
+     "summary": "Oil trades near an August low as concerns about oversupply outweigh Strait of Hormuz risks."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG43blFYM0VFNmFRUG5haVliNjJ2LV9BX1ppM0c3M0lnX3R1dFpaSW5uRlYyYmxTaTMtOTdaaUxYRFRXMjZaakN3ZHgyaVA4eGZsb2tlNGVyQ1NwQzZGd0k3Rno0Y0hXc0I0MmNzTmtQNHdDa3RxcHpwcHVaMWZFN0pYdjI3Ni1VZWhaSTUxeTBTUk8wMXd1TklQTzUybUJOY2ZSbUdDY1h1UGNi?oc=5",
+     "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-13T21:00:07+00:00",
+     "new": true,
+     "key": "58b053561318c498",
+     "title": "Chip-backed AI debt surpasses $200bn",
+     "summary": "Chip-backed AI debt has exceeded $200bn, raising lender exposure to chip depreciation."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTF2MUI4cmFDR01hWDJNVHJUcU9VejA0ZVpIMmM5cDZfSjVCX1JobzV0ZDVwcXBoTzU2X2FVUjRLRGg4Mkw4OGJsWjV0YW56bERXQkVhT1I0ZGRTM3JZYnhLVnN6ekNydG1mckpKdDBpUzlFU2xOYmtXS045TlVSeE9uTDR3bUV2U2tDTDgtT0lBM2lwWWJ4S2l6RVd2Sk5LWkd6WURRVVB0MkdVeXJRcDU1TWMzUEp1M0x3ZFJzLVRjM3BoN09CclNlMm0?oc=5",
      "source": "Reuters",
      "feed_name": "Reuters Business (via Google News)",
      "via": "Google News",
-     "published": "2026-12-13T16:46:35+00:00",
+     "published": "2026-12-14T04:19:50+00:00",
      "new": true,
-     "key": "ecd1721666a24673",
-     "title": "Kashkari Sees No Signs of an AI Bubble",
-     "summary": "Fed official Neel Kashkari said he is not seeing signs of a bubble in the AI industry."
+     "key": "d8ccc0d4119f8a3a",
+     "title": "BP sells North Sea business to Serica",
+     "summary": "BP agreed to sell its North Sea business to Serica Energy in a deal worth up to $3.6bn."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJ2VlRkdWVnVWE5MnFzR2dYZ2JMOFFzVk5Qc0hhZE9kWnNiYmRtVHF6MGpsVnVjdHFHSU0xc0s2U3h3NHZZUXA2Tk4wb3FpTEQtUEF4T0pKUWVleTAxb3lnSUhDVWRvdmRpbE1TWkFIaDRnRTljRE1qWWpfbm90NF84SGJuWGMycGN4Y3BrV21hNE1rWGdmOS1oUzd1dUlIdFBnbE9Ia1VMV19EeFF0WEpB?oc=5",
-     "source": "Bloomberg",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-13T16:00:00+00:00",
+     "url": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-14T03:57:25+00:00",
      "new": true,
-     "key": "a2fe4bd7f5ef10f8",
-     "title": "Wall Street Fears Deeper Washout Is Needed for Stocks Rebound",
-     "summary": "Bloomberg reports that investors fear stocks need a deeper washout before a rebound."
+     "key": "82dee3ededb59711",
+     "title": "Xi warns EU against de-Sinicising trade",
+     "summary": "Xi urged the EU not to pursue de-Sinicisation while acknowledging trade imbalances with the bloc."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUV3dW9acFlfUmk0RG1UVHNBbzhwNXVNM0NOS080YmZvQWNndTdfa1NqX3QxRG40Njh5VGZlZ196NnRjNzZ2bFNpSTZrdVQxamozVExzSWM2aVNuUnpPeFY0TFA2ckg1X3BLV0VIUERNbEJYbS01ZGt1cm4wQnppaUxEWGhIcGN2UFAzWWZucUFsUXFMOWdqOC1TTUhYdnVLTmc3M2JnWnJxV1NBSW15NmxfTGxacWhuMDA2NmQ4eTR1OHdPOWc?oc=5",
      "source": "Reuters",
      "feed_name": "Reuters Business (via Google News)",
      "via": "Google News",
-     "published": "2026-12-13T13:07:02+00:00",
+     "published": "2026-12-14T02:00:48+00:00",
      "new": true,
-     "key": "411c970bd00f7959",
-     "title": "Exxon to Approve Major LNG Plants, FT Reports",
-     "summary": "Reuters says Exxon is set to approve major LNG plants in Mozambique and Papua New Guinea, according to the Financial Times."
+     "key": "5c9d690a02fd8171",
+     "title": "Australia proposes tougher private-credit rules",
+     "summary": "Australia’s corporate regulator has proposed tighter rules for private-credit funds."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-13T21:01:53.893135+00:00",
-   "input_fingerprint": "sha256:04648bbeeab1609678a7e64848ae10fca19c79c7a3b3f204b2f02ee9e715e130",
-   "last_success_at": "2026-12-13T21:01:53.893135+00:00",
-   "error": "Source check failed: Les Echos Finance, CoinDesk",
+   "source_checked_at": "2026-12-14T06:01:22.290365+00:00",
+   "input_fingerprint": "sha256:c2ab8a7b950a62e87ff89cbd1e92c277cc2aaeb971b02c1277675888ad7aeeac",
+   "last_success_at": "2026-12-14T06:01:22.290365+00:00",
+   "error": "Source check failed: FT (via Google News), Les Echos Finance, CoinDesk",
    "tickers": [
     {
      "symbol": "ZURN.SW",
@@ -1196,10 +1329,10 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 47942.26,
-     "change_pct": 0.71,
+     "price": 47551.08,
+     "change_pct": -0.11,
      "currency": "USD",
-     "as_of": "2026-12-13T00:00:00+00:00",
+     "as_of": "2026-12-14T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
@@ -1207,17 +1340,17 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1478.42,
-     "change_pct": 1.42,
+     "price": 1482.24,
+     "change_pct": 1.68,
      "currency": "USD",
-     "as_of": "2026-12-13T00:00:00+00:00",
+     "as_of": "2026-12-14T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 99,
-   "new_count": 7
+   "candidate_count": 78,
+   "new_count": 8
   },
   "media": {
    "briefing": "",
@@ -1229,28 +1362,8 @@
      "kind": "video",
      "published": "2026-12-13T20:00:18+00:00",
      "duration_s": null,
-     "new": true,
+     "new": false,
      "key": "9cac8dfba64ec450"
-    },
-    {
-     "title": "😳 C'est d'une violence...",
-     "url": "https://www.youtube.com/watch?v=BYMbX73OPSs",
-     "source": "Wiloo",
-     "kind": "video",
-     "published": "2026-12-13T14:10:19+00:00",
-     "duration_s": null,
-     "new": false,
-     "key": "8a5ff6a386292421"
-    },
-    {
-     "title": "If Russia Closes The Suwałki Gap, NATO Must Defend The Baltic From Sweden | VisualPolitik EN",
-     "url": "https://www.youtube.com/watch?v=kBRhmBrLwBk",
-     "source": "VisualPolitik EN",
-     "kind": "video",
-     "published": "2026-12-13T14:00:10+00:00",
-     "duration_s": null,
-     "new": false,
-     "key": "17abd24269ec37f7"
     },
     {
      "title": "Ukrainian General Targeted in Kyiv",
@@ -1281,24 +1394,14 @@
      "duration_s": 751,
      "new": false,
      "key": "87797f6cfb033542"
-    },
-    {
-     "title": "Something Changed in Moscow",
-     "url": "https://www.youtube.com/watch?v=Zd7EZCFWEeA",
-     "source": "Preston Stewart",
-     "kind": "video",
-     "published": "2026-12-10T23:00:31+00:00",
-     "duration_s": null,
-     "new": false,
-     "key": "935e8a5ed39f3434"
     }
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-12-13T21:01:53.893135+00:00",
-   "candidate_count": 7,
-   "new_count": 1
+   "source_checked_at": "2026-12-14T06:01:22.290365+00:00",
+   "candidate_count": 4,
+   "new_count": 0
   }
  },
- "scheduled_slot": "2026-12-13T18:00:00Z"
+ "scheduled_slot": "2026-12-14T06:00:00.000Z"
 }
