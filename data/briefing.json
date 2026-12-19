@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261219T163940854374Z",
- "generated_at": "2026-12-19T16:39:40.854374+00:00",
- "generated_local": "Sat 19 Dec 2026, 17:39",
- "source_checked_at": "2026-12-19T16:39:40.854374+00:00",
+ "edition_id": "ed-20261219T180138612935Z",
+ "generated_at": "2026-12-19T18:01:38.612935+00:00",
+ "generated_local": "Sat 19 Dec 2026, 19:01",
+ "source_checked_at": "2026-12-19T18:01:38.612935+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-12-19T16:39:40.854374+00:00"
+  "run-2026-12-19T18:01:38.612935+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-12-19T16:39:40.854374+00:00"
+  "completed_at": "2026-12-19T18:01:38.612935+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -134,10 +134,10 @@
    "name": "Topic: AI",
    "section": "news",
    "status": "ok",
-   "item_count": 104,
+   "item_count": 105,
    "reason": null,
    "failure": null,
-   "parsed_count": 104,
+   "parsed_count": 105,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -169,26 +169,36 @@
   {
    "name": "Topic: reinsurance",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Topic: European Central Bank",
    "section": "news",
-   "status": "ok",
-   "item_count": 102,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 102,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Topic: Milano",
@@ -206,10 +216,10 @@
    "name": "Team: PSG",
    "section": "sport",
    "status": "ok",
-   "item_count": 105,
+   "item_count": 106,
    "reason": null,
    "failure": null,
-   "parsed_count": 105,
+   "parsed_count": 106,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -217,35 +227,45 @@
   {
    "name": "Team: équipe de France football",
    "section": "sport",
-   "status": "ok",
-   "item_count": 102,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 102,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Team: XV de France rugby",
+   "section": "sport",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
+  },
+  {
+   "name": "Team: Champions League",
    "section": "sport",
    "status": "ok",
    "item_count": 100,
    "reason": null,
    "failure": null,
    "parsed_count": 100,
-   "dropped_future": 0,
-   "dropped_freshness": 0,
-   "cache": "refreshed"
-  },
-  {
-   "name": "Team: Champions League",
-   "section": "sport",
-   "status": "ok",
-   "item_count": 106,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 106,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -469,14 +489,19 @@
   {
    "name": "Bloomberg (via Google News)",
    "section": "finance",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "CNBC Markets",
@@ -694,9 +719,9 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.00215,
-  "est_month_usd": 0.19,
-  "forecast_month_usd": 0.19,
+  "est_cost_usd": 0.001879,
+  "est_month_usd": 0.17,
+  "forecast_month_usd": 0.17,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
   "sections": [
    {
@@ -704,31 +729,31 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5921,
+    "latency_ms": 5962,
     "unknown": false,
     "provider_request_ids": [
-     "resp_05cb77bd80e5c01c016b26b352b7c087d285a257ce75714acc"
+     "resp_0c94ad6d4ada5db4016b26c687f64c87d2afceb5472076b89e"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3396,
-    "output_tokens": 681,
-    "reasoning_tokens": 250
+    "cache_write_tokens": 3402,
+    "output_tokens": 631,
+    "reasoning_tokens": 145
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 3269,
+    "latency_ms": 2330,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0df1e345c5836269016b26b357e72887d2aa1d71dba1dab467"
+     "resp_06eca4487614a699016b26c68d37d087d28d4978636e057000"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3659,
-    "output_tokens": 383,
+    "cache_write_tokens": 3487,
+    "output_tokens": 251,
     "reasoning_tokens": 0
    },
    {
@@ -736,28 +761,28 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4547,
+    "latency_ms": 4039,
     "unknown": false,
     "provider_request_ids": [
-     "resp_023a752d2653685d016b26b35b2df087d29d90d4d8176ddb93"
+     "resp_028436c87c7b28d2016b26c68f886087d2b6ea7fd1765f3f59"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3344,
-    "output_tokens": 635,
-    "reasoning_tokens": 165
+    "cache_write_tokens": 3390,
+    "output_tokens": 304,
+    "reasoning_tokens": 0
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 10399,
-  "output_tokens": 1699,
-  "reasoning_tokens": 415,
+  "cache_write_tokens": 10279,
+  "output_tokens": 1186,
+  "reasoning_tokens": 145,
   "recorded_month_to_date": {
    "month_utc": "2026-12",
-   "recorded_runs": 90,
-   "attempts": 270,
-   "known_cost_usd": 0.197989,
+   "recorded_runs": 91,
+   "attempts": 273,
+   "known_cost_usd": 0.199868,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -766,72 +791,60 @@
   "news": {
    "briefing": [
     {
-     "text": "Macron condemned Russia’s escalation in the Black Sea after attacks on merchant ships near Romania; the EU also denounced the attacks.",
+     "text": "Romania says Russia attacked three cargo ships in its waters, sharpening concerns over Russian activity near NATO territory.",
      "sources": [
       {
-       "key": "8939c85d49a3f7fb",
-       "title": "EN DIRECT, guerre en Ukraine : Emmanuel Macron dénonce la poursuite de l’« escalade » russe en mer Noire après l’attaque de navires marchands",
-       "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html",
-       "source": "Le Monde",
+       "key": "19d5fb45d90ccc69",
+       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
        "via": null
       }
      ]
     },
     {
-     "text": "A senior US lawmaker says the Senate will investigate how Trump took the country to war in Iran.",
+     "text": "AI-enabled hacking is putting cybersecurity firms under mounting pressure, according to security companies interviewed by The Guardian.",
      "sources": [
       {
-       "key": "6d5eb50d42a535f5",
-       "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-       "source": "Reuters",
+       "key": "be13c189e8d0792d",
+       "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’ - The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcV80T3Y5NXZfTWczZF9vZXFjYzRUc29JLWZtZEZsUEZoS2hMUHVoR3c5alg5WnNaWDE3eE05d2Jfd2p0MGo0WkdfVDB0SkwtaVdjMXN2akQ0ajFxaXNnUG9CNWxieG1wcF9XYU1Scml5ZWlQSXMteGM3ek9CM1dCUnJDVktpRzlHdXlSSkFpeWNHblV0blYtcHBjZmhDUQ?oc=5",
+       "source": "The Guardian",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Trump says Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick resolved the dispute over US chip exports to China.",
+     "text": "A Romanian F-16 shot down a drone over the Black Sea, according to Romania’s defence ministry.",
      "sources": [
       {
-       "key": "db7cf49bf0aef5ae",
-       "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Italy’s budget committee approved dropping the proposed ten-year spread of Superbonus tax credits, leaving the original deadlines in place.",
-     "sources": [
-      {
-       "key": "53f7032ed09b8ab2",
-       "title": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
-       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_2cfe8979-071d-4449-820a-f941a552e98a.html",
+       "key": "c72ac84dde31a434",
+       "title": "Media, F-16 romeno abbatte un drone sul Mar Nero",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-f-16-romeno-abbatte-un-drone-sul-mar-nero_ab6fa493-b9d3-4c6a-9b57-cbbc47b81904.html",
        "source": "ANSA Top News",
        "via": null
       }
      ]
     },
     {
-     "text": "AI safety concerns remain prominent, with a new report examining departures from safety teams at OpenAI, Anthropic and Google.",
+     "text": "Six people were killed in Bangladesh during clashes between supporters of former prime minister Sheikh Hasina and security forces.",
      "sources": [
       {
-       "key": "ca95d28e98537a71",
-       "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
-       "source": "Axios",
+       "key": "a659ddd90cbcca6d",
+       "title": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
+       "source": "Reuters",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "French cities are increasing security amid concern that unrest could disrupt Christmas shopping.",
+     "text": "Syria and Nepal are seeking an independent UN investigation into Israeli fire that killed four peacekeepers.",
      "sources": [
       {
-       "key": "e4be6d22631b785a",
-       "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+       "key": "d4099c3260582735",
+       "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
        "source": "Reuters",
        "via": "Google News"
       }
@@ -840,86 +853,127 @@
    ],
    "items": [
     {
-     "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "feed_name": "BBC World",
      "via": null,
-     "published": "2026-12-19T15:40:15+00:00",
+     "published": "2026-12-19T17:22:40+00:00",
      "new": true,
-     "key": "8939c85d49a3f7fb",
-     "title": "Macron condemns Russian escalation after Black Sea ship attacks",
-     "summary": "Macron denounced Russia’s escalation after attacks on merchant ships near Romania, while the EU also condemned the attacks."
+     "key": "19d5fb45d90ccc69",
+     "title": "Romania accuses Russia of attacking cargo ships in its waters",
+     "summary": "Romania says Russia attacked three cargo ships in its waters, amid wider concern over Russian moves against Ukraine’s supporters."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcV80T3Y5NXZfTWczZF9vZXFjYzRUc29JLWZtZEZsUEZoS2hMUHVoR3c5alg5WnNaWDE3eE05d2Jfd2p0MGo0WkdfVDB0SkwtaVdjMXN2akQ0ajFxaXNnUG9CNWxieG1wcF9XYU1Scml5ZWlQSXMteGM3ek9CM1dCUnJDVktpRzlHdXlSSkFpeWNHblV0blYtcHBjZmhDUQ?oc=5",
+     "source": "The Guardian",
+     "feed_name": "Topic: AI",
      "via": "Google News",
-     "published": "2026-12-19T15:26:28+00:00",
+     "published": "2026-12-19T17:09:00+00:00",
      "new": true,
-     "key": "6d5eb50d42a535f5",
-     "title": "US Senate to probe Trump’s decision to go to war in Iran",
-     "summary": "A senior lawmaker says the Senate will investigate how Trump took the United States to war in Iran."
+     "key": "be13c189e8d0792d",
+     "title": "AI-enabled hacks strain cybersecurity firms",
+     "summary": "Cybersecurity firms say AI-enabled hacking is driving a surge in attacks and stretching their capacity."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-19T16:03:15+00:00",
-     "new": true,
-     "key": "db7cf49bf0aef5ae",
-     "title": "Trump says China chip export dispute has been resolved",
-     "summary": "Trump said Bessent and Lutnick had resolved the dispute over chip exports to China."
-    },
-    {
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_2cfe8979-071d-4449-820a-f941a552e98a.html",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-f-16-romeno-abbatte-un-drone-sul-mar-nero_ab6fa493-b9d3-4c6a-9b57-cbbc47b81904.html",
      "source": "ANSA Top News",
      "feed_name": "ANSA Top News",
      "via": null,
-     "published": "2026-12-19T15:40:53+00:00",
+     "published": "2026-12-19T15:45:08+00:00",
      "new": true,
-     "key": "53f7032ed09b8ab2",
-     "title": "Italy drops proposed ten-year Superbonus credit spread",
-     "summary": "A budget committee approved ending the proposed ten-year spread of Superbonus credits, leaving original deadlines in place."
+     "key": "c72ac84dde31a434",
+     "title": "Romanian F-16 shoots down drone over Black Sea",
+     "summary": "Romania’s defence ministry said a Romanian F-16 shot down a drone over the Black Sea."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
-     "source": "Axios",
-     "feed_name": "Topic: AI",
-     "via": "Google News",
-     "published": "2026-12-19T15:05:31+00:00",
-     "new": true,
-     "key": "ca95d28e98537a71",
-     "title": "AI safety teams face a brain drain",
-     "summary": "Axios examines departures from AI safety teams at OpenAI, Anthropic and Google."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
      "source": "Reuters",
      "feed_name": "Reuters (via Google News)",
      "via": "Google News",
-     "published": "2026-12-19T15:13:44+00:00",
+     "published": "2026-12-19T16:34:17+00:00",
      "new": true,
-     "key": "e4be6d22631b785a",
-     "title": "French cities bolster defences amid unrest concerns",
-     "summary": "French cities are increasing defences amid concern that unrest could disrupt Christmas shopping."
+     "key": "a659ddd90cbcca6d",
+     "title": "Six killed in Bangladesh clashes",
+     "summary": "Six people were killed as supporters of former prime minister Sheikh Hasina clashed with security forces."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-19T15:41:48+00:00",
+     "new": true,
+     "key": "d4099c3260582735",
+     "title": "Syria and Nepal seek UN probe into peacekeeper deaths",
+     "summary": "Syria and Nepal called for an independent UN investigation into Israeli fire that killed four peacekeepers."
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "feed_name": "BBC World",
+     "via": null,
+     "published": "2026-12-19T15:59:59+00:00",
+     "new": true,
+     "key": "0998784221946c15",
+     "title": "Ukraine identifies suspect in Kyiv car bomb",
+     "summary": "Ukrainian officials say they have identified a suspect in a Kyiv car bomb that killed a senior general."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
+     "source": "Tom's Hardware",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-19T15:50:00+00:00",
+     "new": true,
+     "key": "aabd7222c289bd39",
+     "title": "Nvidia adds customer-tracking rules for AI cloud GPU rentals",
+     "summary": "Nvidia’s new rules require AI cloud providers to track who rents their GPUs, targeting remote access from China."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrX2hUNzI5djktVnJUYzNOUHRJeHBKTXEwNE9leGwyMjBsRTNUX3BlcVVyMWJnVUg4ZGpXbFJyaVlBamxJeTRMeUZJMzcwOE1zajZuXzl3dVdLTURZMUFpU0VIclVVZWdX?oc=5",
+     "source": "CTech",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-19T17:36:00+00:00",
+     "new": true,
+     "key": "62e55e36a38e9050",
+     "title": "Elad Gil forecasts more powerful AI agents and greater cyber risks",
+     "summary": "Investor Elad Gil’s 2027 forecast anticipates more capable AI agents, rising cyber risks and a widening divide."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-19T16:39:40.854374+00:00",
-   "input_fingerprint": "sha256:d1b161618157abb210db91243e3904767044ecb7b41d59b36e0bd1d73ceee895",
-   "last_success_at": "2026-12-19T16:39:40.854374+00:00",
-   "error": "Source check failed: The Guardian World",
-   "candidate_count": 386,
-   "new_count": 6
+   "source_checked_at": "2026-12-19T18:01:38.612935+00:00",
+   "input_fingerprint": "sha256:f7ec0d8df36a9cb263f9f72999151d9ae2b87293bca9d73548bfa546fc255254",
+   "last_success_at": "2026-12-19T18:01:38.612935+00:00",
+   "error": "Source check failed: The Guardian World, Topic: reinsurance, Topic: European Central Bank",
+   "candidate_count": 339,
+   "new_count": 8
   },
   "sport": {
    "briefing": [
     {
-     "text": "PSG visit fifth-tier Milizac tonight in the Coupe de France’s round of 32; Luis Enrique has named a squad with eight senior players absent and many youngsters.",
+     "text": "PSG have not yet settled on a future stadium, despite a decision reportedly expected by the end of December; the NBA is among the considerations in the club’s thinking.",
      "sources": [
+      {
+       "key": "bb8e26b20bc9ba3c",
+       "title": "Le PSG doit encore réfléchir pour son futur stade, avec la NBA en tête",
+       "url": "https://www.culturepsg.com/news/club/le-psg-doit-encore-reflechir-pour-son-futur-stade-avec-la-nba-en-tete/61962",
+       "source": "CulturePSG",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "PSG’s Coupe de France tie against fifth-tier Milizac is scheduled for Saturday, with the press broadly converging on likely line-ups. The club’s squad announcement highlighted eight senior absences and a large contingent of young players.",
+     "sources": [
+      {
+       "key": "fbb28ce1e31459e9",
+       "title": "Les compositions de Milizac/PSG selon la presse",
+       "url": "https://www.culturepsg.com/news/match/les-compositions-de-milizac-psg-selon-la-presse/61956",
+       "source": "CulturePSG",
+       "via": null
+      },
       {
        "key": "cf6ecb8cb64e553e",
        "title": "Le groupe pour Milizac/PSG avec huit cadres absents et beaucoup de jeunes",
@@ -928,80 +982,30 @@
        "via": null
       }
      ]
-    },
-    {
-     "text": "Lucas Chevalier is set to start in goal against Milizac, giving him a rare chance to return to the PSG lineup.",
-     "sources": [
-      {
-       "key": "cad455f10ed869e5",
-       "title": "Fin d'année et d'aventure pour Chevalier face à Milizac ?",
-       "url": "https://www.culturepsg.com/news/club/fin-d-annee-et-d-aventure-pour-chevalier-face-a-milizac/61959",
-       "source": "CulturePSG",
-       "via": null
-      },
-      {
-       "key": "09f04b54fc41489a",
-       "title": "Lucas Chevalier, déclassé au PSG, retrouve la cage parisienne pour la parenthèse de la Coupe de France - Le Monde.fr",
-       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSDlOMlo5SjVGVGJsZVN4dU9oRFh3OVpJU1RaRzNLakhVQzVKclM3X0kzZjgwcVpwdmV4bGRnTG55Q3hlV3g5QzhSRHNDWHhLelNQb0p5SFNwU25LbEpOZ2x0RUg4V25JVmFrMWhmWlRmUjVuRjVrejFoZGJWdHd3VnlYRDJFRl9VSE1tUTI2MC1qWnBsZmJXNXNDWW9iTXNFa0tJX001TURGcVdhTkVtc1J1SGo4c1Y0U2tzd3d0b1RDWnFjaG9GMEd6TXRvTl9TcURMUFVuei1sLVpIaGN2ZHhKWGhaZ05Ndkw3eUNwZlhXVWM4VEY3S19R?oc=5",
-       "source": "Le Monde.fr",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Ousmane Dembélé may have played his final match of the year after being substituted in the Intercontinental Cup final.",
-     "sources": [
-      {
-       "key": "3e3a47eb5f7e47e3",
-       "title": "Année finie pour Dembélé ?",
-       "url": "https://www.culturepsg.com/news/club/annee-finie-pour-dembele/61958",
-       "source": "CulturePSG",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "The Milizac match is scheduled for 21:00; CulturePSG reports that Luis Enrique had already indicated some senior players would be rested.",
-     "sources": [
-      {
-       "key": "2ab5cafce751c581",
-       "title": "Comment regarder Milizac/PSG en streaming",
-       "url": "https://www.culturepsg.com/news/match/comment-regarder-milizac-psg-en-streaming/61950",
-       "source": "CulturePSG",
-       "via": null
-      },
-      {
-       "key": "083acb917a5494ff",
-       "title": "Au moins 2 cadres dispensés de Milizac/PSG",
-       "url": "https://www.culturepsg.com/news/match/au-moins-2-cadres-dispenses-de-milizac-psg/61954",
-       "source": "CulturePSG",
-       "via": null
-      }
-     ]
     }
    ],
    "items": [
     {
-     "url": "https://www.culturepsg.com/news/match/comment-regarder-milizac-psg-en-streaming/61950",
+     "url": "https://www.culturepsg.com/news/club/le-psg-doit-encore-reflechir-pour-son-futur-stade-avec-la-nba-en-tete/61962",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-19T10:00:00+00:00",
+     "published": "2026-12-19T16:41:00+00:00",
      "new": true,
-     "key": "2ab5cafce751c581",
-     "title": "How to watch Milizac–PSG",
-     "summary": "PSG begin their Coupe de France campaign against fifth-tier Milizac on Saturday at 21:00."
+     "key": "bb8e26b20bc9ba3c",
+     "title": "PSG still weighing future stadium options, with NBA in mind",
+     "summary": "PSG have not reportedly made a decision on their future stadium, despite an expected end-of-December deadline."
     },
     {
-     "url": "https://www.culturepsg.com/news/match/au-moins-2-cadres-dispenses-de-milizac-psg/61954",
+     "url": "https://www.culturepsg.com/news/match/les-compositions-de-milizac-psg-selon-la-presse/61956",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-18T17:00:00+00:00",
+     "published": "2026-12-19T07:03:00+00:00",
      "new": true,
-     "key": "083acb917a5494ff",
-     "title": "PSG expected to rest at least two senior players",
-     "summary": "Luis Enrique indicated that some senior players would miss Saturday’s Coupe de France match against Milizac."
+     "key": "fbb28ce1e31459e9",
+     "title": "Likely line-ups for Milizac–PSG",
+     "summary": "French media largely agree on the expected starting line-ups for PSG’s Coupe de France tie against Milizac."
     },
     {
      "url": "https://www.culturepsg.com/news/match/le-groupe-pour-milizac-psg-avec-huit-cadres-absents-et-beaucoup-de-jeunes/61961",
@@ -1011,189 +1015,118 @@
      "published": "2026-12-19T10:20:00+00:00",
      "new": false,
      "key": "cf6ecb8cb64e553e",
-     "title": "PSG name squad for Milizac with eight senior absences and many youngsters",
-     "summary": "Luis Enrique has named a youthful squad for the Coupe de France tie, with eight senior players absent."
-    },
-    {
-     "url": "https://www.culturepsg.com/news/club/fin-d-annee-et-d-aventure-pour-chevalier-face-a-milizac/61959",
-     "source": "CulturePSG",
-     "feed_name": "CulturePSG",
-     "via": null,
-     "published": "2026-12-19T08:45:00+00:00",
-     "new": false,
-     "key": "cad455f10ed869e5",
-     "title": "Chevalier set for PSG return against Milizac",
-     "summary": "Lucas Chevalier is expected to start against Milizac after nearly a year out of action."
-    },
-    {
-     "url": "https://www.culturepsg.com/news/club/annee-finie-pour-dembele/61958",
-     "source": "CulturePSG",
-     "feed_name": "CulturePSG",
-     "via": null,
-     "published": "2026-12-19T07:20:00+00:00",
-     "new": false,
-     "key": "3e3a47eb5f7e47e3",
-     "title": "Dembélé may be done for the year",
-     "summary": "Ousmane Dembélé may have ended his 2026 campaign after being substituted in the Intercontinental Cup final."
+     "title": "PSG name squad for Milizac tie, with eight senior absences",
+     "summary": "PSG’s squad announcement for the Coupe de France match features eight senior absences and many young players."
     }
    ],
    "reviewed_count": 35,
-   "state": "healthy",
-   "source_checked_at": "2026-12-19T16:39:40.854374+00:00",
-   "input_fingerprint": "sha256:8bc409eecff9f8d65ff15e3b973ca0405301c97acd0d49954c6de681beee9f47",
-   "last_success_at": "2026-12-19T16:39:40.854374+00:00",
-   "candidate_count": 301,
+   "state": "degraded",
+   "source_checked_at": "2026-12-19T18:01:38.612935+00:00",
+   "input_fingerprint": "sha256:ff15fd978e0bdc638c9d9de01888a3d854888a135c61a02d90d102f89eece70b",
+   "last_success_at": "2026-12-19T18:01:38.612935+00:00",
+   "error": "Source check failed: Team: équipe de France football, Team: XV de France rugby",
+   "candidate_count": 237,
    "new_count": 2
   },
   "finance": {
    "briefing": [
     {
-     "text": "Washington says senior officials resolved a dispute over US chip exports to China; the candidate gives no detail on what was agreed or whether restrictions changed.",
+     "text": "The candidate set contains no substantive reporting on rates, central banks, equities, credit, insurance or Zurich; most market-relevant coverage is crypto-focused.",
      "sources": [
       {
-       "key": "db7cf49bf0aef5ae",
-       "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Investors face a high-stakes debate over whether AI spending can justify the sector’s market value, with Bloomberg framing the question around $4.5 trillion.",
-     "sources": [
+       "key": "db1af9ea26e33c36",
+       "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-cap-brutal-hacks-150000543.html?.tsrc=rss",
+       "source": "Bitcoin",
+       "via": null
+      },
       {
-       "key": "239ff2d5464f1850",
-       "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUpmRS1SSkcyQ3lZcVd5T3NULTZ3ZkVYM0FlTV9vSGxVWjdEeWF5N2k1OHRCRHhwekJjOG1vb0dIckRSQUpjbEIzQ0RXY0pzTnNxemF5Nl9tRDl6SnprcW5qLWNQLUdHNXJ6Nmtyek9kZzRGdHBVVnFkanNza0gzT3p5VGs5Q2tRYk83Mi1XZHFVRGliMWM4a25JbVZTRy13VkJqalZaT3VIRGd1dUtF?oc=5",
-       "source": "Bloomberg",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Macquarie has handed UK telecoms group KCom to lenders after a £500 million writedown, a notable sign of pressure on a leveraged investment.",
-     "sources": [
-      {
-       "key": "fd4684b11134976f",
-       "title": "Macquarie hands KCom to lenders after £500mn writedown - Financial Times",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iOTRyT3lwSEdiWkxvZmM3b0tRZTlNSHdsYmh2RTBWa25PcEtpdjc4alJUNjhWVHh4QkVHQzRKMXBJSFAtRU9raFZDOWt1ZlN6MGF6UE4yaTIxak9NVzM3TV9xWEl4NmdjS1ppbV9EUjc?oc=5",
-       "source": "Financial Times",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Economists warn that speculation about further UK tax rises could deter investment, adding to uncertainty for businesses and capital allocation.",
-     "sources": [
-      {
-       "key": "56e529b54a626175",
-       "title": "Speculation over further UK tax rises could deter investment, warn economists - Financial Times",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0ZXWXlFOFNyeVhXVm1haGlFcGhxbWpvcXZzYlpFa0l6UDZNZ1ZDTjNiSF94M2w4NFhQMUlrbHlMUWVWckU3U1RGOFRwb1d6RVppQmNpSXYtZGNRcmJvMjNybUpzYldKbktsZ3IyZWIxdVhHaDFZYkVuYnNtaDhWb3BoQnY?oc=5",
-       "source": "Financial Times",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "A congressional standoff over limits on Trump’s military action against Iran threatens to derail a US defence bill, introducing fresh geopolitical uncertainty.",
-     "sources": [
-      {
-       "key": "9347278333f17f6b",
-       "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
-       "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-       "source": "FT",
+       "key": "657b67e8cd228889",
+       "title": "Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score",
+       "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/ethereum-hits-2-week-high-as-etf-inflows-return-s-and-p-ranks-eth-lowest-risk-score/cNdIYAURadP?.tsrc=rss",
+       "source": "Ethereum",
        "via": null
       }
      ]
     },
     {
-     "text": "Anthropic’s valuation is difficult to assess, with the FT noting that it depends on highly uncertain assumptions about the Claude maker’s prospects.",
+     "text": "Crypto-related equities were hit by a difficult year marked by hacks, AI concerns and political shifts, while Bitcoin’s post-election gains were erased, according to the report.",
      "sources": [
       {
-       "key": "1b06ab3891a64d44",
-       "title": "Anthropic analysts take many paths to non-enlightenment",
-       "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
-       "source": "FT Markets",
+       "key": "db1af9ea26e33c36",
+       "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-cap-brutal-hacks-150000543.html?.tsrc=rss",
+       "source": "Bitcoin",
        "via": null
+      }
+     ]
+    },
+    {
+     "text": "Ethereum rebounded to a two-week high as ETF inflows returned; S&P Global Ratings also assigned it the lowest risk score among four blockchains used in crypto lending.",
+     "sources": [
+      {
+       "key": "657b67e8cd228889",
+       "title": "Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score",
+       "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/ethereum-hits-2-week-high-as-etf-inflows-return-s-and-p-ranks-eth-lowest-risk-score/cNdIYAURadP?.tsrc=rss",
+       "source": "Ethereum",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "A reported cyber theft at Crédit Mutuel Arkéa is now estimated at €220 million, twice the initial estimate.",
+     "sources": [
+      {
+       "key": "c42dde0fce8708fe",
+       "title": "Cyberbraquage du Crédit Mutuel Arkéa : le vol désormais évalué à 220 millions d'euros, le double des premières estimations - Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTGpGVlk4OTJGcEtnY3MtUXFSTG01UXEyVHZYenZVME80d3BvUFRFNDN3LWFldW5Ualh0YWRPOWNsYmRsYVdJaUhNdzgxN0tSRC16eDRjY2JHV0NIVEZ5T0NHTlVWWG5Yb1dIUkpRaGRJdGFVbnhZeVFhbnRBSV9JX0lTNE10bjJvU01TSS01ang3b0ZSdGtkNGxkUkQyUzVXTlhZQkJ1dmZWY0NnNlExaVUtMFlKYWV1b2pGZ2pPRW11NkxyWDBHN3dLTHBBVEt2U1FtYXdiRnVDSWd3TjBCT1pjVndTS2lwR21iSWtOWQ?oc=5",
+       "source": "Les Echos",
+       "via": "Google News"
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters Business (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-19T16:03:15+00:00",
-     "new": true,
-     "key": "db7cf49bf0aef5ae",
-     "title": "Trump says China chip-export dispute has been resolved",
-     "summary": "Trump said Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick had resolved a dispute over chip exports to China."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUpmRS1SSkcyQ3lZcVd5T3NULTZ3ZkVYM0FlTV9vSGxVWjdEeWF5N2k1OHRCRHhwekJjOG1vb0dIckRSQUpjbEIzQ0RXY0pzTnNxemF5Nl9tRDl6SnprcW5qLWNQLUdHNXJ6Nmtyek9kZzRGdHBVVnFkanNza0gzT3p5VGs5Q2tRYk83Mi1XZHFVRGliMWM4a25JbVZTRy13VkJqalZaT3VIRGd1dUtF?oc=5",
-     "source": "Bloomberg",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-19T14:00:00+00:00",
-     "new": true,
-     "key": "239ff2d5464f1850",
-     "title": "AI’s $4.5 trillion market-value debate",
-     "summary": "Bloomberg examines whether the market can sustain the value attached to AI-related companies."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iOTRyT3lwSEdiWkxvZmM3b0tRZTlNSHdsYmh2RTBWa25PcEtpdjc4alJUNjhWVHh4QkVHQzRKMXBJSFAtRU9raFZDOWt1ZlN6MGF6UE4yaTIxak9NVzM3TV9xWEl4NmdjS1ppbV9EUjc?oc=5",
-     "source": "Financial Times",
-     "feed_name": "FT (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-19T05:04:02+00:00",
-     "new": true,
-     "key": "fd4684b11134976f",
-     "title": "Macquarie hands KCom to lenders after £500mn writedown",
-     "summary": "Macquarie has handed UK telecoms group KCom to lenders after writing down its investment by £500 million."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0ZXWXlFOFNyeVhXVm1haGlFcGhxbWpvcXZzYlpFa0l6UDZNZ1ZDTjNiSF94M2w4NFhQMUlrbHlMUWVWckU3U1RGOFRwb1d6RVppQmNpSXYtZGNRcmJvMjNybUpzYldKbktsZ3IyZWIxdVhHaDFZYkVuYnNtaDhWb3BoQnY?oc=5",
-     "source": "Financial Times",
-     "feed_name": "FT (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-19T05:00:40+00:00",
-     "new": true,
-     "key": "56e529b54a626175",
-     "title": "Further UK tax rises could deter investment, economists warn",
-     "summary": "Economists say speculation about additional UK tax increases could discourage investment."
-    },
-    {
-     "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-cap-brutal-hacks-150000543.html?.tsrc=rss",
+     "source": "Bitcoin",
+     "feed_name": "Bitcoin",
      "via": null,
-     "published": "2026-12-19T11:00:00+00:00",
+     "published": "2026-12-19T15:00:00+00:00",
      "new": true,
-     "key": "9347278333f17f6b",
-     "title": "Iran standoff threatens US defence bill",
-     "summary": "Lawmakers are deadlocked over Democrats’ push to constrain Trump’s military action against Iran."
+     "key": "db1af9ea26e33c36",
+     "title": "Crypto stocks cap a difficult year of hacks, AI fears and politics",
+     "summary": "Crypto stocks sank to multi-year lows in early December as Bitcoin surrendered its post-2024-election gains."
     },
     {
-     "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
-     "source": "FT Markets",
-     "feed_name": "FT Markets",
+     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/ethereum-hits-2-week-high-as-etf-inflows-return-s-and-p-ranks-eth-lowest-risk-score/cNdIYAURadP?.tsrc=rss",
+     "source": "Ethereum",
+     "feed_name": "Ethereum",
      "via": null,
-     "published": "2026-12-19T05:00:30+00:00",
+     "published": "2026-12-19T09:59:45+00:00",
      "new": true,
-     "key": "1b06ab3891a64d44",
-     "title": "Anthropic’s value rests on uncertain assumptions",
-     "summary": "The FT argues that Anthropic’s valuation depends on assumptions about the future that are difficult to assess."
+     "key": "657b67e8cd228889",
+     "title": "Ethereum reaches two-week high as ETF inflows return",
+     "summary": "Ethereum rose to a two-week high as ETF inflows returned, alongside a favorable S&P Global Ratings risk score."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTGpGVlk4OTJGcEtnY3MtUXFSTG01UXEyVHZYenZVME80d3BvUFRFNDN3LWFldW5Ualh0YWRPOWNsYmRsYVdJaUhNdzgxN0tSRC16eDRjY2JHV0NIVEZ5T0NHTlVWWG5Yb1dIUkpRaGRJdGFVbnhZeVFhbnRBSV9JX0lTNE10bjJvU01TSS01ang3b0ZSdGtkNGxkUkQyUzVXTlhZQkJ1dmZWY0NnNlExaVUtMFlKYWV1b2pGZ2pPRW11NkxyWDBHN3dLTHBBVEt2U1FtYXdiRnVDSWd3TjBCT1pjVndTS2lwR21iSWtOWQ?oc=5",
+     "source": "Les Echos",
+     "feed_name": "Les Echos Finance",
+     "via": "Google News",
+     "published": "2026-12-19T13:30:04+00:00",
+     "new": true,
+     "key": "c42dde0fce8708fe",
+     "title": "Crédit Mutuel Arkéa cyber theft now estimated at €220 million",
+     "summary": "The estimated amount stolen in the cyberattack has doubled from initial estimates to €220 million."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-19T16:39:40.854374+00:00",
-   "input_fingerprint": "sha256:8a503a032a461a907e11014feda9ec7459739483e4e6fc801b9544e096dde277",
-   "last_success_at": "2026-12-19T16:39:40.854374+00:00",
-   "error": "Source check failed: CoinDesk",
+   "source_checked_at": "2026-12-19T18:01:38.612935+00:00",
+   "input_fingerprint": "sha256:dd1d3291e922d086e30703d7bee50397f3c42b195017902af0d5b55a689f4f68",
+   "last_success_at": "2026-12-19T18:01:38.612935+00:00",
+   "error": "Source check failed: Bloomberg (via Google News), CoinDesk",
    "tickers": [
     {
      "symbol": "ZURN.SW",
@@ -1306,8 +1239,8 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 231,
-   "new_count": 6
+   "candidate_count": 158,
+   "new_count": 3
   },
   "media": {
    "briefing": "",
@@ -1425,10 +1358,10 @@
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-12-19T16:39:40.854374+00:00",
+   "source_checked_at": "2026-12-19T18:01:38.612935+00:00",
    "candidate_count": 11,
    "new_count": 0
   }
  },
- "scheduled_slot": "2026-12-19T12:00:00Z"
+ "scheduled_slot": "2026-12-19T18:00:00.000Z"
 }
