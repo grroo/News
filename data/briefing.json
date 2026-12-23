@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261223T131721986234Z",
- "generated_at": "2026-12-23T13:17:21.986234+00:00",
- "generated_local": "Wed 23 Dec 2026, 14:17",
- "source_checked_at": "2026-12-23T13:17:21.986234+00:00",
+ "edition_id": "ed-20261223T180129109333Z",
+ "generated_at": "2026-12-23T18:01:29.109333+00:00",
+ "generated_local": "Wed 23 Dec 2026, 19:01",
+ "source_checked_at": "2026-12-23T18:01:29.109333+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-12-23T13:17:21.986234+00:00"
+  "run-2026-12-23T18:01:29.109333+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-12-23T13:17:21.986234+00:00"
+  "completed_at": "2026-12-23T18:01:29.109333+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -33,10 +33,10 @@
    "name": "BBC World",
    "section": "news",
    "status": "ok",
-   "item_count": 26,
+   "item_count": 27,
    "reason": null,
    "failure": null,
-   "parsed_count": 26,
+   "parsed_count": 27,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -134,10 +134,10 @@
    "name": "Topic: AI",
    "section": "news",
    "status": "ok",
-   "item_count": 106,
+   "item_count": 105,
    "reason": null,
    "failure": null,
-   "parsed_count": 106,
+   "parsed_count": 105,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -157,14 +157,19 @@
   {
    "name": "Topic: Zurich Insurance",
    "section": "news",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Topic: reinsurance",
@@ -193,23 +198,28 @@
   {
    "name": "Topic: Milano",
    "section": "news",
-   "status": "ok",
-   "item_count": 110,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 110,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Team: PSG",
    "section": "sport",
    "status": "ok",
-   "item_count": 106,
+   "item_count": 108,
    "reason": null,
    "failure": null,
-   "parsed_count": 106,
+   "parsed_count": 108,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -277,11 +287,11 @@
   {
    "name": "L'Équipe",
    "section": "sport",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "Invalid feed XML",
-   "failure": "parse",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 50,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 50,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -398,10 +408,10 @@
    "name": "Bitcoin",
    "section": "finance",
    "status": "ok",
-   "item_count": 19,
+   "item_count": 20,
    "reason": null,
    "failure": null,
-   "parsed_count": 19,
+   "parsed_count": 20,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -410,10 +420,10 @@
    "name": "Ethereum",
    "section": "finance",
    "status": "ok",
-   "item_count": 20,
+   "item_count": 19,
    "reason": null,
    "failure": null,
-   "parsed_count": 20,
+   "parsed_count": 19,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -694,7 +704,7 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.002149,
+  "est_cost_usd": 0.002077,
   "est_month_usd": 0.19,
   "forecast_month_usd": 0.19,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
@@ -704,15 +714,15 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5541,
+    "latency_ms": 4117,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0a2066926dbd8888016b2bc9eabfbc87d1b81a35085a4fc0cf"
+     "resp_0580bdd62db1fe9c016b2c0c7f52c887d28a1271132ebf7d8c"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3281,
-    "output_tokens": 572,
+    "cache_write_tokens": 3128,
+    "output_tokens": 458,
     "reasoning_tokens": 0
    },
    {
@@ -720,44 +730,44 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4399,
+    "latency_ms": 4634,
     "unknown": false,
     "provider_request_ids": [
-     "resp_07babea63de81a91016b2bc9ef95cc87d1ab02bfa053eac818"
+     "resp_0e5216877b97f347016b2c0c82b85c87d2b02298d72e1519ae"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3472,
-    "output_tokens": 534,
-    "reasoning_tokens": 272
+    "cache_write_tokens": 3635,
+    "output_tokens": 601,
+    "reasoning_tokens": 343
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4095,
+    "latency_ms": 4358,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0ab0d27d493ff29f016b2bc9f3fa5c87d1a32533d3ccc671c5"
+     "resp_05d9942931cd30d7016b2c0c874d3487d2940b0d168958adb9"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3291,
-    "output_tokens": 681,
-    "reasoning_tokens": 156
+    "cache_write_tokens": 3375,
+    "output_tokens": 559,
+    "reasoning_tokens": 150
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 10044,
-  "output_tokens": 1787,
-  "reasoning_tokens": 428,
+  "cache_write_tokens": 10138,
+  "output_tokens": 1618,
+  "reasoning_tokens": 493,
   "recorded_month_to_date": {
    "month_utc": "2026-12",
-   "recorded_runs": 111,
-   "attempts": 333,
-   "known_cost_usd": 0.241809,
+   "recorded_runs": 112,
+   "attempts": 336,
+   "known_cost_usd": 0.243886,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -766,200 +776,181 @@
   "news": {
    "briefing": [
     {
-     "text": "Russia says it will observe a holiday ceasefire, while Ukraine alleges a Russian attempt to strike a Kyiv power-plant dam—two developments to watch against the wider war.",
+     "text": "Oil fell about 3% after President Trump ruled out immediate military action against Iran, easing near-term supply-risk concerns.",
      "sources": [
       {
-       "key": "ed33534268cb2421",
-       "title": "Kremlin says Russia will stick to holiday ceasefire - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5",
+       "key": "7be44a059268d57b",
+       "title": "Oil prices drop about 3% after Trump rules out immediate military action against Iran - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
        "source": "Reuters",
        "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "European equities ended higher, with Milan up 1.1% and Paris, Frankfurt and London also gaining; Italy’s BTP-Bund spread widened to 106.2 basis points.",
+     "sources": [
+      {
+       "key": "f0573d57bb4a4c7d",
+       "title": "Borsa: rialzo pre-natalizio a Milano (+1,1%), balzo di Stellantis",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-rialzo-pre-natalizio-a-milano-11-balzo-di-stellantis_e81e9d98-79cd-4629-bac7-09ea406c26d0.html",
+       "source": "ANSA Top News",
+       "via": null
       },
       {
-       "key": "6ac91213f5acdd13",
-       "title": "Kiev, raid russo ha tentato di colpire diga della centrale di Kiev",
-       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/kiev-raid-russo-ha-tentato-di-colpire-diga-della-centrale-di-kiev_c238b09c-f192-4617-bcf4-247749961e74.html",
+       "key": "02752ef7f9273559",
+       "title": "Lo spread tra Btp e Bund tedeschi chiude in rialzo a 106,2 punti",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/lo-spread-tra-btp-e-bund-tedeschi-chiude-in-rialzo-a-1062-punti_49bce4ec-e17f-44db-bfe2-482cbd6dc708.html",
+       "source": "ANSA Top News",
+       "via": null
+      },
+      {
+       "key": "347704bb75b5a3af",
+       "title": "Borsa: l'Europa sale in chiusura, Parigi +1,07%, Londra +0,97%",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-leuropa-sale-in-chiusura-parigi-107-londra-097_4cfc542e-90b1-435c-8ac7-7e7736c8b3d1.html",
        "source": "ANSA Top News",
        "via": null
       }
      ]
     },
     {
-     "text": "The dollar is near a 21-month high ahead of the final US inflation reading of the year, a potential market catalyst.",
+     "text": "North American insurers are increasing reinsurance purchases, according to Aon, a notable signal for renewal demand and reinsurance capacity.",
      "sources": [
       {
-       "key": "8332707fa18e9f0b",
-       "title": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+       "key": "e0b4efc7e1acb0b9",
+       "title": "North American insurers step up reinsurance buying, says Aon - Intelligent Insurer",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ2xaTXVSTGVEUHNKVUVibUhtcWZxa0I3amFLT1hkaG12QlAydDIybFFOXzR6UzdyMFdDMUVfanZPNUFoSUtabzdaMlJ0NXg4cUl5LXVhdzlwa2RZWXp2aExmT0hPaUoxOU5ZcVpUeXB6SkpKZnJGd0dUdDVQTzZXSWxOZXp1WG44NHZ3c1RNcTg4Y2xIUzR5OUtn?oc=5",
+       "source": "Intelligent Insurer",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "A proposed $38 billion acquisition of Imperial Brands has received a higher, described-as-final offer from Altria and Japan Tobacco.",
+     "sources": [
+      {
+       "key": "5ee5468de21150f5",
+       "title": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
        "source": "Reuters",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "European shares are trading near record highs, with investors focused on US inflation; Milan was up 1.2% at midday.",
+     "text": "A Russian strike reportedly damaged a building at the International Committee of the Red Cross’s Kyiv premises; no injuries were reported.",
      "sources": [
       {
-       "key": "9bdd7670a656744f",
-       "title": "Borsa: Europa sui massimi a meta' seduta con occhi su inflazione Usa, Milano +1,2% - Il Sole 24 ORE",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCMm4tSGZzM2xpZThibUVvVGpkcm5YQ2EwdFd0cE5mRE1RWktJMUhmSUMtMzNnWEtaZ2R1cVVWbEpMRk1tdUZfY1BZNnJra25hcmhleGNEOVFBa2V0UEFDempkZ3haLXpwZGpNREhMVXNWM1ZU?oc=5",
-       "source": "Il Sole 24 ORE",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "The ECB is advising households to keep cash at home amid fears of cyberattacks, highlighting concern about payment-system resilience.",
-     "sources": [
-      {
-       "key": "7d43fe73378a3a3d",
-       "title": "European Central Bank advises keeping cash at home amid cyberattack fears - The Connexion",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVlN2enVCaWgtVWJHWWtkODUtRzBMMzF0S1pOZ2poc2ROakMzbWFDTENTRFlrV1kwa2VMZ1dUR213elJzeklpMGNhSU55M09HcnRZc0Nhb0QyaVdsVlg0d2ZkaDhlUExBRjMzR1JYbTlycEJVcFp5WlZ0SXhXSGlPX092NGVnVTQ3VnpxdUt5X19jQ1I3ZHNLZng4SFlId0VTR1NPZTFjMXFLQzdEa3NLd1UzWUE1Y0Zia1E?oc=5",
-       "source": "The Connexion",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Farmers Insurance has secured $525 million in multi-year reinsurance through its largest catastrophe bond, a notable risk-transfer transaction.",
-     "sources": [
-      {
-       "key": "9995531a2f838029",
-       "title": "Farmers Insurance secures $525m multi-year reinsurance with largest cat bond - Reinsurance News",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb0N1MmJKV2F2dDdsa1pPbG9jZ2xHUm5zQ0JaWkF4S2cxeXFCYzF3ckltM1A1ZTVpZ2xfTENONE1mS005bjk5NG4tcHhSZ1NlMFZaLV92dm1rNUxwajRMc3hNRW9nSG1CYVVZRUozTkN0d1ozTzBpS3B5SFo3VlItMldVeXp1SmV0b19lNzJyTG9JbEdzRU82Q3VqX183U0tOZmFqcmlYVTY?oc=5",
-       "source": "Reinsurance News",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "A Reuters report says a Finnish fighter jet shot down a suspected unmanned aircraft, raising a security concern on NATO’s northern flank.",
-     "sources": [
-      {
-       "key": "3a290707c869e6cf",
-       "title": "Finland fighter jet shoots down suspected 'unmanned aircraft' - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
+       "key": "8c332b4147ee4728",
+       "title": "Kiev, 'raid russo contro sede del Comitato internazionale della Croce Rossa a Kiev'",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/kiev-raid-russo-contro-sede-del-comitato-internazionale-della-croce_a7b71fc0-a72f-444e-9da7-24e9569ad7a3.html",
+       "source": "ANSA Top News",
+       "via": null
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/kiev-raid-russo-ha-tentato-di-colpire-diga-della-centrale-di-kiev_c238b09c-f192-4617-bcf4-247749961e74.html",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-23T17:28:21+00:00",
+     "new": true,
+     "key": "7be44a059268d57b",
+     "title": "Oil falls after Trump rules out immediate Iran action",
+     "summary": "Oil prices dropped about 3% after Trump ruled out immediate military action against Iran."
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-rialzo-pre-natalizio-a-milano-11-balzo-di-stellantis_e81e9d98-79cd-4629-bac7-09ea406c26d0.html",
      "source": "ANSA Top News",
      "feed_name": "ANSA Top News",
      "via": null,
-     "published": "2026-12-23T12:29:10+00:00",
+     "published": "2026-12-23T17:27:32+00:00",
      "new": true,
-     "key": "6ac91213f5acdd13",
-     "title": "Ukraine says Russian raid targeted Kyiv power-plant dam",
-     "summary": "Ukraine’s foreign minister said a Russian raid attempted to hit a dam at the Kyiv power plant, warning of humanitarian risks."
+     "key": "f0573d57bb4a4c7d",
+     "title": "Milan shares rise 1.1% in pre-Christmas session",
+     "summary": "Milan’s market rose 1.1%, with gains in Unipol, Fincantieri and other shares."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-23T12:44:05+00:00",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/lo-spread-tra-btp-e-bund-tedeschi-chiude-in-rialzo-a-1062-punti_49bce4ec-e17f-44db-bfe2-482cbd6dc708.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-23T17:26:46+00:00",
      "new": true,
-     "key": "ed33534268cb2421",
-     "title": "Russia says it will observe holiday ceasefire",
-     "summary": "The Kremlin said Russia would stick to a ceasefire over the holiday period."
+     "key": "02752ef7f9273559",
+     "title": "Italy’s BTP-Bund spread closes higher at 106.2 basis points",
+     "summary": "The spread rose to 106.2 basis points as the Italian 10-year yield gained 3.8 points to 4.32%."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-23T12:21:27+00:00",
-     "new": true,
-     "key": "8332707fa18e9f0b",
-     "title": "Dollar near 21-month high ahead of US inflation data",
-     "summary": "The dollar was near a 21-month high before the year’s final US inflation data."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCMm4tSGZzM2xpZThibUVvVGpkcm5YQ2EwdFd0cE5mRE1RWktJMUhmSUMtMzNnWEtaZ2R1cVVWbEpMRk1tdUZfY1BZNnJra25hcmhleGNEOVFBa2V0UEFDempkZ3haLXpwZGpNREhMVXNWM1ZU?oc=5",
-     "source": "Il Sole 24 ORE",
-     "feed_name": "Topic: Milano",
-     "via": "Google News",
-     "published": "2026-12-23T12:36:20+00:00",
-     "new": true,
-     "key": "9bdd7670a656744f",
-     "title": "European stocks near record highs; Milan rises 1.2%",
-     "summary": "European equities traded near record highs as investors awaited US inflation data, with Milan up 1.2% at midday."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVlN2enVCaWgtVWJHWWtkODUtRzBMMzF0S1pOZ2poc2ROakMzbWFDTENTRFlrV1kwa2VMZ1dUR213elJzeklpMGNhSU55M09HcnRZc0Nhb0QyaVdsVlg0d2ZkaDhlUExBRjMzR1JYbTlycEJVcFp5WlZ0SXhXSGlPX092NGVnVTQ3VnpxdUt5X19jQ1I3ZHNLZng4SFlId0VTR1NPZTFjMXFLQzdEa3NLd1UzWUE1Y0Zia1E?oc=5",
-     "source": "The Connexion",
-     "feed_name": "Topic: European Central Bank",
-     "via": "Google News",
-     "published": "2026-12-23T13:02:55+00:00",
-     "new": true,
-     "key": "7d43fe73378a3a3d",
-     "title": "ECB advises households to keep cash amid cyberattack fears",
-     "summary": "The ECB has advised people to keep cash at home amid fears of cyberattacks."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb0N1MmJKV2F2dDdsa1pPbG9jZ2xHUm5zQ0JaWkF4S2cxeXFCYzF3ckltM1A1ZTVpZ2xfTENONE1mS005bjk5NG4tcHhSZ1NlMFZaLV92dm1rNUxwajRMc3hNRW9nSG1CYVVZRUozTkN0d1ozTzBpS3B5SFo3VlItMldVeXp1SmV0b19lNzJyTG9JbEdzRU82Q3VqX183U0tOZmFqcmlYVTY?oc=5",
-     "source": "Reinsurance News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ2xaTXVSTGVEUHNKVUVibUhtcWZxa0I3amFLT1hkaG12QlAydDIybFFOXzR6UzdyMFdDMUVfanZPNUFoSUtabzdaMlJ0NXg4cUl5LXVhdzlwa2RZWXp2aExmT0hPaUoxOU5ZcVpUeXB6SkpKZnJGd0dUdDVQTzZXSWxOZXp1WG44NHZ3c1RNcTg4Y2xIUzR5OUtn?oc=5",
+     "source": "Intelligent Insurer",
      "feed_name": "Topic: reinsurance",
      "via": "Google News",
-     "published": "2026-12-23T13:02:50+00:00",
+     "published": "2026-12-23T17:02:34+00:00",
      "new": true,
-     "key": "9995531a2f838029",
-     "title": "Farmers Insurance secures $525 million catastrophe bond",
-     "summary": "Farmers Insurance secured $525 million in multi-year reinsurance through its largest catastrophe bond."
+     "key": "e0b4efc7e1acb0b9",
+     "title": "North American insurers increase reinsurance purchases, Aon says",
+     "summary": "Aon says North American insurers are stepping up reinsurance buying."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
      "source": "Reuters",
      "feed_name": "Reuters (via Google News)",
      "via": "Google News",
-     "published": "2026-12-23T12:35:26+00:00",
+     "published": "2026-12-23T16:49:30+00:00",
      "new": true,
-     "key": "3a290707c869e6cf",
-     "title": "Finland fighter jet shoots down suspected unmanned aircraft",
-     "summary": "A Finnish fighter jet shot down an aircraft suspected of being unmanned, Reuters reported."
+     "key": "5ee5468de21150f5",
+     "title": "Altria and Japan Tobacco raise Imperial bid to $38 billion",
+     "summary": "Altria and Japan Tobacco submitted a higher, final offer for Imperial valued at $38 billion."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5",
-     "source": "WSJ",
-     "feed_name": "Topic: AI",
-     "via": "Google News",
-     "published": "2026-12-23T13:13:00+00:00",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/kiev-raid-russo-contro-sede-del-comitato-internazionale-della-croce_a7b71fc0-a72f-444e-9da7-24e9569ad7a3.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-23T17:59:52+00:00",
      "new": true,
-     "key": "95e92115a4a5eef3",
-     "title": "Inside Anthropic, humans struggle to keep up with AI agents",
-     "summary": "A Wall Street Journal report examines the challenge of keeping pace with AI agents at Anthropic."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0FKeTFkcGRTdnEyS01OVk1XVzk1X2hjR2Q0VDNUWGk1Sjk3MW1xbWoyZVR2dGI5MnpyNVpYMkhWX2pQa05lNXpKNk5hOU5wOWhOTmlqYm5mcHdyN2ZrbFR4bjNvUkQ5YVlCcU1nOXB2MG0wYWFYdTZVQ05NbG9PbzUzazJtYnBqdzZZWWMyU0F5N2xuZmhkLTJfOGNDOXBQOG8wTHAyY1Q?oc=5",
-     "source": "Reinsurance News",
-     "feed_name": "Topic: reinsurance",
-     "via": "Google News",
-     "published": "2026-12-23T12:33:45+00:00",
-     "new": true,
-     "key": "fa00b77285c5f5d4",
-     "title": "Mapfre announces restructuring and senior appointments",
-     "summary": "Mapfre announced a corporate restructuring and senior management appointments."
+     "key": "8c332b4147ee4728",
+     "title": "Kyiv reports Russian strike on Red Cross premises",
+     "summary": "Ukraine’s foreign minister said a Russian strike damaged one building at the ICRC’s Kyiv site, with no injuries reported."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-23T13:17:21.986234+00:00",
-   "input_fingerprint": "sha256:ffd2c388c0dff0dadeb4c4c15458225ad220eef8627ed0652f386a5bab8935e6",
-   "last_success_at": "2026-12-23T13:17:21.986234+00:00",
-   "error": "Source check failed: The Guardian World",
-   "candidate_count": 420,
-   "new_count": 9
+   "source_checked_at": "2026-12-23T18:01:29.109333+00:00",
+   "input_fingerprint": "sha256:32fdbcd6c50bed59ef775633a9818c368446a074760e21b36b2c47ea232dc436",
+   "last_success_at": "2026-12-23T18:01:29.109333+00:00",
+   "error": "Source check failed: The Guardian World, Topic: Zurich Insurance, Topic: Milano",
+   "candidate_count": 349,
+   "new_count": 6
   },
   "sport": {
    "briefing": [
     {
-     "text": "Concarneau–PSG will be played at Guingamp’s Stade de Roudourou, settling the venue question for their Coupe de France tie.",
+     "text": "Luis Enrique says he currently sees no reason to coach another club, describing PSG as a place where he feels at home; his contract runs until 2030.",
      "sources": [
+      {
+       "key": "d2d8c8549617c1f7",
+       "title": "Luis Enrique ne se voit pas entraîner un autre club pour le moment : « Le PSG est le club où je passerai le plus grand nombre d'années »",
+       "url": "https://www.lequipe.fr/Football/Actualites/Luis-enrique-ne-se-voit-pas-entrainer-un-autre-club-pour-le-moment-le-psg-est-le-club-ou-je-passerai-le-plus-grand-nombre-d-annees/1752939#at_medium=RSS_feeds",
+       "source": "L'Équipe",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "The venue decision for PSG’s Coupe de France tie against Concarneau was due Wednesday morning, with Guingamp previously identified as the likely host.",
+     "sources": [
+      {
+       "key": "d9254ec965fe5df5",
+       "title": "Dénouement imminent pour le stade de Concarneau/PSG",
+       "url": "https://www.culturepsg.com/news/coupes/denouement-imminent-pour-le-stade-de-concarneau-psg/62003",
+       "source": "CulturePSG",
+       "via": null
+      },
       {
        "key": "5286cb0915ce5d0e",
        "title": "Un ancien stade de Champions League pour Concarneau/PSG",
@@ -970,154 +961,137 @@
      ]
     },
     {
-     "text": "France international prop Hassane Kolingar has ended his playing career after a second cardiac incident, aged 28.",
+     "text": "Hugo Ekitike’s recovery from an Achilles tendon rupture is progressing more slowly than expected, according to his coach.",
      "sources": [
       {
-       "key": "e395ef8fc73ac7dd",
-       "title": "Rugby. Ancien joueur du RC Vannes, Hassane Kolingar prend sa retraite à 28 ans après un deuxième accident cardiaque - Ouest-France",
-       "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxONlNOcjJ4X2J5bkc1b3JEQVR6WVV4eHhoMHpyTjJiRmFqXzIzeEJPVVo4UTVnTkllelIxU051R1BhYTJkeHVlaG5HeFRweGlVR3BrajVFS000MHV5MjJCUU5fVndEd0dfd2JOZFRFMW5iVzdqWTRHeFpKdHFoTWNJWlo1QzNSalM2Rm1QV08xTHNmaGpLc2RpV2lOME9Ca0w5Wm5DNWhreHRkM2JQbFd4SUF1bXRoMTA1YnpVMHV3ZHZ6MTFDb3RRNDczOUNQTi1GOXVlTWlENnZuSHVlTEFSdnlSTlFjTHFlY0pJTDhyTG5XaXZ5azVfVVBtRDFKU2tqcWMzOGN4ZDYzU2F0eHNYM0FPNHBXTjBVdnBLaU1EREVJVzNheEdj?oc=5",
-       "source": "Ouest-France",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "A report highlights how France’s aerial game has become a strength, with Attissogbé and Bielle-Biarrey standing out against South Africa.",
-     "sources": [
-      {
-       "key": "81efbe246c977361",
-       "title": "Le jeu aérien, une faiblesse devenue une force du XV de France : Attissogbé et Bielle-Biarrey s'envolent devant les Springboks - Rugbynistere",
-       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdmZ4QXFuWDNMZ2VncjFEYWxrZHVFeEFTbWRuUC13OFJDVjcycXgwR2NOYUlOTFBEUTYycEtEdFJkTHAtTy1SZWhOWC1zTnZ6WFE0Rlc2bk1QUGVKWUJiM0xwaXVXRzJUbC1YR3Z4a3ZvQWp3MHVtRjBqN0xaa0FfRTBMTlhab1FDMHY2RFFJc3YxajVyWEk3eWtDRUhqOXdSTDBLTVhfTGZYdHVIZUlfX003YXlBcEJnRVRRS1NLRWpEUEpDeXdXVG1VRGpMeDg5U0Y1MEc3bkxmdnhuTHoxdHBkV2RjMWFmY1FaZ0FZVQ?oc=5",
-       "source": "Rugbynistere",
-       "via": "Google News"
+       "key": "07e324be8aa88865",
+       "title": "La convalescence d'Hugo Ekitike « plus lente que prévu » selon son entraîneur à Liverpool, Andoni Iraola",
+       "url": "https://www.lequipe.fr/Football/Actualites/La-convalescence-d-hugo-ekitike-plus-lente-que-prevu-selon-son-entraineur-a-liverpool-andoni-iraola/1752938#at_medium=RSS_feeds",
+       "source": "L'Équipe",
+       "via": null
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.culturepsg.com/news/club/le-maillot-fumigene-du-psg-se-precise/62007",
+     "url": "https://www.culturepsg.com/news/coupes/denouement-imminent-pour-le-stade-de-concarneau-psg/62003",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-23T10:43:00+00:00",
+     "published": "2026-12-23T07:28:29+00:00",
      "new": true,
-     "key": "b41162288a59c47d",
-     "title": "Le maillot fumigène du PSG se précise",
-     "summary": "Alors qu'un nouveau maillot Jordan Wings va bientôt être dévoilé, le maillot third de la saison 2027/2028 se précise et devrait rendre hommage à la ferveur des supporters parisiens."
+     "key": "d9254ec965fe5df5",
+     "title": "Venue decision expected for Concarneau–PSG",
+     "summary": "The stadium for PSG’s Coupe de France tie against Concarneau was due to be chosen Wednesday morning."
     },
     {
-     "url": "https://www.culturepsg.com/news/reseaux-sociaux/kvara-entraine-son-frere-en-attendant-le-psg/62005",
+     "url": "https://www.culturepsg.com/news/reseaux-sociaux/le-psg-devoile-son-film-de-noel/62009",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-23T09:37:00+00:00",
+     "published": "2026-12-23T16:49:09+00:00",
      "new": true,
-     "key": "660caa038d77e343",
-     "title": "Kvara entraîne son frère, en attendant le PSG ?",
-     "summary": "Khvicha Kvaratskhelia a partagé ces dernières heures des photos avec son petit frère Tornike, qui commence à faire parler de lui et qui est lié à plusieurs cadors européens, dont le PSG."
+     "key": "639e6db3eade4d04",
+     "title": "Le PSG dévoile son film de Noël",
+     "summary": "A quelques heures de Noël, le PSG a dévoilé son (petit) film à ce propos. Une jolie animation mêlant magie du moment et quelques joueurs parisiens bien reconnaissables."
     },
     {
-     "url": "https://www.culturepsg.com/news/coupes/un-ancien-stade-de-champions-league-pour-concarneau-psg/62008",
-     "source": "CulturePSG",
-     "feed_name": "CulturePSG",
+     "url": "https://www.lequipe.fr/Football/Actualites/Luis-enrique-ne-se-voit-pas-entrainer-un-autre-club-pour-le-moment-le-psg-est-le-club-ou-je-passerai-le-plus-grand-nombre-d-annees/1752939#at_medium=RSS_feeds",
+     "source": "L'Équipe",
+     "feed_name": "L'Équipe",
      "via": null,
-     "published": "2026-12-23T11:07:00+00:00",
-     "new": false,
-     "key": "5286cb0915ce5d0e",
-     "title": "Concarneau–PSG to be played at Guingamp",
-     "summary": "The Coupe de France tie between Concarneau and PSG will take place at Guingamp’s Stade de Roudourou."
+     "published": "2026-12-23T17:26:58+00:00",
+     "new": true,
+     "key": "d2d8c8549617c1f7",
+     "title": "Luis Enrique says he feels at home at PSG",
+     "summary": "The PSG coach says he does not currently see himself managing another club and is under contract until 2030."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxONlNOcjJ4X2J5bkc1b3JEQVR6WVV4eHhoMHpyTjJiRmFqXzIzeEJPVVo4UTVnTkllelIxU051R1BhYTJkeHVlaG5HeFRweGlVR3BrajVFS000MHV5MjJCUU5fVndEd0dfd2JOZFRFMW5iVzdqWTRHeFpKdHFoTWNJWlo1QzNSalM2Rm1QV08xTHNmaGpLc2RpV2lOME9Ca0w5Wm5DNWhreHRkM2JQbFd4SUF1bXRoMTA1YnpVMHV3ZHZ6MTFDb3RRNDczOUNQTi1GOXVlTWlENnZuSHVlTEFSdnlSTlFjTHFlY0pJTDhyTG5XaXZ5azVfVVBtRDFKU2tqcWMzOGN4ZDYzU2F0eHNYM0FPNHBXTjBVdnBLaU1EREVJVzNheEdj?oc=5",
-     "source": "Ouest-France",
-     "feed_name": "Team: XV de France rugby",
-     "via": "Google News",
-     "published": "2026-12-23T12:47:31+00:00",
+     "url": "https://www.lequipe.fr/Football/Actualites/La-convalescence-d-hugo-ekitike-plus-lente-que-prevu-selon-son-entraineur-a-liverpool-andoni-iraola/1752938#at_medium=RSS_feeds",
+     "source": "L'Équipe",
+     "feed_name": "L'Équipe",
+     "via": null,
+     "published": "2026-12-23T17:22:50+00:00",
      "new": true,
-     "key": "e395ef8fc73ac7dd",
-     "title": "Hassane Kolingar retires after second cardiac incident",
-     "summary": "The former France international prop has ended his career at 28 after a second cardiac incident."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdmZ4QXFuWDNMZ2VncjFEYWxrZHVFeEFTbWRuUC13OFJDVjcycXgwR2NOYUlOTFBEUTYycEtEdFJkTHAtTy1SZWhOWC1zTnZ6WFE0Rlc2bk1QUGVKWUJiM0xwaXVXRzJUbC1YR3Z4a3ZvQWp3MHVtRjBqN0xaa0FfRTBMTlhab1FDMHY2RFFJc3YxajVyWEk3eWtDRUhqOXdSTDBLTVhfTGZYdHVIZUlfX003YXlBcEJnRVRRS1NLRWpEUEpDeXdXVG1VRGpMeDg5U0Y1MEc3bkxmdnhuTHoxdHBkV2RjMWFmY1FaZ0FZVQ?oc=5",
-     "source": "Rugbynistere",
-     "feed_name": "Team: XV de France rugby",
-     "via": "Google News",
-     "published": "2026-12-23T13:06:00+00:00",
-     "new": true,
-     "key": "81efbe246c977361",
-     "title": "France’s aerial game emerges as a strength",
-     "summary": "A report assesses how Attissogbé and Bielle-Biarrey have helped make France’s aerial game a strength against South Africa."
+     "key": "07e324be8aa88865",
+     "title": "Ekitike’s recovery slower than expected",
+     "summary": "Hugo Ekitike’s coach says the French forward’s recovery from an Achilles tendon rupture is progressing more slowly than expected."
     }
    ],
    "reviewed_count": 35,
-   "state": "degraded",
-   "source_checked_at": "2026-12-23T13:17:21.986234+00:00",
-   "input_fingerprint": "sha256:ae0c4b471c7e5080e673cf4653d5dd56a407bd9994082dfdbbc1a19344df3c8c",
-   "last_success_at": "2026-12-23T13:17:21.986234+00:00",
-   "error": "Source check failed: L'Équipe",
-   "candidate_count": 235,
+   "state": "healthy",
+   "source_checked_at": "2026-12-23T18:01:29.109333+00:00",
+   "input_fingerprint": "sha256:0473b1ea863329b87bf4996c55a1acc6d44bbdfdb5febac30bf13000f79da073",
+   "last_success_at": "2026-12-23T18:01:29.109333+00:00",
+   "candidate_count": 278,
    "new_count": 4
   },
   "finance": {
    "briefing": [
     {
-     "text": "US equity futures were little changed ahead of inflation data, with AI-related concerns still in focus; the session’s direction may hinge on the release.",
+     "text": "French insurance has two notable developments: a January launch is planned for riot coverage, while Les Echos also reports premiums are set to rise again in 2027.",
      "sources": [
       {
-       "key": "3f2451efca72f7e0",
-       "title": "US stock futures steady before inflation data; AI worries in focus - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Wall Street banks expect oil prices to fall in 2027 as Middle Eastern exports return, while refining capacity remains constrained.",
-     "sources": [
-      {
-       "key": "d57d732c29694ab8",
-       "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-       "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
-       "source": "FT",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "Investors see scope for the dollar to wrong-foot bearish positions again in 2027, according to Reuters.",
-     "sources": [
-      {
-       "key": "82d032c274c58254",
-       "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFFzMUkwazRwM0xMa0FpNkduZGNNVnhJbHV2QWFBQVl3N3VwZDRTN25vdVZUbzZGd0lsUVlHRWFxX3VyTmtjVWFscWszMFc5UE9BaE9iRkhHWmt2dnRrZ2dTZXZKNm5QRng1VlRfdFZyWEJKeXZKeTZnbUdBNVluSjdFRWlSbmMxeGNjU1dHRXZVU3ZlRGhnbEsyRFFVUQ?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Toyota and Nissan are reportedly discussing engine supply and a possible capital tie-up, a potentially significant development for the Japanese auto sector.",
-     "sources": [
-      {
-       "key": "995055967f56475e",
-       "title": "Toyota, Nissan in talks on engine supply, capital tie-up, Nikkei says - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV19TUjNkWVhWT1d6UnVaY25aZTJoZjI3N2RWeVJjbVRoeWFuTFduSmJuVk9xbndLdzhlTHFOVVRHUU5pWS1OV2RNeGFJM091OXM1M0t4bnF6bkRzU0Q1eVh2bHBsWkZWWDdYQ0NXX1NyZEwtV3VTNHZYakVtRVUxMG9JWWVuajdCb3N5RFNrUmp0RG9BTXRWNERYOWlCRjVab2hmZlRNSXg?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Eurazeo expects the value of its portfolio on the balance sheet to decline in 2026, a relevant signal for private-market valuations.",
-     "sources": [
-      {
-       "key": "65aa4fb28cae104d",
-       "title": "Eurazeo prévoit une baisse de la valeur de son portefeuille au bilan pour 2026 - Les Echos",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX1RMZU1PY2FiaUs5eVZuS0xuQzZRQXI5T1I2U0hOazdkLVFvRjVIMW5xdGlwbUhmZmNWQnFBa1ByUVUzZmMyeTc4Y3M4cXIyS3VBRk5WVlRfQTN1Q3ZyeDJCR1AycFNNWUY0bUpjenV6N1Q0NXhtV2RMNXFhZFNsS19vSjMtdzdNdk5uZnhTTGtHcjNkRktFc3piN1NLNGk0Y2JUU3p1TFdSeEQzUUtnTll5V04?oc=5",
+       "key": "3f96e7393af54777",
+       "title": "Assurance : la garantie émeutes verra bien le jour en janvier - Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOHh4ZzhSRXRIaXZCSnBzS2EtVEV0NE1EaUItcWJMeE0teWxZcDR5T0lROWJiTW9jU1JLQnY3TkZBZ09MbVZYeUJHQVAzbEk0Tk1SdjE2aXhIVGk5OFlyOHR4NWpaUlVxcnZNMmxkcGRvUEdDbEZIcWQ5NGFTX08zWVRLMF8wTFgtQjU3aDJaUDA2QUJzYk1hMnFJMUEwOFRBLUhZQ3YtQUllQkJGZHZYYWVWeXEzNGJZSU9UZjU0X3YtQ1k?oc=5",
        "source": "Les Echos",
+       "via": "Google News"
+      },
+      {
+       "key": "282820dd082ceeae",
+       "title": "Pourquoi les prix des contrats d'assurance vont à nouveau grimper en 2027 - Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa0l4THB5V3lxdzNzdTNtV1J2Ry1kb19UaktpY1h2VkdzdTMxeXNuZ3NwYXBhNktHVk1pNkZUSlE4aHh1RFlWWFZFNTR0SUdXY1FfY2E5eDBuazBuRzB3bV9UNHVhUno0Y2p3c3F2YXlqOGhxZVd2YjZ1RFhwSkFpR1k4ZXZTYUZxbURQdXNjYW95NTMxdTBDclUwY0o1ejJJY0FMNXlheS0zX1p0Z1Z0VFl5SWVUazFWSy1faEJXZHRBZWc2aEhoMkNBMGNhbjMyajVscg?oc=5",
+       "source": "Les Echos",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Bloomberg flags a $2.1 trillion debt wall facing the weakest borrowers, a potential pressure point for credit markets.",
+     "sources": [
+      {
+       "key": "bdff582c6f2b9f53",
+       "title": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape - Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFV6MVZzYXRtY0hjSmlKMkRxQXVmbnoxTmRNSnF6MjlEeEFESTM3ZXpmNHd6YmpkdWQzdEktMGlwWDVpSmhubGs5cDlyRkhCN3NnU0VLSmhScUEtUUNMRjBOWk1pcXUxYnpQeW4zbU5oSURfc3lnc2VOZldTWU01QkUwdHZRaXJpQzMxcDVJTGlxdW1fSFB0U2xjSmdvdzk3T2VORmN5YnlNTEZnQkRubmlMOTZWWTNpeFJJ?oc=5",
+       "source": "Bloomberg.com",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Markets were waiting for the US PCE inflation release, with futures described as steady ahead of the data.",
+     "sources": [
+      {
+       "key": "226c3f20b77f2131",
+       "title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print - Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+       "source": "Bloomberg.com",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Altria and Japan Tobacco have raised their bid for Imperial to $38 billion and called it a final offer.",
+     "sources": [
+      {
+       "key": "5ee5468de21150f5",
+       "title": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "The FT reports that new AI tools are accelerating cyberattacks, a business risk with implications for insurers’ commercial-lines exposure.",
+     "sources": [
+      {
+       "key": "48ac3cf780acabca",
+       "title": "The new AI hacking tools that are accelerating cyber attacks - Financial Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2UtX1dFeENlR3dBYk5TdHUtSlhJWXVtZkZFdUdDNXdpejZaSkU1NXBHdnNYS3BUYVFYQ2hpWVkzMFNfR0xZYlVxNEYxellHMW90MWd6UXFlYTEzRzF0RXJVWV9idWxjWTJWYlpCM3RSSzhDZXNjZkxGS21rV2h3cWxiaHU?oc=5",
+       "source": "Financial Times",
        "via": "Google News"
       }
      ]
@@ -1125,106 +1099,84 @@
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters Business (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-23T10:55:21+00:00",
-     "new": true,
-     "key": "3f2451efca72f7e0",
-     "title": "US stock futures steady before inflation data; AI worries in focus",
-     "summary": "US stock futures were steady ahead of inflation data, with AI concerns also in focus."
-    },
-    {
-     "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2026-12-23T12:00:07+00:00",
-     "new": true,
-     "key": "d57d732c29694ab8",
-     "title": "Oil prices to fall in 2027 as Middle East exports return, banks forecast",
-     "summary": "Wall Street banks expect oil prices to fall in 2027 as Middle Eastern exports return, despite a continuing refining-capacity shortage."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFFzMUkwazRwM0xMa0FpNkduZGNNVnhJbHV2QWFBQVl3N3VwZDRTN25vdVZUbzZGd0lsUVlHRWFxX3VyTmtjVWFscWszMFc5UE9BaE9iRkhHWmt2dnRrZ2dTZXZKNm5QRng1VlRfdFZyWEJKeXZKeTZnbUdBNVluSjdFRWlSbmMxeGNjU1dHRXZVU3ZlRGhnbEsyRFFVUQ?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters Business (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-23T06:48:42+00:00",
-     "new": true,
-     "key": "82d032c274c58254",
-     "title": "Dollar may wrong-foot bears again in 2027, investors say",
-     "summary": "Investors see the dollar potentially wrong-footing bearish positions again in 2027."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV19TUjNkWVhWT1d6UnVaY25aZTJoZjI3N2RWeVJjbVRoeWFuTFduSmJuVk9xbndLdzhlTHFOVVRHUU5pWS1OV2RNeGFJM091OXM1M0t4bnF6bkRzU0Q1eVh2bHBsWkZWWDdYQ0NXX1NyZEwtV3VTNHZYakVtRVUxMG9JWWVuajdCb3N5RFNrUmp0RG9BTXRWNERYOWlCRjVab2hmZlRNSXg?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters Business (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-23T10:12:45+00:00",
-     "new": true,
-     "key": "995055967f56475e",
-     "title": "Toyota and Nissan in talks on engine supply and capital tie-up",
-     "summary": "Toyota and Nissan are discussing engine supply and a possible capital tie-up, according to the Nikkei."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX1RMZU1PY2FiaUs5eVZuS0xuQzZRQXI5T1I2U0hOazdkLVFvRjVIMW5xdGlwbUhmZmNWQnFBa1ByUVUzZmMyeTc4Y3M4cXIyS3VBRk5WVlRfQTN1Q3ZyeDJCR1AycFNNWUY0bUpjenV6N1Q0NXhtV2RMNXFhZFNsS19vSjMtdzdNdk5uZnhTTGtHcjNkRktFc3piN1NLNGk0Y2JUU3p1TFdSeEQzUUtnTll5V04?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOHh4ZzhSRXRIaXZCSnBzS2EtVEV0NE1EaUItcWJMeE0teWxZcDR5T0lROWJiTW9jU1JLQnY3TkZBZ09MbVZYeUJHQVAzbEk0Tk1SdjE2aXhIVGk5OFlyOHR4NWpaUlVxcnZNMmxkcGRvUEdDbEZIcWQ5NGFTX08zWVRLMF8wTFgtQjU3aDJaUDA2QUJzYk1hMnFJMUEwOFRBLUhZQ3YtQUllQkJGZHZYYWVWeXEzNGJZSU9UZjU0X3YtQ1k?oc=5",
      "source": "Les Echos",
      "feed_name": "Les Echos Finance",
      "via": "Google News",
-     "published": "2026-12-23T10:14:15+00:00",
+     "published": "2026-12-23T17:46:41+00:00",
      "new": true,
-     "key": "65aa4fb28cae104d",
-     "title": "Eurazeo expects portfolio value to decline in 2026",
-     "summary": "Eurazeo expects the value of its portfolio on the balance sheet to decline in 2026."
+     "key": "3f96e7393af54777",
+     "title": "France’s riot insurance guarantee set for January",
+     "summary": "Les Echos reports that the planned riot-coverage guarantee will launch in January."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2NqekdENGRXYzJFby1kVUlScVhINVRfLXVVMVMtWTFya211c1QydjZuNXRNYmVLRkIwZDFiUjNoZ3dmWGJnQ1JnTWJicXFiQUZYRGcwUGpFbWtadnVIdy1RUElIdHEyVFdXS2NzdWN1b3pQVE1aTVlwYkxhNl9tbmk2LWZMb1pWcG4td1dpLWFlRFgwUTBxSDhXSUZDSTRudnprYnpHVFdHMHRjOWRpQkRXcw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa0l4THB5V3lxdzNzdTNtV1J2Ry1kb19UaktpY1h2VkdzdTMxeXNuZ3NwYXBhNktHVk1pNkZUSlE4aHh1RFlWWFZFNTR0SUdXY1FfY2E5eDBuazBuRzB3bV9UNHVhUno0Y2p3c3F2YXlqOGhxZVd2YjZ1RFhwSkFpR1k4ZXZTYUZxbURQdXNjYW95NTMxdTBDclUwY0o1ejJJY0FMNXlheS0zX1p0Z1Z0VFl5SWVUazFWSy1faEJXZHRBZWc2aEhoMkNBMGNhbjMyajVscg?oc=5",
+     "source": "Les Echos",
+     "feed_name": "Les Echos Finance",
+     "via": "Google News",
+     "published": "2026-12-23T15:05:09+00:00",
+     "new": true,
+     "key": "282820dd082ceeae",
+     "title": "French insurance premiums set to rise again in 2027",
+     "summary": "Les Echos reports that insurance contract prices are expected to rise again in 2027."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFV6MVZzYXRtY0hjSmlKMkRxQXVmbnoxTmRNSnF6MjlEeEFESTM3ZXpmNHd6YmpkdWQzdEktMGlwWDVpSmhubGs5cDlyRkhCN3NnU0VLSmhScUEtUUNMRjBOWk1pcXUxYnpQeW4zbU5oSURfc3lnc2VOZldTWU01QkUwdHZRaXJpQzMxcDVJTGlxdW1fSFB0U2xjSmdvdzk3T2VORmN5YnlNTEZnQkRubmlMOTZWWTNpeFJJ?oc=5",
      "source": "Bloomberg.com",
      "feed_name": "Bloomberg (via Google News)",
      "via": "Google News",
-     "published": "2026-12-23T11:54:34+00:00",
+     "published": "2026-12-23T16:42:18+00:00",
      "new": true,
-     "key": "a6a4c876589b9f81",
-     "title": "Trump faces pressure over chip-export controls",
-     "summary": "Trump faces competing pressures over chip-export curbs that risk provoking blowback from China and US allies."
+     "key": "bdff582c6f2b9f53",
+     "title": "Weakest borrowers face a $2.1 trillion debt wall",
+     "summary": "Bloomberg reports that the weakest borrowers face $2.1 trillion in debt coming due."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0VhWGM0MkJmSHpEZkVGQ3RvSHA1NlVmMFFydERXTXdIWEZ0WjJidGhnNURoaURWYURTSDVRcTkyaE5IUnV6bkhhYjF4aWVsRXVsbEk1RWRReHRGU0UxR2hvaHNGcVZRT1JKZjJ5a2hEX0EyTExyblEtODJzU3hBOG8yYk5oS01wcGh6TG12alAzV2huY1pySHNEanRFelVZdEVaY0l5Z3IxV1hyWGJsaktuS0M?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
      "source": "Bloomberg.com",
      "feed_name": "Bloomberg (via Google News)",
      "via": "Google News",
-     "published": "2026-12-23T09:36:40+00:00",
+     "published": "2026-12-23T15:25:56+00:00",
      "new": true,
-     "key": "76181fbfa1e889af",
-     "title": "Hong Kong banks take all of HKMA’s debut 10 billion yuan tender",
-     "summary": "Hong Kong banks took all 10 billion yuan offered in the Hong Kong Monetary Authority’s debut tender."
+     "key": "226c3f20b77f2131",
+     "title": "US futures steady ahead of PCE inflation data",
+     "summary": "US stock futures were steady as traders awaited the key PCE inflation report."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUTI5TXZEbVM1TmMzcnNhWm1lZ2V6ZC0zSzJEYXFTS2lXZEFGRUxvTW9PMHpMczRDQl9ScVVma09wT3JkZHpGMkx3X0c0OWRuc0VIQWd6WTFWOGdiZjZUZ3FwTWI3SEpQVEt3c2diZlk4bDgyVWE4Nzhxc1BwdXRrQmhTWGdwV1E2OW1BbDN6aFVqWTJfdVMwTksxSDRYaVdpSTJjc3paREJLcVJ4?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
      "via": "Google News",
-     "published": "2026-12-23T07:25:00+00:00",
+     "published": "2026-12-23T16:49:30+00:00",
      "new": true,
-     "key": "00c3d335d901b5ff",
-     "title": "Philippines plans 62% increase in first-quarter debt sales",
-     "summary": "The Philippines plans to increase first-quarter debt sales by 62%."
+     "key": "5ee5468de21150f5",
+     "title": "Altria and Japan Tobacco raise final Imperial bid to $38 billion",
+     "summary": "Altria and Japan Tobacco raised their bid for Imperial to $38 billion and called it final."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2UtX1dFeENlR3dBYk5TdHUtSlhJWXVtZkZFdUdDNXdpejZaSkU1NXBHdnNYS3BUYVFYQ2hpWVkzMFNfR0xZYlVxNEYxellHMW90MWd6UXFlYTEzRzF0RXJVWV9idWxjWTJWYlpCM3RSSzhDZXNjZkxGS21rV2h3cWxiaHU?oc=5",
+     "source": "Financial Times",
+     "feed_name": "FT (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-23T15:15:26+00:00",
+     "new": true,
+     "key": "48ac3cf780acabca",
+     "title": "AI hacking tools accelerate cyberattacks",
+     "summary": "The Financial Times reports that new AI hacking tools are accelerating cyberattacks."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-23T13:17:21.986234+00:00",
-   "input_fingerprint": "sha256:1aa8dd187f31e228cb879708fdecdbd8f4de9f07b593ec5d8bd3546efefd24c2",
-   "last_success_at": "2026-12-23T13:17:21.986234+00:00",
+   "source_checked_at": "2026-12-23T18:01:29.109333+00:00",
+   "input_fingerprint": "sha256:694f5a7c9fe314b73a75d6a2b9b5b96e61adeff57e36017604c7af04aab7caf5",
+   "last_success_at": "2026-12-23T18:01:29.109333+00:00",
    "error": "Source check failed: CoinDesk",
    "tickers": [
     {
      "symbol": "ZURN.SW",
      "label": "Zurich Insurance",
-     "price": 693.6,
-     "change_pct": 1.29,
+     "price": 694.6,
+     "change_pct": 1.43,
      "currency": "CHF",
      "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1234,8 +1186,8 @@
     {
      "symbol": "SXR8.DE",
      "label": "S&P 500 (iShares Core)",
-     "price": 742.62,
-     "change_pct": 0.69,
+     "price": 742.7,
+     "change_pct": 0.7,
      "currency": "EUR",
      "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1245,8 +1197,8 @@
     {
      "symbol": "XDEW.DE",
      "label": "S&P 500 Equal Weight (Xtrackers)",
-     "price": 112.92,
-     "change_pct": 0.62,
+     "price": 112.86,
+     "change_pct": 0.57,
      "currency": "EUR",
      "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1256,8 +1208,8 @@
     {
      "symbol": "SPYY.DE",
      "label": "MSCI ACWI (SPDR)",
-     "price": 290.0,
-     "change_pct": 0.68,
+     "price": 290.2,
+     "change_pct": 0.75,
      "currency": "EUR",
      "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1267,8 +1219,8 @@
     {
      "symbol": "MEUD.PA",
      "label": "Stoxx Europe 600 (Amundi)",
-     "price": 325.55,
-     "change_pct": 1.15,
+     "price": 325.35,
+     "change_pct": 1.09,
      "currency": "EUR",
      "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1279,7 +1231,7 @@
      "symbol": "AYEM.DE",
      "label": "MSCI EM IMI (iShares)",
      "price": 8.51,
-     "change_pct": 0.26,
+     "change_pct": 0.24,
      "currency": "EUR",
      "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1289,8 +1241,8 @@
     {
      "symbol": "GRID.DE",
      "label": "Smart Grid (First Trust)",
-     "price": 52.03,
-     "change_pct": 0.97,
+     "price": 52.0,
+     "change_pct": 0.91,
      "currency": "EUR",
      "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1300,8 +1252,8 @@
     {
      "symbol": "PPFB.DE",
      "label": "PPFB",
-     "price": 65.43,
-     "change_pct": 0.3,
+     "price": 65.18,
+     "change_pct": -0.07,
      "currency": "EUR",
      "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1311,8 +1263,8 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 47152.81,
-     "change_pct": -1.73,
+     "price": 46879.46,
+     "change_pct": -2.3,
      "currency": "USD",
      "as_of": "2026-12-23T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1322,8 +1274,8 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1518.62,
-     "change_pct": -1.71,
+     "price": 1512.8,
+     "change_pct": -2.08,
      "currency": "USD",
      "as_of": "2026-12-23T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1331,8 +1283,8 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 252,
-   "new_count": 8
+   "candidate_count": 264,
+   "new_count": 6
   },
   "media": {
    "briefing": "",
@@ -1410,10 +1362,10 @@
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-12-23T13:17:21.986234+00:00",
+   "source_checked_at": "2026-12-23T18:01:29.109333+00:00",
    "candidate_count": 7,
    "new_count": 0
   }
  },
- "scheduled_slot": "2026-12-23T12:00:00Z"
+ "scheduled_slot": "2026-12-23T18:00:00.000Z"
 }
