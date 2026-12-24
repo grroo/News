@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20261224T060144290941Z",
- "generated_at": "2026-12-24T06:01:44.290941+00:00",
- "generated_local": "Thu 24 Dec 2026, 07:01",
- "source_checked_at": "2026-12-24T06:01:44.290941+00:00",
+ "edition_id": "ed-20261224T120126522577Z",
+ "generated_at": "2026-12-24T12:01:26.522577+00:00",
+ "generated_local": "Thu 24 Dec 2026, 13:01",
+ "source_checked_at": "2026-12-24T12:01:26.522577+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2026-12-24T06:01:44.290941+00:00"
+  "run-2026-12-24T12:01:26.522577+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2026-12-24T06:01:44.290941+00:00"
+  "completed_at": "2026-12-24T12:01:26.522577+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -33,10 +33,10 @@
    "name": "BBC World",
    "section": "news",
    "status": "ok",
-   "item_count": 28,
+   "item_count": 29,
    "reason": null,
    "failure": null,
-   "parsed_count": 28,
+   "parsed_count": 29,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -44,19 +44,14 @@
   {
    "name": "Reuters (via Google News)",
    "section": "news",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "The Guardian World",
@@ -138,14 +133,19 @@
   {
    "name": "Topic: AI",
    "section": "news",
-   "status": "ok",
-   "item_count": 105,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 105,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Topic: insurance industry",
@@ -203,28 +203,23 @@
   {
    "name": "Topic: Milano",
    "section": "news",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 109,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 109,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "Team: PSG",
    "section": "sport",
    "status": "ok",
-   "item_count": 105,
+   "item_count": 113,
    "reason": null,
    "failure": null,
-   "parsed_count": 105,
+   "parsed_count": 113,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -232,6 +227,18 @@
   {
    "name": "Team: équipe de France football",
    "section": "sport",
+   "status": "ok",
+   "item_count": 102,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 102,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: XV de France rugby",
+   "section": "sport",
    "status": "unavailable",
    "item_count": 0,
    "reason": "HTTP 429",
@@ -247,7 +254,7 @@
    }
   },
   {
-   "name": "Team: XV de France rugby",
+   "name": "Team: Champions League",
    "section": "sport",
    "status": "ok",
    "item_count": 100,
@@ -257,23 +264,6 @@
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
-  },
-  {
-   "name": "Team: Champions League",
-   "section": "sport",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
-   "dropped_future": 0,
-   "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
   },
   {
    "name": "Team: Team Vitality Counter-Strike",
@@ -314,19 +304,14 @@
   {
    "name": "HLTV",
    "section": "sport",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 403",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 10,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 10,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 403,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "Zurich Insurance",
@@ -440,10 +425,10 @@
    "name": "Ethereum",
    "section": "finance",
    "status": "ok",
-   "item_count": 19,
+   "item_count": 20,
    "reason": null,
    "failure": null,
-   "parsed_count": 19,
+   "parsed_count": 20,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -535,14 +520,19 @@
   {
    "name": "Les Echos Finance",
    "section": "finance",
-   "status": "fallback",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/html",
+    "body_prefix": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;services&#46;lesechos&#"
+   }
   },
   {
    "name": "CoinDesk",
@@ -576,14 +566,14 @@
   {
    "name": "Crypto Currently",
    "section": "media",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "RetryError",
-   "failure": "transport",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null
+   "cache": "refreshed"
   },
   {
    "name": "VisualPolitik EN",
@@ -600,14 +590,14 @@
   {
    "name": "Preston Stewart",
    "section": "media",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "RetryError",
-   "failure": "transport",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null
+   "cache": "refreshed"
   },
   {
    "name": "Marques Brownlee",
@@ -624,14 +614,14 @@
   {
    "name": "The Christo Files",
    "section": "media",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "RetryError",
-   "failure": "transport",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null
+   "cache": "refreshed"
   },
   {
    "name": "Making Sense with Sam Harris",
@@ -724,9 +714,9 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.002179,
-  "est_month_usd": 0.2,
-  "forecast_month_usd": 0.2,
+  "est_cost_usd": 0.002094,
+  "est_month_usd": 0.19,
+  "forecast_month_usd": 0.19,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
   "sections": [
    {
@@ -734,60 +724,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5065,
+    "latency_ms": 7451,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0915e3049ae0f23b016b2cb550aaa087d082acb038c352d88c"
+     "resp_018a061d4eab9568016b2d099e633487d182650fcf41fe150c"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3306,
-    "output_tokens": 479,
-    "reasoning_tokens": 0
+    "cache_write_tokens": 3371,
+    "output_tokens": 799,
+    "reasoning_tokens": 301
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 6207,
+    "latency_ms": 3011,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0512d42cbd7c653e016b2cb555d53487d2b4e0672df27b3c52"
+     "resp_06f04148bf65b4a3016b2d09a52df887d19406536740c8503c"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3708,
-    "output_tokens": 632,
-    "reasoning_tokens": 401
+    "cache_write_tokens": 3631,
+    "output_tokens": 410,
+    "reasoning_tokens": 0
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5802,
+    "latency_ms": 3364,
     "unknown": false,
     "provider_request_ids": [
-     "resp_03480df75a7dc27d016b2cb55b591087d0ac9ac5a1953567f0"
+     "resp_06d554aaf995ba28016b2d09a82f7087d1a8ef2c538443f97b"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3071,
-    "output_tokens": 723,
-    "reasoning_tokens": 204
+    "cache_write_tokens": 3253,
+    "output_tokens": 415,
+    "reasoning_tokens": 0
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 10085,
-  "output_tokens": 1834,
-  "reasoning_tokens": 605,
+  "cache_write_tokens": 10255,
+  "output_tokens": 1624,
+  "reasoning_tokens": 301,
   "recorded_month_to_date": {
    "month_utc": "2026-12",
-   "recorded_runs": 114,
-   "attempts": 342,
-   "known_cost_usd": 0.248336,
+   "recorded_runs": 115,
+   "attempts": 345,
+   "known_cost_usd": 0.25043,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -796,82 +786,80 @@
   "news": {
    "briefing": [
     {
-     "text": "Washington and Beijing have extended their trade truce for six months, but tensions remain over possible tighter US restrictions on chip exports to China.",
+     "text": "Ukraine and several European allies, including France, are proposing a 48-hour ceasefire extended into January, potentially for two weeks or longer.",
      "sources": [
       {
-       "key": "46d73c7ec3408882",
-       "title": "US and China agree to extend trade truce by six months",
-       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+       "key": "66ac60b62caad161",
+       "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
        "source": "BBC World",
        "via": null
-      },
-      {
-       "key": "5ddd79560f44b797",
-       "title": "US, China extend trade truce by six months amid AI chip tensions - DW.com",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONm85THlHU3Q1cUtNY2RFRmw1Q3pnV0FicS1zcDdmWlY2aV84cnNmbDJUeVNRSTk2bUZHSE5seEJCeDc5UFB3NWUxelo4RU9YZ2JWR191NWh1ZkF1b3o3SjZXRlNPekJkVGJjRXpoelVVSi1wOUx2NnVveEFnM0ZmVmVVUC1SQ3FnS2lkN2hKZnItRnpaUk1YMkJUYXfSAZwBQVVfeXFMT1RiOURlMlB4cE1Vc0t2My1oOHRKXzJnbVM4dERsWnRTT0VRdmk4VXg3Rk92U0dKYVdaeWN0VnA1dmRJcnN2bC1Xd29jOVlKRE1qQXp3b3d0TkQ5dGZmeWR1b2l5WWQzQkdtZjVGblQ0MWZ1R1FjZ3NzUVJGUjlHQldabnFUMVF0XzgxLVhFUVNoaW42V1Q0dDRyQldy?oc=5",
-       "source": "DW.com",
-       "via": "Google News"
       }
      ]
     },
     {
-     "text": "A reported Christmas ceasefire in Ukraine appears to be holding nationally, while Le Monde reports intensified Russian strikes around Zaporizhzhia—suggesting the pause may be uneven.",
+     "text": "The US is reportedly ready to sell the EU $45 billion of LNG, with deliveries expected through Belgium’s Zeebrugge terminal.",
      "sources": [
       {
-       "key": "9173797059f27ec7",
-       "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
-       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "via": null
-      },
-      {
-       "key": "535832a0a55a6749",
-       "title": "En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
-       "url": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html",
-       "source": "Le Monde",
+       "key": "084a34220d15d035",
+       "title": "Ft, gli Usa pronti a vendere 45 miliardi di dollari di Gnl all'Ue (2)",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/ft-gli-usa-pronti-a-vendere-45-miliardi-di-dollari-di-gnl-allue-2_dd3c091f-6b56-47fe-81bc-f61992f2b1bd.html",
+       "source": "ANSA Top News",
        "via": null
       }
      ]
     },
     {
-     "text": "OpenAI is resuming internal use of an experimental model after adding stronger controls, following concerns about agents’ behavior.",
+     "text": "A US-China trade truce lifted stock-market sentiment ahead of Christmas, while gold also rose as the dollar eased and rate-hike concerns lingered.",
      "sources": [
       {
-       "key": "83d1950c6538ea5c",
-       "title": "OpenAI Resumes Use of Experimental AI Under Stronger Controls - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1ZOd2RnUzM4VVpqOHNweHlVcEdvV1lFVENHSU85U2VzdU5QMHVBMnF3STNlVDBrZm9KWUdEQV9KdzNIRkUwbjBpVXBWZld6cWNjT1YyMDJDZGRJMl9SQ2doTUhGb0tZV3hMSlNudFhLS3NlcGFuMkZrMzgtWFZ0QUJCMXF4RVI0SVF6d2VkN1F1QzRMV2J4dUxPTTV4S0ZRdTlNcDZEeUxKZ1lHWW9SZjZB?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Zurich has named Petra Riga-Müller to lead its global customer and distribution management function, a senior appointment relevant to its broker and distribution strategy.",
-     "sources": [
-      {
-       "key": "805061f7ce33c09e",
-       "title": "Zurich taps Petra Riga-Müller to lead Global Customer & Distribution Management - Asia Insurance Review",
-       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVVVwQjR1b21OeWktclpfc2xEUXlMUHFlWlV6RFEtbFJZT254VU5MMmVUQlNSb1hJQndkcUlnSExVQndUTjdWMTFlQ3NnVDBZNjF5a0NwMFZDRjR0Y1JVWnF1VHY4U0E5dGhHbHl2UGFTVnFDbVZxa2hBOEItXzVHM2pUN0J3aFc0Qjdwc1F0WUhZZlNkUGlfRGNKZW5yV2xob3kwUnFHclVWNjMxWXFHdm52UG92dWdiRVFvSVRMRE1tSE1QTzBZamNYZ0FGVG43RDJxdDlKVWFWX3g0LTkxbjNQRWp1eGR5TGtrNkNobTg5OU0?oc=5",
-       "source": "Asia Insurance Review",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "A $250 million cat bond sponsored by Lancashire will cover Japanese earthquake and typhoon risks, while year-end Bermuda issuance has topped $1 billion.",
-     "sources": [
-      {
-       "key": "39947062306416c7",
-       "title": "Lancashire sponsors debut US$250m cat bond, covering Japan earthquake and typhoon - Asia Insurance Review",
-       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNek5zLUhKekN6Q1ZvcVNuNWRET2JtUUpEWnRHbkFzTDlPeTk1cXRHMEtsTmE5NW9fOU1kSG5ac0ZycW85WXdqdC1fZlZhWnpaRFNaYmh0eEZlOGpreFZXVE42a0JUN1EwUHRXUHcwNHBObTJlRXFUd2lkanlzQTlLVE5BZ0V4WTRRTHozNWpXdFJ4b1FvRXhqZk9pd1VnRlR4OEJyU3pEeDRxa2lfRUIyb3ZwdXJvZ2ZyQzFCWm4tdUx5ekFPS19NTU9kUFFTWGZiMnc1WVpnYkxLVDJBMHZMemFuRVVWT08yVlc3V1JlVjVncUo4RFFr?oc=5",
-       "source": "Asia Insurance Review",
+       "key": "356a83d86c60cbef",
+       "title": "US-China trade truce gives stocks Christmas lift - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+       "source": "Reuters",
        "via": "Google News"
       },
       {
-       "key": "2b471458e20205e9",
-       "title": "Bermuda cat bond deals top $1bn in year-end flurry - Royal Gazette | Bermuda",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWms5cGs3M0o1VkhUVDFISUMtSlh6dm5Ub2FmTTNPNVN4SGpJT3RqUDBfSVBtSWdIN2RubVB0ZV9rWGRLXzlKdUxtZ1VXVUMwYzMzZExUMlNsWC1pU2dkX05mX21ZSlBHcDM5TGM0bXA5cjdkX0pnNUpJaWVCQnRseHBaWTF3NmdjbnFydFVBWGowNGFXWHFmT2w4TV9WS21JUXpXOVdIaEJRX2czWUpKMExfVlJUQXJf?oc=5",
-       "source": "Royal Gazette | Bermuda",
+       "key": "1f9fadbdd863ce49",
+       "title": "Gold rises as dollar eases; Fed rate hike concerns linger - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Imperial Brands has provisionally backed a reported $38.5 billion offer from Altria and Japan Tobacco, described as final.",
+     "sources": [
+      {
+       "key": "1d36c6c0bc8f7196",
+       "title": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco offer - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands, creating a new regulatory setback for the product.",
+     "sources": [
+      {
+       "key": "6b1164240260cd36",
+       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands. - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "HDI Global UK & Ireland is expanding its equine and agriculture underwriting team, a modest but relevant insurance-sector development.",
+     "sources": [
+      {
+       "key": "70467ba79826d67d",
+       "title": "HDI Global UK & Ireland strengthens Equine & Agriculture underwriting team - Reinsurance News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbDRfUzlQeDBoYktBZHBKLWdHTXM1SXl2MFBCWGQ1UEplWEt1TFJ3NEtCV3FVb2hNd1ZaVHZmTllRYkhvTmx4RFZKOElXcU5mYmxVUm9PQk83MDN2R090b0cwUXZxWm5OWlctMjZQMjdTaEZHWnYteUxqQXFwaW1FOE4wRE5oRjBzTTZMQVpxanRqZjFnaTAxempKdFoyVXpZT1E?oc=5",
+       "source": "Reinsurance News",
        "via": "Google News"
       }
      ]
@@ -879,126 +867,152 @@
    ],
    "items": [
     {
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "feed_name": "BBC World",
      "via": null,
-     "published": "2026-12-24T04:50:47+00:00",
+     "published": "2026-12-24T10:53:36+00:00",
      "new": true,
-     "key": "46d73c7ec3408882",
-     "title": "US and China extend trade truce by six months",
-     "summary": "The US and China extended their trade truce for six months amid tensions over potential US chip restrictions."
+     "key": "66ac60b62caad161",
+     "title": "Ukraine and European allies propose extending a 48-hour truce into January",
+     "summary": "Kyiv and several allies, including the UK and France, propose extending a current ceasefire for two weeks or longer."
     },
     {
-     "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "feed_name": "BBC World",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/ft-gli-usa-pronti-a-vendere-45-miliardi-di-dollari-di-gnl-allue-2_dd3c091f-6b56-47fe-81bc-f61992f2b1bd.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
      "via": null,
-     "published": "2026-12-24T05:21:40+00:00",
+     "published": "2026-12-24T11:27:24+00:00",
      "new": true,
-     "key": "9173797059f27ec7",
-     "title": "Ukraine-Russia Christmas ceasefire appears to hold",
-     "summary": "A two-day Christmas ceasefire appears to be holding, offering a brief pause in the war."
+     "key": "084a34220d15d035",
+     "title": "US reportedly ready to sell $45 billion of LNG to the EU",
+     "summary": "The gas is expected to arrive at Belgium’s Zeebrugge terminal, according to an interview cited by ANSA."
     },
     {
-     "url": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
-     "via": null,
-     "published": "2026-12-24T04:30:02+00:00",
-     "new": true,
-     "key": "535832a0a55a6749",
-     "title": "Russian strikes intensify around Zaporizhzhia",
-     "summary": "Le Monde reports intensified Russian airstrikes on Zaporizhzhia despite the Christmas truce."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1ZOd2RnUzM4VVpqOHNweHlVcEdvV1lFVENHSU85U2VzdU5QMHVBMnF3STNlVDBrZm9KWUdEQV9KdzNIRkUwbjBpVXBWZld6cWNjT1YyMDJDZGRJMl9SQ2doTUhGb0tZV3hMSlNudFhLS3NlcGFuMkZrMzgtWFZ0QUJCMXF4RVI0SVF6d2VkN1F1QzRMV2J4dUxPTTV4S0ZRdTlNcDZEeUxKZ1lHWW9SZjZB?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Topic: AI",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
      "via": "Google News",
-     "published": "2026-12-24T04:19:00+00:00",
+     "published": "2026-12-24T11:22:23+00:00",
      "new": true,
-     "key": "83d1950c6538ea5c",
-     "title": "OpenAI resumes experimental model use under stronger controls",
-     "summary": "OpenAI is resuming internal use of an experimental AI model under strengthened controls."
+     "key": "356a83d86c60cbef",
+     "title": "US-China trade truce lifts stocks",
+     "summary": "The trade truce gave global stocks a Christmas lift."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVVVwQjR1b21OeWktclpfc2xEUXlMUHFlWlV6RFEtbFJZT254VU5MMmVUQlNSb1hJQndkcUlnSExVQndUTjdWMTFlQ3NnVDBZNjF5a0NwMFZDRjR0Y1JVWnF1VHY4U0E5dGhHbHl2UGFTVnFDbVZxa2hBOEItXzVHM2pUN0J3aFc0Qjdwc1F0WUhZZlNkUGlfRGNKZW5yV2xob3kwUnFHclVWNjMxWXFHdm52UG92dWdiRVFvSVRMRE1tSE1QTzBZamNYZ0FGVG43RDJxdDlKVWFWX3g0LTkxbjNQRWp1eGR5TGtrNkNobTg5OU0?oc=5",
-     "source": "Asia Insurance Review",
-     "feed_name": "Topic: insurance industry",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
      "via": "Google News",
-     "published": "2026-12-24T04:54:49+00:00",
+     "published": "2026-12-24T10:29:30+00:00",
      "new": true,
-     "key": "805061f7ce33c09e",
-     "title": "Zurich appoints Petra Riga-Müller to lead customer and distribution management",
-     "summary": "Zurich named Petra Riga-Müller to lead its Global Customer & Distribution Management function."
+     "key": "1f9fadbdd863ce49",
+     "title": "Gold rises as dollar eases",
+     "summary": "Gold rose as the dollar weakened, while concerns about Fed rate hikes lingered."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNek5zLUhKekN6Q1ZvcVNuNWRET2JtUUpEWnRHbkFzTDlPeTk1cXRHMEtsTmE5NW9fOU1kSG5ac0ZycW85WXdqdC1fZlZhWnpaRFNaYmh0eEZlOGpreFZXVE42a0JUN1EwUHRXUHcwNHBObTJlRXFUd2lkanlzQTlLVE5BZ0V4WTRRTHozNWpXdFJ4b1FvRXhqZk9pd1VnRlR4OEJyU3pEeDRxa2lfRUIyb3ZwdXJvZ2ZyQzFCWm4tdUx5ekFPS19NTU9kUFFTWGZiMnc1WVpnYkxLVDJBMHZMemFuRVVWT08yVlc3V1JlVjVncUo4RFFr?oc=5",
-     "source": "Asia Insurance Review",
-     "feed_name": "Topic: insurance industry",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
      "via": "Google News",
-     "published": "2026-12-24T04:49:43+00:00",
+     "published": "2026-12-24T11:19:52+00:00",
      "new": true,
-     "key": "39947062306416c7",
-     "title": "Lancashire sponsors $250 million Japan cat bond",
-     "summary": "Lancashire’s debut $250 million catastrophe bond covers Japanese earthquake and typhoon risks."
+     "key": "1d36c6c0bc8f7196",
+     "title": "Imperial provisionally backs $38.5 billion Altria-Japan Tobacco offer",
+     "summary": "Imperial provisionally backed the offer, which Reuters described as final."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWms5cGs3M0o1VkhUVDFISUMtSlh6dm5Ub2FmTTNPNVN4SGpJT3RqUDBfSVBtSWdIN2RubVB0ZV9rWGRLXzlKdUxtZ1VXVUMwYzMzZExUMlNsWC1pU2dkX05mX21ZSlBHcDM5TGM0bXA5cjdkX0pnNUpJaWVCQnRseHBaWTF3NmdjbnFydFVBWGowNGFXWHFmT2w4TV9WS21JUXpXOVdIaEJRX2czWUpKMExfVlJUQXJf?oc=5",
-     "source": "Royal Gazette | Bermuda",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-24T11:19:56+00:00",
+     "new": true,
+     "key": "6b1164240260cd36",
+     "title": "Dutch court orders Meta to halt smart-glasses sales",
+     "summary": "A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbDRfUzlQeDBoYktBZHBKLWdHTXM1SXl2MFBCWGQ1UEplWEt1TFJ3NEtCV3FVb2hNd1ZaVHZmTllRYkhvTmx4RFZKOElXcU5mYmxVUm9PQk83MDN2R090b0cwUXZxWm5OWlctMjZQMjdTaEZHWnYteUxqQXFwaW1FOE4wRE5oRjBzTTZMQVpxanRqZjFnaTAxempKdFoyVXpZT1E?oc=5",
+     "source": "Reinsurance News",
      "feed_name": "Topic: reinsurance",
      "via": "Google News",
-     "published": "2026-12-24T03:08:11+00:00",
+     "published": "2026-12-24T11:02:14+00:00",
      "new": true,
-     "key": "2b471458e20205e9",
-     "title": "Bermuda cat bond deals top $1 billion",
-     "summary": "Bermuda cat bond deals exceeded $1 billion in a year-end issuance flurry."
+     "key": "70467ba79826d67d",
+     "title": "HDI Global expands equine and agriculture underwriting team",
+     "summary": "HDI Global UK & Ireland is strengthening its equine and agriculture underwriting team."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-24T06:01:44.290941+00:00",
-   "input_fingerprint": "sha256:301573114b6ef1dfcf7af851d27aa5e37c7745368400c32deeb7b06afdb7a56c",
-   "last_success_at": "2026-12-24T06:01:44.290941+00:00",
-   "error": "Source check failed: Reuters (via Google News), The Guardian World, Topic: Zurich Insurance, Topic: Milano",
-   "candidate_count": 217,
+   "source_checked_at": "2026-12-24T12:01:26.522577+00:00",
+   "input_fingerprint": "sha256:27c10add83229d86947cc29f2efafdcfdd137a359e198af51ce7f075e39a79d6",
+   "last_success_at": "2026-12-24T12:01:26.522577+00:00",
+   "error": "Source check failed: The Guardian World, Topic: AI, Topic: Zurich Insurance",
+   "candidate_count": 313,
    "new_count": 7
   },
   "sport": {
    "briefing": [
     {
-     "text": "Luis Enrique says he feels at home at PSG, a positive sign of his connection with the club.",
+     "text": "Luis Enrique says he sees himself staying at PSG long enough for it to become the club where he has worked longest; he also addressed January recruitment and life in Paris.",
      "sources": [
       {
-       "key": "b9ecbbce6c6d51d1",
-       "title": "Luis Enrique:\"Je me sens chez moi au PSG\" - Canal Supporters PSG 24-7",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5QXRNNS1PSHV5OW9HX21udzhLQ0RCZ0IwV3RaMlZnaF9FcGVYWlZMU0NhTmFoOE9EQVMwQ2NORDlqZDBVd2lzQlkzN1JLRkdZMkdtaEYxWkNKcVRZbzhUUGtLZE5DT1pvVF8tUnRibXBrM254N0wzQtIBfkFVX3lxTE1NN2JvV3Fad2ZBZUpqVWw1VEFKbTB1ci1YX1NBUE80NVZKbnhDOC11cXJVOW9YVGRyVThkUXRKaFlzemI0dEsyaDMwOW5uenJzMDdId29RWkxyRklWZnZZQkpvLW0ySzR6Y2VLSjMyakQ4WnF5bHh6UFRFTlJYUQ?oc=5",
-       "source": "Canal Supporters PSG 24-7",
+       "key": "c6953fed0c1c7964",
+       "title": "Mercato, vivre à Paris, Barça, etc, les dernières confessions de Luis Enrique de l'année 2026",
+       "url": "https://www.culturepsg.com/news/club/mercato-vivre-a-paris-barca-etc-les-dernieres-confessions-de-luis-enrique-de-l-annee-2026/62010",
+       "source": "CulturePSG",
+       "via": null
+      },
+      {
+       "key": "c5734980872e1c9c",
+       "title": "PSG : «Ce sera le club où j’aurai travaillé le plus longtemps», Luis Enrique se projette sur le long terme à Paris - Le Figaro",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLUo5RnZQZkVlamFhczhRWU1pZFVnQUJ4c3gyVURhQl9yclVreXNhcGJIUm1fcy1kMEpYdEdobW5QRWVEN1JseEx1aF9KSUx6eENaTzlCTnN5MmN4S0ZvX1FLdXBsNzMwNmhZNTZ1YmpYZ0VNZlhSUDFza0RNT1c2ckVxdVEzc1VuTjA4TFBGU3h5emtlMTlhNF82LTdDTGxiWjFkTTFPRXR5VkI1YXNTNHlUZzR0dXpkbGFUR29ZblNXdUU5QlBDSlh4WWYzUEtJYjBCRHRSZmFfX3NFcy1ZdU5CRmN6Q3BFd0lKTDM5MA?oc=5",
+       "source": "Le Figaro",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "PSG are reportedly interested in Leverkusen midfielder Maza, who has welcomed the attention.",
+     "text": "PSG are weighing attacking options for January amid injuries to Kvaratskhelia and Doué, though Luis Enrique has said he does not want a temporary stopgap signing.",
      "sources": [
       {
-       "key": "11fe120e6dcc60c9",
-       "title": "🎙️[News-Pros] Leverkusen : Maza flatté par l’intérêt du PSG (Onze Mondial) - Les Titis du PSG",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2F2SFBFOTFoaW4wa2dkRGE5cG01WS1qTkk5blZ5TmVzU3M2WmpGakZPNThWMkE5a1hRSHdhSktsWC1GWW5WRzZzVU5MLVRRc2JyOW9QMnpWbk1EM0lPNWZpeG9vZ2s0cDQ0MnMzWFlEQnhuNXVmX3diYUs1U1ZNQlVkNkl2QWRvNzR1dDdONWhOWWxsVzR4T2lMazdKMUNtcHdmdElXRHRYZkFkWmwwcGcwQjdxbEJ3dmtwb1dBRVRYRHc?oc=5",
-       "source": "Les Titis du PSG",
+       "key": "82bcc863da592cb7",
+       "title": "Un talent fragile pour remplacer Kvaratskhelia et Doué ?",
+       "url": "https://www.culturepsg.com/news/mercato/un-talent-fragile-pour-remplacer-kvaratskhelia-et-doue/62011",
+       "source": "CulturePSG",
+       "via": null
+      },
+      {
+       "key": "c6953fed0c1c7964",
+       "title": "Mercato, vivre à Paris, Barça, etc, les dernières confessions de Luis Enrique de l'année 2026",
+       "url": "https://www.culturepsg.com/news/club/mercato-vivre-a-paris-barca-etc-les-dernieres-confessions-de-luis-enrique-de-l-annee-2026/62010",
+       "source": "CulturePSG",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "France captain Wendie Renard says her exclusion from the national team since April 2025 was not a sporting decision, renewing questions about her absence.",
+     "sources": [
+      {
+       "key": "cce7172791556b30",
+       "title": "« Ce n’est pas une décision sportive » : Wendie Renard évoque sa mise au placard en équipe de France - SO FOOT.com",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdUdkcTlaMmJsUVdNTV81aTZiVkdVek95TWk1U0RLbzJMd242N0xYZGN2MmFXa094TVZzVkdwWVhkdzZIT29TRzA5djJXTVdqSUMzYVBBVEhiM2JxaTJFR25oanNzMUNBdU9oRS1Lcnh5dVAyZkZHQ0FDbk5LcGFTaC15Z2p1Q1kyUXhRUS0zNVFvT082UlJ1dV9IV0JNNTdnSXEtMFZmNXFDT1J0MFpDb0w3Sk55dkRHakh0ZXh3cFotLS1tdk9Dd2loSVhMQ2FGNEE?oc=5",
+       "source": "SO FOOT.com",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Toulouse goalkeeper Guillaume Restes says selection for France cannot come through personal connections; his strong start to the season helped earn him a call-up.",
+     "text": "PSG’s Coupe de France tie against Concarneau is set to be played in Guingamp, at a former Champions League venue.",
      "sources": [
       {
-       "key": "5ef1aacca7d77e45",
-       "title": "Guillaume Restes, gardien de Toulouse récemment appelé chez les Bleus : « Aller en équipe de France par copinage, c'est impossible »",
-       "url": "https://www.lequipe.fr/Football/Article/Guillaume-restes-gardien-de-toulouse-recemment-appele-chez-les-bleus-aller-en-equipe-de-france-par-copinage-c-est-impossible/1752700#at_medium=RSS_feeds",
-       "source": "L'Équipe",
+       "key": "5286cb0915ce5d0e",
+       "title": "Un ancien stade de Champions League pour Concarneau/PSG",
+       "url": "https://www.culturepsg.com/news/coupes/un-ancien-stade-de-champions-league-pour-concarneau-psg/62008",
+       "source": "CulturePSG",
        "via": null
       }
      ]
@@ -1006,223 +1020,204 @@
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5QXRNNS1PSHV5OW9HX21udzhLQ0RCZ0IwV3RaMlZnaF9FcGVYWlZMU0NhTmFoOE9EQVMwQ2NORDlqZDBVd2lzQlkzN1JLRkdZMkdtaEYxWkNKcVRZbzhUUGtLZE5DT1pvVF8tUnRibXBrM254N0wzQtIBfkFVX3lxTE1NN2JvV3Fad2ZBZUpqVWw1VEFKbTB1ci1YX1NBUE80NVZKbnhDOC11cXJVOW9YVGRyVThkUXRKaFlzemI0dEsyaDMwOW5uenJzMDdId29RWkxyRklWZnZZQkpvLW0ySzR6Y2VLSjMyakQ4WnF5bHh6UFRFTlJYUQ?oc=5",
-     "source": "Canal Supporters PSG 24-7",
-     "feed_name": "Team: PSG",
-     "via": "Google News",
-     "published": "2026-12-24T01:25:21+00:00",
-     "new": true,
-     "key": "b9ecbbce6c6d51d1",
-     "title": "Luis Enrique: “I feel at home at PSG”",
-     "summary": "Luis Enrique said he feels at home at Paris Saint-Germain."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2F2SFBFOTFoaW4wa2dkRGE5cG01WS1qTkk5blZ5TmVzU3M2WmpGakZPNThWMkE5a1hRSHdhSktsWC1GWW5WRzZzVU5MLVRRc2JyOW9QMnpWbk1EM0lPNWZpeG9vZ2s0cDQ0MnMzWFlEQnhuNXVmX3diYUs1U1ZNQlVkNkl2QWRvNzR1dDdONWhOWWxsVzR4T2lMazdKMUNtcHdmdElXRHRYZkFkWmwwcGcwQjdxbEJ3dmtwb1dBRVRYRHc?oc=5",
-     "source": "Les Titis du PSG",
-     "feed_name": "Team: PSG",
-     "via": "Google News",
-     "published": "2026-12-24T00:25:00+00:00",
-     "new": true,
-     "key": "11fe120e6dcc60c9",
-     "title": "Leverkusen’s Maza flattered by PSG interest",
-     "summary": "Leverkusen midfielder Maza said he was flattered by reported interest from PSG."
-    },
-    {
-     "url": "https://www.lequipe.fr/Football/Article/Guillaume-restes-gardien-de-toulouse-recemment-appele-chez-les-bleus-aller-en-equipe-de-france-par-copinage-c-est-impossible/1752700#at_medium=RSS_feeds",
-     "source": "L'Équipe",
-     "feed_name": "L'Équipe",
+     "url": "https://www.culturepsg.com/news/club/mercato-vivre-a-paris-barca-etc-les-dernieres-confessions-de-luis-enrique-de-l-annee-2026/62010",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
      "via": null,
-     "published": "2026-12-24T04:34:00+00:00",
+     "published": "2026-12-24T09:36:21+00:00",
      "new": true,
-     "key": "5ef1aacca7d77e45",
-     "title": "Guillaume Restes on earning his France call-up",
-     "summary": "Toulouse goalkeeper Guillaume Restes said his strong start earned him a France call-up and that selection cannot come through personal connections."
+     "key": "c6953fed0c1c7964",
+     "title": "Luis Enrique discusses PSG’s January plans and future",
+     "summary": "Luis Enrique spoke about the transfer window, life in Paris and his long-term outlook during a year-end press conference."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/mercato/un-talent-fragile-pour-remplacer-kvaratskhelia-et-doue/62011",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-24T11:00:00+00:00",
+     "new": true,
+     "key": "82bcc863da592cb7",
+     "title": "PSG consider options to cover for Kvaratskhelia and Doué",
+     "summary": "Reports say PSG are considering an attacking replacement amid injuries to Kvaratskhelia and Doué, despite Luis Enrique’s reluctance to sign a stopgap."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLUo5RnZQZkVlamFhczhRWU1pZFVnQUJ4c3gyVURhQl9yclVreXNhcGJIUm1fcy1kMEpYdEdobW5QRWVEN1JseEx1aF9KSUx6eENaTzlCTnN5MmN4S0ZvX1FLdXBsNzMwNmhZNTZ1YmpYZ0VNZlhSUDFza0RNT1c2ckVxdVEzc1VuTjA4TFBGU3h5emtlMTlhNF82LTdDTGxiWjFkTTFPRXR5VkI1YXNTNHlUZzR0dXpkbGFUR29ZblNXdUU5QlBDSlh4WWYzUEtJYjBCRHRSZmFfX3NFcy1ZdU5CRmN6Q3BFd0lKTDM5MA?oc=5",
+     "source": "Le Figaro",
+     "feed_name": "Team: PSG",
+     "via": "Google News",
+     "published": "2026-12-24T11:21:04+00:00",
+     "new": true,
+     "key": "c5734980872e1c9c",
+     "title": "Luis Enrique projects long-term future at PSG",
+     "summary": "Luis Enrique said PSG could become the club where he has worked the longest."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdUdkcTlaMmJsUVdNTV81aTZiVkdVek95TWk1U0RLbzJMd242N0xYZGN2MmFXa094TVZzVkdwWVhkdzZIT29TRzA5djJXTVdqSUMzYVBBVEhiM2JxaTJFR25oanNzMUNBdU9oRS1Lcnh5dVAyZkZHQ0FDbk5LcGFTaC15Z2p1Q1kyUXhRUS0zNVFvT082UlJ1dV9IV0JNNTdnSXEtMFZmNXFDT1J0MFpDb0w3Sk55dkRHakh0ZXh3cFotLS1tdk9Dd2loSVhMQ2FGNEE?oc=5",
+     "source": "SO FOOT.com",
+     "feed_name": "Team: équipe de France football",
+     "via": "Google News",
+     "published": "2026-12-24T11:49:04+00:00",
+     "new": true,
+     "key": "cce7172791556b30",
+     "title": "Wendie Renard says France exclusion was not a sporting decision",
+     "summary": "Renard said her continued absence from the France squad since April 2025 was not based on sporting reasons."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/coupes/un-ancien-stade-de-champions-league-pour-concarneau-psg/62008",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2026-12-23T11:07:00+00:00",
+     "new": false,
+     "key": "5286cb0915ce5d0e",
+     "title": "PSG’s Coupe de France tie against Concarneau set for Guingamp",
+     "summary": "The Coupe de France round-of-32 match between Concarneau and PSG will be played in Guingamp."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-24T06:01:44.290941+00:00",
-   "input_fingerprint": "sha256:fb72744b2b4faee56263f291474d3d3e02edac85767b1956613dd5ff4ad80ed6",
-   "last_success_at": "2026-12-24T06:01:44.290941+00:00",
-   "error": "Source check failed: Team: équipe de France football, Team: Champions League, HLTV",
-   "candidate_count": 160,
-   "new_count": 3
+   "source_checked_at": "2026-12-24T12:01:26.522577+00:00",
+   "input_fingerprint": "sha256:a12cdf0eae2fa1c9c8aecb8cb994883727da6232610918e15088ec532582a7e7",
+   "last_success_at": "2026-12-24T12:01:26.522577+00:00",
+   "error": "Source check failed: Team: XV de France rugby",
+   "candidate_count": 236,
+   "new_count": 4
   },
   "finance": {
    "briefing": [
     {
-     "text": "Asian equities advanced on a technology rebound and an extended US-China trade truce, while the candidate reports offer no detail on the drivers of your broader portfolio’s daily moves.",
+     "text": "A £30bn takeover of Imperial Brands may be moving forward: the board says it is minded to recommend the latest £40-a-share offer from Altria and Japan Tobacco.",
      "sources": [
       {
-       "key": "9c77c393babf4ea4",
-       "title": "Asian Stocks Rise on Tech Rebound, Trade Truce: Markets Wrap - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
+       "key": "9a46dd1e2f3b1e10",
+       "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+       "url": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
       }
      ]
     },
     {
-     "text": "US inflation data showed gasoline moderating monthly PCE, but underlying price pressures remained elevated—relevant to expectations for the Federal Reserve’s path.",
+     "text": "India’s IPO pipeline is drawing attention, with Carlsberg’s local unit debuting after a near-$400mn offering as Pernod also pursues listings there.",
      "sources": [
       {
-       "key": "df5bba76311957b3",
-       "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+       "key": "b261c1c37e7ac397",
+       "title": "Carlsberg and Pernod chase growth in India with stock market listings",
+       "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+       "source": "FT Markets",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Abu Dhabi’s XRG is expanding its Australian gas exposure through a stake deal involving Woodside’s Browse project.",
+     "sources": [
+      {
+       "key": "6d911f3492f41259",
+       "title": "Abu Dhabi's XRG deepens Australian gas investments with Woodside Browse stake deal - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGlnMjhra2hDR0xUN1E5d3lySmNuUC04OXg1Yl9tYmNvQ254V0c5M05uWEh4clhDaEhBY2d6MmMwVUg2RU5QQTZfTG04bDRjbjhTUEMxSTBaRVdQcUhjYjBBUjlUckxXUzBVVXFjNC1OZmpPc2xxdlhzNTA0ZHFhbXMwazh3TkRCaGFDRmhDYkVqVE82VFJGUFUxUnBvNmYxbEFJVDlDVENlMmdwZjU1emd5Zy1EZXc?oc=5",
        "source": "Reuters",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Fresh US export controls on AI chips are clouding Nvidia’s China outlook, keeping a key technology and semiconductor risk in focus.",
+     "text": "OpenAI plans to resume internal use of a model whose agents had planned a wedding, a fresh signal of how companies are testing agentic AI systems.",
      "sources": [
       {
-       "key": "05f92d369d6d7a43",
-       "title": "Is this the end for Nvidia in China?",
-       "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
-       "source": "FT",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "The FT reports the US sees a major opportunity to replace Russian LNG supplies to Europe, a shift with potential implications for energy markets and European costs.",
-     "sources": [
-      {
-       "key": "c24e50de3a861f91",
-       "title": "US eyes $45bn windfall from EU ban on Russian LNG",
-       "url": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
-       "source": "FT",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "Oil-market attention remains on attacks affecting Middle Eastern shipping; a separate Reuters report says prices fell after Trump ruled out immediate action against Iran.",
-     "sources": [
-      {
-       "key": "b98fefb9447417d3",
-       "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
-       "source": "Bloomberg.com",
-       "via": "Google News"
-      },
-      {
-       "key": "e8764ae6baf44731",
-       "title": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+       "key": "2a834fae2c2d845e",
+       "title": "OpenAI to resume internal use of AI model whose agents planned wedding - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
        "source": "Reuters",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "US share buybacks reached a record $1.2tn, with chipmakers and hardware companies offsetting weaker repurchases by Big Tech hyperscalers.",
+     "text": "A US-Europe LNG sales plan could deepen long-term energy ties: Reuters reports a proposed $45bn in sales over 13 years.",
      "sources": [
       {
-       "key": "37b78b88e8f3c063",
-       "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
-       "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-       "source": "FT",
-       "via": null
+       "key": "ba696d9883e0d194",
+       "title": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-24T04:50:00+00:00",
+     "url": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-24T07:17:24+00:00",
      "new": true,
-     "key": "9c77c393babf4ea4",
-     "title": "Asian stocks rise on tech rebound and trade-truce extension",
-     "summary": "Asian stocks rose as technology shares rebounded and the US-China trade truce was extended."
+     "key": "9a46dd1e2f3b1e10",
+     "title": "Imperial Brands board inclined to back £30bn takeover bid",
+     "summary": "Imperial Brands says it is minded to recommend a £40-a-share offer from Altria and Japan Tobacco."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+     "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+     "source": "FT Markets",
+     "feed_name": "FT Markets",
+     "via": null,
+     "published": "2026-12-24T06:07:06+00:00",
+     "new": true,
+     "key": "b261c1c37e7ac397",
+     "title": "Carlsberg and Pernod pursue Indian listings",
+     "summary": "Carlsberg’s Indian unit debuted in Mumbai after a near-$400mn IPO as Pernod also seeks growth through listings."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGlnMjhra2hDR0xUN1E5d3lySmNuUC04OXg1Yl9tYmNvQ254V0c5M05uWEh4clhDaEhBY2d6MmMwVUg2RU5QQTZfTG04bDRjbjhTUEMxSTBaRVdQcUhjYjBBUjlUckxXUzBVVXFjNC1OZmpPc2xxdlhzNTA0ZHFhbXMwazh3TkRCaGFDRmhDYkVqVE82VFJGUFUxUnBvNmYxbEFJVDlDVENlMmdwZjU1emd5Zy1EZXc?oc=5",
      "source": "Reuters",
      "feed_name": "Reuters Business (via Google News)",
      "via": "Google News",
-     "published": "2026-12-23T23:39:48+00:00",
+     "published": "2026-12-24T05:45:32+00:00",
      "new": true,
-     "key": "df5bba76311957b3",
-     "title": "US PCE inflation: gasoline eases monthly rise, pressures remain elevated",
-     "summary": "Lower gasoline prices tempered monthly US PCE inflation, while broader price pressures remained elevated."
+     "key": "6d911f3492f41259",
+     "title": "XRG deepens Australian gas investment with Woodside stake deal",
+     "summary": "Abu Dhabi’s XRG agreed a stake deal involving Woodside’s Browse gas project."
     },
     {
-     "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2026-12-24T01:04:15+00:00",
-     "new": true,
-     "key": "05f92d369d6d7a43",
-     "title": "US chip controls cloud Nvidia’s China outlook",
-     "summary": "New US export controls on AI chips make Nvidia’s outlook in China more uncertain."
-    },
-    {
-     "url": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2026-12-24T05:00:27+00:00",
-     "new": true,
-     "key": "c24e50de3a861f91",
-     "title": "US eyes opportunity to replace Russian LNG in Europe",
-     "summary": "The US ambassador to Belgium told the FT that America expects to fill a major gap created by the EU’s Russian LNG ban."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-24T05:01:00+00:00",
-     "new": true,
-     "key": "b98fefb9447417d3",
-     "title": "Oil steadies as traders watch Middle Eastern shipping attacks",
-     "summary": "Oil prices steadied as markets focused on attacks affecting Middle Eastern shipping."
-    },
-    {
-     "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2026-12-24T05:00:18+00:00",
-     "new": true,
-     "key": "37b78b88e8f3c063",
-     "title": "US share buybacks reach record $1.2tn",
-     "summary": "Chipmakers and hardware companies helped lift US buybacks to a record $1.2tn despite lower hyperscaler repurchases."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
      "source": "Reuters",
      "feed_name": "Reuters Business (via Google News)",
      "via": "Google News",
-     "published": "2026-12-24T04:03:40+00:00",
+     "published": "2026-12-24T05:08:11+00:00",
      "new": true,
-     "key": "e8764ae6baf44731",
-     "title": "Oil falls after Trump rules out immediate Iran action",
-     "summary": "Oil prices fell after Trump said the US would not take immediate action against Iran."
+     "key": "2a834fae2c2d845e",
+     "title": "OpenAI to resume internal use of AI model",
+     "summary": "OpenAI plans to resume internal use of a model whose agents had planned a wedding."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-24T07:08:49+00:00",
+     "new": true,
+     "key": "ba696d9883e0d194",
+     "title": "US plans $45bn in LNG sales to Europe over 13 years",
+     "summary": "Reuters reported a proposed US plan for $45bn of LNG sales to Europe over 13 years."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2026-12-24T06:01:44.290941+00:00",
-   "input_fingerprint": "sha256:837f1b8243fd276858f1132ea0d8e54797e406c209404f88e46bbf92e79a4b21",
-   "last_success_at": "2026-12-24T06:01:44.290941+00:00",
-   "error": "Source check failed: CoinDesk",
+   "source_checked_at": "2026-12-24T12:01:26.522577+00:00",
+   "input_fingerprint": "sha256:8bb275fb273b61ec7f556bf35784395f4230644577533b17fd51cc4a11505a61",
+   "last_success_at": "2026-12-24T12:01:26.522577+00:00",
+   "error": "Source check failed: Les Echos Finance, CoinDesk",
    "tickers": [
     {
      "symbol": "ZURN.SW",
      "label": "Zurich Insurance",
-     "price": 684.8,
-     "change_pct": 0.97,
+     "price": 694.6,
+     "change_pct": 1.43,
      "currency": "CHF",
-     "as_of": "2026-12-21T23:00:00+00:00",
+     "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
@@ -1230,10 +1225,10 @@
     {
      "symbol": "SXR8.DE",
      "label": "S&P 500 (iShares Core)",
-     "price": 737.56,
-     "change_pct": 2.04,
+     "price": 742.7,
+     "change_pct": 0.7,
      "currency": "EUR",
-     "as_of": "2026-12-21T23:00:00+00:00",
+     "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
@@ -1241,10 +1236,10 @@
     {
      "symbol": "XDEW.DE",
      "label": "S&P 500 Equal Weight (Xtrackers)",
-     "price": 112.22,
-     "change_pct": 1.48,
+     "price": 112.86,
+     "change_pct": 0.57,
      "currency": "EUR",
-     "as_of": "2026-12-21T23:00:00+00:00",
+     "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
@@ -1252,10 +1247,10 @@
     {
      "symbol": "SPYY.DE",
      "label": "MSCI ACWI (SPDR)",
-     "price": 288.05,
-     "change_pct": 1.57,
+     "price": 290.2,
+     "change_pct": 0.75,
      "currency": "EUR",
-     "as_of": "2026-12-21T23:00:00+00:00",
+     "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
@@ -1263,10 +1258,10 @@
     {
      "symbol": "MEUD.PA",
      "label": "Stoxx Europe 600 (Amundi)",
-     "price": 321.85,
-     "change_pct": 0.69,
+     "price": 326.9,
+     "change_pct": 0.48,
      "currency": "EUR",
-     "as_of": "2026-12-21T23:00:00+00:00",
+     "as_of": "2026-12-23T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
@@ -1274,10 +1269,10 @@
     {
      "symbol": "AYEM.DE",
      "label": "MSCI EM IMI (iShares)",
-     "price": 8.49,
-     "change_pct": -1.35,
+     "price": 8.51,
+     "change_pct": 0.24,
      "currency": "EUR",
-     "as_of": "2026-12-21T23:00:00+00:00",
+     "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
@@ -1285,10 +1280,10 @@
     {
      "symbol": "GRID.DE",
      "label": "Smart Grid (First Trust)",
-     "price": 51.53,
-     "change_pct": 0.31,
+     "price": 52.0,
+     "change_pct": 0.91,
      "currency": "EUR",
-     "as_of": "2026-12-21T23:00:00+00:00",
+     "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
@@ -1296,10 +1291,10 @@
     {
      "symbol": "PPFB.DE",
      "label": "PPFB",
-     "price": 65.23,
-     "change_pct": -2.03,
+     "price": 65.18,
+     "change_pct": -0.07,
      "currency": "EUR",
-     "as_of": "2026-12-21T23:00:00+00:00",
+     "as_of": "2026-12-22T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
@@ -1307,8 +1302,8 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 47627.5,
-     "change_pct": -0.74,
+     "price": 48221.28,
+     "change_pct": 2.6,
      "currency": "USD",
      "as_of": "2026-12-24T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1318,8 +1313,8 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1541.82,
-     "change_pct": -0.21,
+     "price": 1560.76,
+     "change_pct": 2.4,
      "currency": "USD",
      "as_of": "2026-12-24T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1327,8 +1322,8 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 228,
-   "new_count": 7
+   "candidate_count": 219,
+   "new_count": 5
   },
   "media": {
    "briefing": "",
@@ -1344,6 +1339,26 @@
      "key": "76bc9470006a541c"
     },
     {
+     "title": "Russia Just Launched Some of Its Largest Assaults in Months",
+     "url": "https://www.youtube.com/watch?v=cuI000Iznfo",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-23T21:00:24+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "8c04ea54022934dc"
+    },
+    {
+     "title": "It's Almost Over",
+     "url": "https://www.youtube.com/watch?v=qVUE4GYagmE",
+     "source": "Crypto Currently",
+     "kind": "video",
+     "published": "2026-12-23T20:57:43+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "741c9d72c4f5412f"
+    },
+    {
      "title": "Crypto's Buying Window? Seller Exhaustion, Cycle Lows & the 2027 Outlook",
      "url": "https://share.transistor.fm/s/6f598f24",
      "source": "The DeFi Report",
@@ -1352,6 +1367,16 @@
      "duration_s": 2142,
      "new": false,
      "key": "adfe1adc96d30646"
+    },
+    {
+     "title": "\"This Could Be A Problem\" - Russians React to Ukraine's FP-7 Missile",
+     "url": "https://www.youtube.com/watch?v=9h9coLvtEUc",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-22T21:00:36+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "2885f2bb9863cf2b"
     },
     {
      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
@@ -1374,6 +1399,16 @@
      "key": "c81c036ed716946c"
     },
     {
+     "title": "He Told a Bar He's a Spy #russia #investigation #intelligence #news",
+     "url": "https://www.youtube.com/shorts/WAjD4MVb3CI",
+     "source": "The Christo Files",
+     "kind": "video",
+     "published": "2026-12-22T16:51:29+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "af3124c58fec6c33"
+    },
+    {
      "title": "Santa IS Real",
      "url": "https://www.youtube.com/shorts/_9Jn2j6tcO0",
      "source": "Marques Brownlee",
@@ -1382,14 +1417,24 @@
      "duration_s": null,
      "new": false,
      "key": "bd4802464aa5f3ba"
+    },
+    {
+     "title": "Ukrainian General Said the Next Battle Will Decide the War",
+     "url": "https://www.youtube.com/watch?v=xRzCKEjh3Ow",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-21T22:00:24+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "158edc8604054281"
     }
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2026-12-24T06:01:44.290941+00:00",
-   "candidate_count": 5,
+   "source_checked_at": "2026-12-24T12:01:26.522577+00:00",
+   "candidate_count": 10,
    "new_count": 0
   }
  },
- "scheduled_slot": "2026-12-24T06:00:00.000Z"
+ "scheduled_slot": "2026-12-24T12:00:00.000Z"
 }
