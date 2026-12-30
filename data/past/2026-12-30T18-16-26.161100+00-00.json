@@ -1,0 +1,1378 @@
+{
+ "schema_version": 2,
+ "edition_id": "ed-20261230T181626161100Z",
+ "generated_at": "2026-12-30T18:16:26.161100+00:00",
+ "generated_local": "Wed 30 Dec 2026, 19:16",
+ "source_checked_at": "2026-12-30T18:16:26.161100+00:00",
+ "timezone": "Europe/Rome",
+ "schedule": {
+  "timezone": "Europe/Rome",
+  "hours": [
+   7,
+   13,
+   19
+  ],
+  "minute": 0,
+  "grace_minutes": 45
+ },
+ "trigger": "scheduled",
+ "request_ids": [
+  "run-2026-12-30T18:16:26.161100+00:00"
+ ],
+ "quality": {
+  "overall": "degraded"
+ },
+ "refresh": {
+  "outcome": "generated",
+  "completed_at": "2026-12-30T18:16:26.161100+00:00"
+ },
+ "mode": "llm",
+ "model": "gpt-6-luna",
+ "feed_health": [
+  {
+   "name": "BBC World",
+   "section": "news",
+   "status": "ok",
+   "item_count": 32,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 32,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "section": "news",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The Guardian World",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/plain; charset=utf-8",
+    "body_prefix": "Forbidden"
+   }
+  },
+  {
+   "name": "Le Monde",
+   "section": "news",
+   "status": "ok",
+   "item_count": 16,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 16,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "ANSA Top News",
+   "section": "news",
+   "status": "ok",
+   "item_count": 10,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 10,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere della Sera",
+   "section": "news",
+   "status": "ok",
+   "item_count": 69,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 69,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere Esteri",
+   "section": "news",
+   "status": "ok",
+   "item_count": 49,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 49,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere Economia",
+   "section": "news",
+   "status": "ok",
+   "item_count": 23,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 23,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: AI",
+   "section": "news",
+   "status": "ok",
+   "item_count": 103,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 103,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: insurance industry",
+   "section": "news",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: Zurich Insurance",
+   "section": "news",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: reinsurance",
+   "section": "news",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: European Central Bank",
+   "section": "news",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: Milano",
+   "section": "news",
+   "status": "ok",
+   "item_count": 109,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 109,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: PSG",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 102,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 102,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: équipe de France football",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: XV de France rugby",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: Champions League",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: Team Vitality Counter-Strike",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "CulturePSG",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 50,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 50,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "L'Équipe",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 50,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 50,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "HLTV",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 10,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 10,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Zurich Insurance",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 18,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 18,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "S&P 500 (iShares Core)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "S&P 500 Equal Weight (Xtrackers)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "MSCI ACWI (SPDR)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Stoxx Europe 600 (Amundi)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "MSCI EM IMI (iShares)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Smart Grid (First Trust)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 1,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 1,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "PPFB",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Bitcoin",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 20,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 20,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Ethereum",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 20,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 20,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 12,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 12,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT Markets",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 25,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 25,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT (via Google News)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Reuters Business (via Google News)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Bloomberg (via Google News)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "CNBC Markets",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 30,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 30,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Il Sole 24 Ore Finanza",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 9,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 9,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Les Echos Finance",
+   "section": "finance",
+   "status": "fallback",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "CoinDesk",
+   "section": "finance",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=utf-8",
+    "body_prefix": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam"
+   }
+  },
+  {
+   "name": "Wiloo",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Crypto Currently",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "VisualPolitik EN",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Preston Stewart",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Marques Brownlee",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The Christo Files",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Making Sense with Sam Harris",
+   "section": "media",
+   "status": "ok",
+   "item_count": 527,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 527,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The DeFi Report",
+   "section": "media",
+   "status": "ok",
+   "item_count": 52,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 52,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Lex Fridman Podcast",
+   "section": "media",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "response exceeds 2000000 bytes",
+   "failure": "oversize",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Bankless",
+   "section": "media",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "response exceeds 2000000 bytes",
+   "failure": "oversize",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Podcast de CulturePSG",
+   "section": "media",
+   "status": "ok",
+   "item_count": 552,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 552,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Dwarkesh Podcast",
+   "section": "media",
+   "status": "ok",
+   "item_count": 151,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 151,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The Daily Gwei",
+   "section": "media",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  }
+ ],
+ "usage": {
+  "price_table_version": "2026-09-23",
+  "calls": 3,
+  "attempts": 3,
+  "unknown": false,
+  "unreported_cost": false,
+  "est_cost_usd": 0.002237,
+  "est_month_usd": 0.2,
+  "forecast_month_usd": 0.2,
+  "forecast_basis": "3 editions/day x 30, labelled forecast",
+  "sections": [
+   {
+    "section": "news",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 6380,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_058970c728e3f131016b354a80b0bc87d29b5d847b75d198a5"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3337,
+    "output_tokens": 799,
+    "reasoning_tokens": 222
+   },
+   {
+    "section": "sport",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 2725,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_0f492a79c2144f9d016b354a869bb887d2bdf0c9da244064c6"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3659,
+    "output_tokens": 313,
+    "reasoning_tokens": 0
+   },
+   {
+    "section": "finance",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 6620,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_0ce5e3aed1b1bcda016b354a89568887d2a5746993f59548c4"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3479,
+    "output_tokens": 741,
+    "reasoning_tokens": 252
+   }
+  ],
+  "input_tokens": 9,
+  "cached_input_tokens": 0,
+  "cache_write_tokens": 10475,
+  "output_tokens": 1853,
+  "reasoning_tokens": 474,
+  "recorded_month_to_date": {
+   "month_utc": "2026-12",
+   "recorded_runs": 148,
+   "attempts": 444,
+   "known_cost_usd": 0.319386,
+   "unknown_cost_runs": 0,
+   "coverage": "committed runs only; token-priced lower bound, not an invoice"
+  }
+ },
+ "sections": {
+  "news": {
+   "briefing": [
+    {
+     "text": "Washington is working toward another round of Russia–Ukraine peace talks in January, while a Ukrainian drone attack in Russia’s Kursk region reportedly killed 15, underscoring the conflict’s escalation risk.",
+     "sources": [
+      {
+       "key": "040b3222e8089c8b",
+       "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      },
+      {
+       "key": "c21827784cf8933c",
+       "title": "Ukrainian drone attack kills 15 in Russia's border Kursk region, governor says - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "US equities wobbled as an AI-led recovery faded ahead of the release of Federal Reserve minutes; Reuters also flags geopolitical shocks, bonds and AI as key market themes for 2026.",
+     "sources": [
+      {
+       "key": "9a1366b9c12d6fef",
+       "title": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      },
+      {
+       "key": "662c27cbe397af46",
+       "title": "Markets in 2026: Bombs, bonds and bots - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Reinsurer capital rose 5% in 2026, with alternative capital growth accelerating—a relevant signal for reinsurance capacity and competition.",
+     "sources": [
+      {
+       "key": "3012748111d6fa3e",
+       "title": "Reinsurer capital up 5% in 2026 as alternative growth accelerates: Marsh Re, AM Best - Reinsurance News",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYlNqNmFfbTBmcWIwRmw3MVhDdVdMTXlqdWhUUGJxcTJVdDlGZVVLYkVfY1hTdWhjblV4cnFLUTJlN1lWSGN6bUoxS0E3ZU05OEo5VlpQazEyaGFaQ2JXd0R3Z1BYTXpZa19kX1h6cGRudnJDMy00SHk3WDhVeklvSDExQ0pzeGNDQm9qWmRHRTk1RXFNUHRBVTBWUnF4RXpEMFVESjBTVXZBSFlqRnZpbw?oc=5",
+       "source": "Reinsurance News",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Stellantis plans to sell its stake in a US battery joint venture to Samsung SDI for $812 million, a notable portfolio shift in the auto sector.",
+     "sources": [
+      {
+       "key": "d841275cc80a55ab",
+       "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Dutch gas futures edged down 0.2% to €63.91 per megawatt-hour, offering a small energy-market update.",
+     "sources": [
+      {
+       "key": "c906a754bcdb0df0",
+       "title": "Il prezzo del gas è in calo a 63,91 euro al megawattora",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/il-prezzo-del-gas-e-in-calo-a-6391-euro-al-megawattora_4f5eeee8-b421-4320-aa81-c1faa024160a.html",
+       "source": "ANSA Top News",
+       "via": null
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-30T17:11:43+00:00",
+     "new": true,
+     "key": "040b3222e8089c8b",
+     "title": "US working on new round of Russia–Ukraine peace talks in January",
+     "summary": "The Kremlin said the United States is working on another round of Russia–Ukraine peace talks in January."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-30T17:09:38+00:00",
+     "new": true,
+     "key": "c21827784cf8933c",
+     "title": "Ukrainian drone attack kills 15 in Russia’s Kursk region",
+     "summary": "The governor of Russia’s Kursk region said a Ukrainian drone attack killed 15 people."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-30T17:23:42+00:00",
+     "new": true,
+     "key": "9a1366b9c12d6fef",
+     "title": "Wall Street wobbles as AI recovery fades ahead of Fed minutes",
+     "summary": "US stocks wavered as an AI-led recovery fizzled ahead of the Federal Reserve minutes."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-30T17:03:44+00:00",
+     "new": true,
+     "key": "662c27cbe397af46",
+     "title": "Markets in 2026: Bombs, bonds and bots",
+     "summary": "Reuters examines how geopolitical shocks, bonds and AI could shape markets in 2026."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYlNqNmFfbTBmcWIwRmw3MVhDdVdMTXlqdWhUUGJxcTJVdDlGZVVLYkVfY1hTdWhjblV4cnFLUTJlN1lWSGN6bUoxS0E3ZU05OEo5VlpQazEyaGFaQ2JXd0R3Z1BYTXpZa19kX1h6cGRudnJDMy00SHk3WDhVeklvSDExQ0pzeGNDQm9qWmRHRTk1RXFNUHRBVTBWUnF4RXpEMFVESjBTVXZBSFlqRnZpbw?oc=5",
+     "source": "Reinsurance News",
+     "feed_name": "Topic: reinsurance",
+     "via": "Google News",
+     "published": "2026-12-30T17:05:20+00:00",
+     "new": true,
+     "key": "3012748111d6fa3e",
+     "title": "Reinsurer capital up 5% as alternative growth accelerates",
+     "summary": "Marsh Re and AM Best report reinsurer capital rose 5% in 2026 as alternative capital grew."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-30T17:22:29+00:00",
+     "new": true,
+     "key": "d841275cc80a55ab",
+     "title": "Stellantis to sell US battery joint-venture stake to Samsung SDI",
+     "summary": "Stellantis agreed to sell its stake in a US battery joint venture to Samsung SDI for $812 million."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+     "source": "Bloomberg.com",
+     "feed_name": "Topic: AI",
+     "via": "Google News",
+     "published": "2026-12-30T17:11:15+00:00",
+     "new": true,
+     "key": "79a2d6235b40a800",
+     "title": "SpaceX and Tesla lose Anthropic access after alleged model lifting",
+     "summary": "Bloomberg reports SpaceX and Tesla lost access to Anthropic after covertly using its models."
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/il-prezzo-del-gas-e-in-calo-a-6391-euro-al-megawattora_4f5eeee8-b421-4320-aa81-c1faa024160a.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2026-12-30T17:45:02+00:00",
+     "new": true,
+     "key": "c906a754bcdb0df0",
+     "title": "Gas prices edge lower to €63.91 per megawatt-hour",
+     "summary": "Amsterdam gas prices fell 0.2% to €63.91 per megawatt-hour."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2026-12-30T18:16:26.161100+00:00",
+   "input_fingerprint": "sha256:5f087786cec146d21584d95dac8131e184d50fe9dd3bf4b8751545d9c6fe7e55",
+   "last_success_at": "2026-12-30T18:16:26.161100+00:00",
+   "error": "Source check failed: The Guardian World",
+   "candidate_count": 406,
+   "new_count": 8
+  },
+  "sport": {
+   "briefing": [
+    {
+     "text": "PSG’s Coupe de France trip to Concarneau is drawing strong local demand: 7,000 tickets had already been sold, with prices reaching €70 for some seats.",
+     "sources": [
+      {
+       "key": "341821990e42f2dd",
+       "title": "« 7 000 places ont déjà été vendues » : avant le match Concarneau-PSG, l’impatience de retrouver les Thoniers au Roudourou - Le Télégramme",
+       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUjJsU1VyNkpFSklSQWgyZUxJajlzdkJsSXVFdDJqM1c0R3MyOGc5YktuMEVNdGpLZ1F5NjdNTlFwRDN6NC1IcDE3Y0hqMDVSWldkWDdVSTZ2MUNlamRrSk1KSDM2WFZoVnNvVThSNUZvVDhMVUp3ZHZIR083LTNiYmJ1ZDdPVzFScmo3aTB0bWN2Si1SNlRFbldiYlNrMzBXaEgyeEFrYTFJM0pLZzYxOWtCa1Z6S1E5YlQzSXdyNC1Xdmt3Tk5WZkVFdHBSbktmcG12WWxnM1Q1MHJqSE13bW1BUTQ5ZWtGVHpmQk9ncl95bUFDTVJlTXBwaGRaS0lRTEZVRW1yVDVOTWYtSlE?oc=5",
+       "source": "Le Télégramme",
+       "via": "Google News"
+      },
+      {
+       "key": "363545871c7ccf32",
+       "title": "Billets chers ou prix populaires : le dilemme des petits clubs face au PSG, à l'OM et aux cadors de Ligue 1 en Coupe de France",
+       "url": "https://www.lequipe.fr/Football/Article/Billets-chers-ou-prix-populaires-le-dilemme-des-petits-clubs-face-au-psg-a-l-om-et-aux-cadors-de-ligue-1-en-coupe-de-france/1753863#at_medium=RSS_feeds",
+       "source": "L'Équipe",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Khvicha Kvaratskhelia has been named Georgia’s player of the year for the sixth time in his career.",
+     "sources": [
+      {
+       "key": "06bc155d9c574f23",
+       "title": "L'ailier du PSG Khvitcha Kvaratskhelia sacré joueur géorgien de l'année pour la sixième fois de sa carrière - L'Équipe",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN0RKd2U1YTJRc0lIS2l1RVptcUtDUDhxSDVhcllKRXdmRy1pbUR5ai0yZG9pbmxfbXExbXpXYVYwVm1VSDNVQjlXQ1VYQkVHTnVmSUpuNFpucUZuWUo3amV6aHcxX2VqOUVtRjNtaFFnWlJzZl9jamdmWU92RU11LWkweXdLTGJOU0Z3cXRPdl9JQ2VmMURJRDBlenJkNlRoTDNvN05VR3NIWXFRYkV4OEJNVXRQQWs1OW9CYjFxVEFrMTN4WTVKUFZvMUoyNDlhTklzXzRYaGJkUQ?oc=5",
+       "source": "L'Équipe",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "France fly-half Matthieu Jalibert discussed how he found his freedom with Les Bleus; the interview offers a national-team perspective rather than a fresh squad or match update.",
+     "sources": [
+      {
+       "key": "28223226cb739a48",
+       "title": "XV DE FRANCE. « Je pense qu'on a vu le vrai Matthieu » : Jalibert raconte comment il s'est libéré avec les Bleus - Rugbynistere",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZmJFd0p0RHowRlJscWtqRkxZQXpBYXVxY0RIc05FZm5iMHZ2Y2F2TFk1QWU1bVlERmZRRjRpYU5pTmN5XzFZanN5WXg2dHZnTllBTERtbzBxWWtNenFVUDYzMGM3dk9rcXFuT3JKc2V3RDZ4cHZYZy1tNElnbmVWNzVpMjdyUEZwa0tqNkZScl84WjdZci1MeWo4X2t0SlQzSGVXNTZEUjBjUjZaejE5U3VwZVJkUWNNSWpBUl80V3NuLUhxRlJmbi1CN3dJYW5ZXzNhVWpB?oc=5",
+       "source": "Rugbynistere",
+       "via": "Google News"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUjJsU1VyNkpFSklSQWgyZUxJajlzdkJsSXVFdDJqM1c0R3MyOGc5YktuMEVNdGpLZ1F5NjdNTlFwRDN6NC1IcDE3Y0hqMDVSWldkWDdVSTZ2MUNlamRrSk1KSDM2WFZoVnNvVThSNUZvVDhMVUp3ZHZIR083LTNiYmJ1ZDdPVzFScmo3aTB0bWN2Si1SNlRFbldiYlNrMzBXaEgyeEFrYTFJM0pLZzYxOWtCa1Z6S1E5YlQzSXdyNC1Xdmt3Tk5WZkVFdHBSbktmcG12WWxnM1Q1MHJqSE13bW1BUTQ5ZWtGVHpmQk9ncl95bUFDTVJlTXBwaGRaS0lRTEZVRW1yVDVOTWYtSlE?oc=5",
+     "source": "Le Télégramme",
+     "feed_name": "Team: PSG",
+     "via": "Google News",
+     "published": "2026-12-30T17:32:43+00:00",
+     "new": true,
+     "key": "341821990e42f2dd",
+     "title": "Concarneau-PSG draws strong ticket demand",
+     "summary": "Seven thousand tickets had been sold ahead of Concarneau’s Coupe de France match against PSG."
+    },
+    {
+     "url": "https://www.lequipe.fr/Football/Article/Billets-chers-ou-prix-populaires-le-dilemme-des-petits-clubs-face-au-psg-a-l-om-et-aux-cadors-de-ligue-1-en-coupe-de-france/1753863#at_medium=RSS_feeds",
+     "source": "L'Équipe",
+     "feed_name": "L'Équipe",
+     "via": null,
+     "published": "2026-12-30T17:55:00+00:00",
+     "new": true,
+     "key": "363545871c7ccf32",
+     "title": "Concarneau sets some PSG cup tickets at €70",
+     "summary": "Some tickets for Concarneau’s Coupe de France tie with PSG at Guingamp cost up to €70."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN0RKd2U1YTJRc0lIS2l1RVptcUtDUDhxSDVhcllKRXdmRy1pbUR5ai0yZG9pbmxfbXExbXpXYVYwVm1VSDNVQjlXQ1VYQkVHTnVmSUpuNFpucUZuWUo3amV6aHcxX2VqOUVtRjNtaFFnWlJzZl9jamdmWU92RU11LWkweXdLTGJOU0Z3cXRPdl9JQ2VmMURJRDBlenJkNlRoTDNvN05VR3NIWXFRYkV4OEJNVXRQQWs1OW9CYjFxVEFrMTN4WTVKUFZvMUoyNDlhTklzXzRYaGJkUQ?oc=5",
+     "source": "L'Équipe",
+     "feed_name": "Team: PSG",
+     "via": "Google News",
+     "published": "2026-12-30T17:24:42+00:00",
+     "new": true,
+     "key": "06bc155d9c574f23",
+     "title": "Kvaratskhelia named Georgia’s player of the year",
+     "summary": "PSG winger Khvicha Kvaratskhelia won Georgia’s player-of-the-year award for the sixth time."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZmJFd0p0RHowRlJscWtqRkxZQXpBYXVxY0RIc05FZm5iMHZ2Y2F2TFk1QWU1bVlERmZRRjRpYU5pTmN5XzFZanN5WXg2dHZnTllBTERtbzBxWWtNenFVUDYzMGM3dk9rcXFuT3JKc2V3RDZ4cHZYZy1tNElnbmVWNzVpMjdyUEZwa0tqNkZScl84WjdZci1MeWo4X2t0SlQzSGVXNTZEUjBjUjZaejE5U3VwZVJkUWNNSWpBUl80V3NuLUhxRlJmbi1CN3dJYW5ZXzNhVWpB?oc=5",
+     "source": "Rugbynistere",
+     "feed_name": "Team: XV de France rugby",
+     "via": "Google News",
+     "published": "2026-12-30T17:51:00+00:00",
+     "new": true,
+     "key": "28223226cb739a48",
+     "title": "Jalibert reflects on finding his freedom with France",
+     "summary": "Matthieu Jalibert described how he felt liberated while playing for the France rugby team."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "healthy",
+   "source_checked_at": "2026-12-30T18:16:26.161100+00:00",
+   "input_fingerprint": "sha256:d2d84435ec5c3c7333d0ee1f3c2875959a2bffe26081bc96769cbcf4dd1b4b5b",
+   "last_success_at": "2026-12-30T18:16:26.161100+00:00",
+   "candidate_count": 267,
+   "new_count": 4
+  },
+  "finance": {
+   "briefing": [
+    {
+     "text": "Cuba’s president rejected Washington’s demands after US strikes, suggesting the confrontation may persist; the candidates provide no detail on immediate market effects.",
+     "sources": [
+      {
+       "key": "cb9e9a5538ee520a",
+       "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+       "url": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "The Pentagon says China has advanced options for an assault on Taiwan, a geopolitical risk with potential implications for global markets.",
+     "sources": [
+      {
+       "key": "a4105eafdd3eb591",
+       "title": "China advanced options to assault Taiwan, says Pentagon - Financial Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmZDbndNZl9NcmZiQ3lUb3hhMXc3bVJPQ1RIN05GU1VZRHhFU2pESXc3RmdCRlY4OENtWU1mcGV3eEFqX1Y3aUNkcmZGVmFUanA2ckpXdDI0b2pFU0JZRnVWU1FTTU9ZUXRQQ0VJeUNHZGJnU3RMV08tek1KQnpfa0lxVEY?oc=5",
+       "source": "Financial Times",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "UK equities were little changed in thin trading, as consumer-sector gains offset broader caution; the report offers little evidence of a decisive market catalyst.",
+     "sources": [
+      {
+       "key": "42c22240bdb6c502",
+       "title": "FTSE 100 muted as consumer gains offset broader market caution in thin trading - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDFLUXF6eF9sSG5KblIzM0RBWm1Xc1hZd19BQ211bjRVb09fQldBZWRmSm10S3czc3I5c1luM19KMUhGSnVYTVFQSnhWY3VEeU9wd1JrR0w2aEFkMXJKZTJBcklaT3loTW9zcWZzS3ExdUMzQ3A4QzRRYTBhclhQdHhiQklRQjJFVVYyWl9LSV9jZXNUNzZwcW5VeXdjVmNTOHc?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Reuters reports a hack targeting Google’s AI models, highlighting cybersecurity exposure around a major AI business.",
+     "sources": [
+      {
+       "key": "b796b82e280f997d",
+       "title": "What we know about the hack that hit Google's AI models - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Bitcoin funds saw $1.7bn in December outflows as the cryptocurrency struggled to extend its recovery, pointing to weak demand for crypto exposure.",
+     "sources": [
+      {
+       "key": "ab8aa4b965c0ed9f",
+       "title": "Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows",
+       "url": "https://www.cryptoprowl.com/releases/bitcoin-struggles-to-hold-recovery-as-crypto-etfs-record-17b-december-outflows-8572?.tsrc=rss",
+       "source": "Bitcoin",
+       "via": null
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-30T17:46:45+00:00",
+     "new": true,
+     "key": "cb9e9a5538ee520a",
+     "title": "Cuba’s president rejects US demands after strikes",
+     "summary": "Cuba’s president said his government would not capitulate to Washington’s demands after US strikes."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmZDbndNZl9NcmZiQ3lUb3hhMXc3bVJPQ1RIN05GU1VZRHhFU2pESXc3RmdCRlY4OENtWU1mcGV3eEFqX1Y3aUNkcmZGVmFUanA2ckpXdDI0b2pFU0JZRnVWU1FTTU9ZUXRQQ0VJeUNHZGJnU3RMV08tek1KQnpfa0lxVEY?oc=5",
+     "source": "Financial Times",
+     "feed_name": "FT (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-30T15:16:47+00:00",
+     "new": true,
+     "key": "a4105eafdd3eb591",
+     "title": "Pentagon says China has advanced options to assault Taiwan",
+     "summary": "A Pentagon assessment says China has advanced options for an assault on Taiwan."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDFLUXF6eF9sSG5KblIzM0RBWm1Xc1hZd19BQ211bjRVb09fQldBZWRmSm10S3czc3I5c1luM19KMUhGSnVYTVFQSnhWY3VEeU9wd1JrR0w2aEFkMXJKZTJBcklaT3loTW9zcWZzS3ExdUMzQ3A4QzRRYTBhclhQdHhiQklRQjJFVVYyWl9LSV9jZXNUNzZwcW5VeXdjVmNTOHc?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-30T17:32:25+00:00",
+     "new": true,
+     "key": "42c22240bdb6c502",
+     "title": "FTSE 100 muted in thin trading",
+     "summary": "Consumer-sector gains offset broader market caution as the FTSE 100 traded little changed."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-30T15:27:29+00:00",
+     "new": true,
+     "key": "b796b82e280f997d",
+     "title": "What we know about the hack targeting Google’s AI models",
+     "summary": "Reuters reports on a hack that hit Google’s AI models."
+    },
+    {
+     "url": "https://www.cryptoprowl.com/releases/bitcoin-struggles-to-hold-recovery-as-crypto-etfs-record-17b-december-outflows-8572?.tsrc=rss",
+     "source": "Bitcoin",
+     "feed_name": "Bitcoin",
+     "via": null,
+     "published": "2026-12-30T16:01:00+00:00",
+     "new": true,
+     "key": "ab8aa4b965c0ed9f",
+     "title": "Bitcoin struggles as crypto ETFs post December outflows",
+     "summary": "Bitcoin struggled to extend its recovery as crypto ETFs recorded $1.7bn in December outflows."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHdOMTJnQ204bEt5WTc0XzRGUXRoaV93NjBOckMtMGlwcFcxOTFJWmw1c3lpSjRkejRCamloa3FiRkZ1MzhJbDdwUkZRZWNGZEdTOUZjcldFNkY2WGNWX1dDblYxQTZORE9WVkJJRDFvTDBHSEpZSzJwSW5oRXgtWm9VVlRwblVFSVNFOEM0X2VQZF85cVpDWE5qWFcwaE1KQml1ZjUyYVJ5ejZsckxERGIyaXFEQmxyY05fMlNVSi1DLWxzZVo2WnU4MHBaOW8?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2026-12-30T16:32:10+00:00",
+     "new": true,
+     "key": "a78d95895221ce9a",
+     "title": "German prosecutors intensify probe into suspected Russia-led arson plot",
+     "summary": "German prosecutors intensified an investigation into a suspected Russia-led arson plot."
+    },
+    {
+     "url": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-30T15:36:20+00:00",
+     "new": true,
+     "key": "17135c31555eaee6",
+     "title": "Kering CEO apologises over remarks about Gucci customers and staff",
+     "summary": "Kering CEO Luca de Meo apologised after disparaging remarks about Gucci customers and employees."
+    },
+    {
+     "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2026-12-30T15:27:47+00:00",
+     "new": true,
+     "key": "981a1476cb9f948e",
+     "title": "Oil shocks, AI jitters and crypto in 2026 charts",
+     "summary": "The FT reviews how an Iran war, concerns about AI and a crypto crash shaped bonds, gold and currencies."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2026-12-30T18:16:26.161100+00:00",
+   "input_fingerprint": "sha256:6d83f5e69fd0ba03e629bb144791ce1a50238cefaf46407437c890da0d7a490a",
+   "last_success_at": "2026-12-30T18:16:26.161100+00:00",
+   "error": "Source check failed: CoinDesk",
+   "tickers": [
+    {
+     "symbol": "ZURN.SW",
+     "label": "Zurich Insurance",
+     "price": 699.2,
+     "change_pct": 0.03,
+     "currency": "CHF",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "SXR8.DE",
+     "label": "S&P 500 (iShares Core)",
+     "price": 755.94,
+     "change_pct": 0.61,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "XDEW.DE",
+     "label": "S&P 500 Equal Weight (Xtrackers)",
+     "price": 115.04,
+     "change_pct": 0.7,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "SPYY.DE",
+     "label": "MSCI ACWI (SPDR)",
+     "price": 295.0,
+     "change_pct": 0.6,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "MEUD.PA",
+     "label": "Stoxx Europe 600 (Amundi)",
+     "price": 328.35,
+     "change_pct": 0.18,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "AYEM.DE",
+     "label": "MSCI EM IMI (iShares)",
+     "price": 8.67,
+     "change_pct": 0.78,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "GRID.DE",
+     "label": "Smart Grid (First Trust)",
+     "price": 52.98,
+     "change_pct": 0.38,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "PPFB.DE",
+     "label": "PPFB",
+     "price": 64.5,
+     "change_pct": -0.48,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "BTC-USD",
+     "label": "Bitcoin",
+     "price": 48177.2,
+     "change_pct": 0.3,
+     "currency": "USD",
+     "as_of": "2026-12-30T00:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "ETH-USD",
+     "label": "Ethereum",
+     "price": 1549.4,
+     "change_pct": 0.86,
+     "currency": "USD",
+     "as_of": "2026-12-30T00:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    }
+   ],
+   "candidate_count": 255,
+   "new_count": 8
+  },
+  "media": {
+   "briefing": "",
+   "items": [
+    {
+     "title": "The Official Reason for the Cuba Strike Is Thin",
+     "url": "https://www.youtube.com/watch?v=iNFSfw3Yl7k",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-30T18:00:25+00:00",
+     "duration_s": null,
+     "new": true,
+     "key": "31c5cd5ce7f5e3b2"
+    },
+    {
+     "title": "Russia Can No Longer Protect Its Mediterranean Fleet: Ukraine Strikes In Libya | VisualPolitik EN",
+     "url": "https://www.youtube.com/watch?v=AZXa1tIihF8",
+     "source": "VisualPolitik EN",
+     "kind": "video",
+     "published": "2026-12-29T18:51:48+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "5bb29ad320275145"
+    },
+    {
+     "title": "#510 — Intelligence Beyond Our Own",
+     "url": "https://wakingup.libsyn.com/510-intelligence-beyond-our-own",
+     "source": "Making Sense with Sam Harris",
+     "kind": "podcast",
+     "published": "2026-12-29T18:40:00+00:00",
+     "duration_s": 872,
+     "new": false,
+     "key": "d6806d538e2e9205"
+    },
+    {
+     "title": "⚽ Le grand bilan de 2026...",
+     "url": "https://www.youtube.com/watch?v=GYdeVOPQ_5s",
+     "source": "Wiloo",
+     "kind": "video",
+     "published": "2026-12-29T12:11:48+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "05688f213f35ef51"
+    },
+    {
+     "title": "A War 90 Miles From Florida Just Got Very Real",
+     "url": "https://www.youtube.com/watch?v=_ZhXsJMRXrI",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-27T19:00:06+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "e8cb22c1c7e296bb"
+    }
+   ],
+   "reviewed_count": 0,
+   "state": "skipped",
+   "source_checked_at": "2026-12-30T18:16:26.161100+00:00",
+   "candidate_count": 5,
+   "new_count": 1
+  }
+ },
+ "scheduled_slot": "2026-12-30T18:00:00.000Z"
+}
