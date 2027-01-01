@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20270101T060123927698Z",
- "generated_at": "2027-01-01T06:01:23.927698+00:00",
- "generated_local": "Fri 01 Jan 2027, 07:01",
- "source_checked_at": "2027-01-01T06:01:23.927698+00:00",
+ "edition_id": "ed-20270101T120130606749Z",
+ "generated_at": "2027-01-01T12:01:30.606749+00:00",
+ "generated_local": "Fri 01 Jan 2027, 13:01",
+ "source_checked_at": "2027-01-01T12:01:30.606749+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2027-01-01T06:01:23.927698+00:00"
+  "run-2027-01-01T12:01:30.606749+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2027-01-01T06:01:23.927698+00:00"
+  "completed_at": "2027-01-01T12:01:30.606749+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -133,19 +133,14 @@
   {
    "name": "Topic: AI",
    "section": "news",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 102,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 102,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "Topic: insurance industry",
@@ -186,19 +181,14 @@
   {
    "name": "Topic: European Central Bank",
    "section": "news",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "Topic: Milano",
@@ -216,10 +206,10 @@
    "name": "Team: PSG",
    "section": "sport",
    "status": "ok",
-   "item_count": 102,
+   "item_count": 104,
    "reason": null,
    "failure": null,
-   "parsed_count": 102,
+   "parsed_count": 104,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -228,10 +218,10 @@
    "name": "Team: équipe de France football",
    "section": "sport",
    "status": "ok",
-   "item_count": 100,
+   "item_count": 102,
    "reason": null,
    "failure": null,
-   "parsed_count": 100,
+   "parsed_count": 102,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -432,10 +422,10 @@
    "name": "FT",
    "section": "finance",
    "status": "ok",
-   "item_count": 9,
+   "item_count": 11,
    "reason": null,
    "failure": null,
-   "parsed_count": 9,
+   "parsed_count": 11,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -479,14 +469,19 @@
   {
    "name": "Bloomberg (via Google News)",
    "section": "finance",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "CNBC Markets",
@@ -515,19 +510,14 @@
   {
    "name": "Les Echos Finance",
    "section": "finance",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 403",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "fallback",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 403,
-    "content_type": "text/html",
-    "body_prefix": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;services&#46;lesechos&#"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "CoinDesk",
@@ -549,50 +539,50 @@
   {
    "name": "Wiloo",
    "section": "media",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "RetryError",
-   "failure": "transport",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null
+   "cache": "refreshed"
   },
   {
    "name": "Crypto Currently",
    "section": "media",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "RetryError",
-   "failure": "transport",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null
+   "cache": "refreshed"
   },
   {
    "name": "VisualPolitik EN",
    "section": "media",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "RetryError",
-   "failure": "transport",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null
+   "cache": "refreshed"
   },
   {
    "name": "Preston Stewart",
    "section": "media",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "RetryError",
-   "failure": "transport",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null
+   "cache": "refreshed"
   },
   {
    "name": "Marques Brownlee",
@@ -609,14 +599,14 @@
   {
    "name": "The Christo Files",
    "section": "media",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "RetryError",
-   "failure": "transport",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null
+   "cache": "refreshed"
   },
   {
    "name": "Making Sense with Sam Harris",
@@ -709,9 +699,9 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.002007,
-  "est_month_usd": 0.18,
-  "forecast_month_usd": 0.18,
+  "est_cost_usd": 0.002134,
+  "est_month_usd": 0.19,
+  "forecast_month_usd": 0.19,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
   "sections": [
    {
@@ -719,60 +709,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 5190,
+    "latency_ms": 5155,
     "unknown": false,
     "provider_request_ids": [
-     "resp_00fa99b2d95f19f6016b37413aa43c87d28e43b52f9a1e26d5"
+     "resp_0c915546d74628b9016b37959ffd6887d2866432b4ef7b61bb"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3120,
-    "output_tokens": 564,
-    "reasoning_tokens": 0
+    "cache_write_tokens": 3274,
+    "output_tokens": 576,
+    "reasoning_tokens": 191
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 3733,
+    "latency_ms": 3384,
     "unknown": false,
     "provider_request_ids": [
-     "resp_08e8edd7dc070bcb016b37413f430087d2a52b6e5d61f51cec"
+     "resp_0cec57eddfcc4107016b3795a48cf487d2867f025d998fdcf0"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3531,
-    "output_tokens": 509,
-    "reasoning_tokens": 257
+    "cache_write_tokens": 3675,
+    "output_tokens": 519,
+    "reasoning_tokens": 169
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 3520,
+    "latency_ms": 4717,
     "unknown": false,
     "provider_request_ids": [
-     "resp_017dcb18149ecb7c016b374143095487d2b4676435d2bedbd9"
+     "resp_02898fdb4cfb0c90016b3795a7eb0c87d2ad7a9b48385ec76a"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3296,
-    "output_tokens": 454,
-    "reasoning_tokens": 0
+    "cache_write_tokens": 3166,
+    "output_tokens": 642,
+    "reasoning_tokens": 192
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 9947,
-  "output_tokens": 1527,
-  "reasoning_tokens": 257,
+  "cache_write_tokens": 10115,
+  "output_tokens": 1737,
+  "reasoning_tokens": 552,
   "recorded_month_to_date": {
    "month_utc": "2027-01",
-   "recorded_runs": 1,
-   "attempts": 3,
-   "known_cost_usd": 0.002007,
+   "recorded_runs": 2,
+   "attempts": 6,
+   "known_cost_usd": 0.004141,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -781,61 +771,61 @@
   "news": {
    "briefing": [
     {
-     "text": "Washington’s higher tariffs on Canadian cars escalate the trade conflict and could disrupt North American auto supply chains; Ottawa calls the measures unjustified.",
+     "text": "Russia and Ukraine each accused the other of thousands of violations of a New Year truce, underscoring how little respite the conflict has brought.",
      "sources": [
       {
-       "key": "4d60e1f4ee4a8c62",
-       "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
-       "source": "Le Monde",
+       "key": "7c32fbeb01dcd5fe",
+       "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Israeli strikes killed 13 Palestinians in Gaza, according to rescuers, amid near-daily attacks.",
+     "sources": [
+      {
+       "key": "b03f61a693594ed2",
+       "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
        "via": null
       }
      ]
     },
     {
-     "text": "Evergrande’s main property unit has been declared bankrupt by a Chinese court, another step in the unwinding of the developer’s debt crisis.",
+     "text": "New York’s RAISE Act takes effect, bringing major AI companies including OpenAI, Anthropic, Google and Meta under state regulation.",
      "sources": [
       {
-       "key": "eb061eb8bbc3ecf8",
-       "title": "China court declares Evergrande's main property unit bankrupt - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lVYjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA?oc=5",
-       "source": "Reuters",
+       "key": "eb17e44f8722fae6",
+       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 - CNBC",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+       "source": "CNBC",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "South Korea’s exports recorded their strongest year in more than half a century, with the AI boom helping drive growth.",
+     "text": "US states’ new laws will require AI companies to report safety breaches rapidly, adding fresh compliance obligations for the sector.",
      "sources": [
       {
-       "key": "3aa7756299692a41",
-       "title": "South Korea exports post best year in more than half a century on AI boom - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5",
-       "source": "Reuters",
+       "key": "5cace55a7a511c09",
+       "title": "AI giants must rapidly report safety breaches under US states’ new laws - Financial Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUN1X1hrTi00aTZTUnh3ZEkzUTR1SmpybUV1bk9keHpfWGRXbkM4cEN6Y2R1cUE5MlFicnRxMFlqZng4TXZtUlcxd2JwSlBIQkxSbUJSR2Q2cnBRbXVaS3JKeGZrV2hTdFJaZjFrWWgzSWpCNVYzaHlxaE5wM1d2OWwySmo?oc=5",
+       "source": "Financial Times",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Sovereign funds are reducing US exposure as capital shifts toward Asia and AI, a notable signal for global portfolio allocation.",
+     "text": "An avalanche buried a village in Indian-administered Kashmir, killing more than 40 people; rescue operations continue and the toll may rise.",
      "sources": [
       {
-       "key": "a70391ea8dffae70",
-       "title": "Sovereign funds cut US investments as Asia and AI attract more capital - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
-       "source": "Reuters",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "France faces widespread severe-weather alerts for wind and flooding on New Year’s Day, from the Landes to the Somme.",
-     "sources": [
-      {
-       "key": "274e5fb2a6d3985e",
-       "title": "Tempête Eric : vents forts, pluies et inondations attendus le jour de l’An sur une grande partie de la France",
-       "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
-       "source": "Le Monde",
+       "key": "e044c17659b4afc6",
+       "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
        "via": null
       }
      ]
@@ -843,158 +833,122 @@
    ],
    "items": [
     {
-     "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters (via Google News)",
+     "via": "Google News",
+     "published": "2027-01-01T11:16:24+00:00",
+     "new": true,
+     "key": "7c32fbeb01dcd5fe",
+     "title": "Russia and Ukraine trade accusations over New Year truce violations",
+     "summary": "Russia and Ukraine accused each other of thousands of New Year truce violations."
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "feed_name": "BBC World",
      "via": null,
-     "published": "2027-01-01T01:56:56+00:00",
+     "published": "2027-01-01T11:03:29+00:00",
      "new": true,
-     "key": "4d60e1f4ee4a8c62",
-     "title": "US raises tariffs on Canadian cars",
-     "summary": "A new US decree raises tariffs on Canadian-made cars, while Ottawa denounced the measures as unjustified."
+     "key": "b03f61a693594ed2",
+     "title": "Israeli strikes kill 13 Palestinians in Gaza",
+     "summary": "Rescuers said Israeli strikes killed 13 Palestinians in Gaza amid near-daily attacks."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lVYjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+     "source": "CNBC",
+     "feed_name": "Topic: AI",
      "via": "Google News",
-     "published": "2027-01-01T02:17:43+00:00",
+     "published": "2027-01-01T11:00:01+00:00",
      "new": true,
-     "key": "eb061eb8bbc3ecf8",
-     "title": "Evergrande’s main property unit declared bankrupt",
-     "summary": "A Chinese court declared the property unit of embattled developer Evergrande bankrupt."
+     "key": "eb17e44f8722fae6",
+     "title": "New York AI law takes effect for major companies",
+     "summary": "New York’s RAISE Act took effect, covering OpenAI, Anthropic, Google, Meta and other AI companies."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUN1X1hrTi00aTZTUnh3ZEkzUTR1SmpybUV1bk9keHpfWGRXbkM4cEN6Y2R1cUE5MlFicnRxMFlqZng4TXZtUlcxd2JwSlBIQkxSbUJSR2Q2cnBRbXVaS3JKeGZrV2hTdFJaZjFrWWgzSWpCNVYzaHlxaE5wM1d2OWwySmo?oc=5",
+     "source": "Financial Times",
+     "feed_name": "Topic: AI",
      "via": "Google News",
-     "published": "2027-01-01T01:05:51+00:00",
+     "published": "2027-01-01T11:17:08+00:00",
      "new": true,
-     "key": "3aa7756299692a41",
-     "title": "South Korean exports hit 50-year high amid AI boom",
-     "summary": "South Korean exports recorded their strongest year in more than half a century, helped by the AI boom."
+     "key": "5cace55a7a511c09",
+     "title": "AI companies face rapid breach-reporting rules under new US state laws",
+     "summary": "New US state laws require AI companies to report safety breaches rapidly."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2027-01-01T00:05:03+00:00",
-     "new": true,
-     "key": "a70391ea8dffae70",
-     "title": "Sovereign funds cut US investments as Asia and AI attract capital",
-     "summary": "Sovereign funds are reducing US investments while directing more capital toward Asia and AI."
-    },
-    {
-     "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "feed_name": "BBC World",
      "via": null,
-     "published": "2027-01-01T05:29:34+00:00",
+     "published": "2027-01-01T11:53:42+00:00",
      "new": true,
-     "key": "274e5fb2a6d3985e",
-     "title": "Severe winds and flooding expected across France",
-     "summary": "France placed 52 departments under orange wind alerts and seven under orange rain-and-flood alerts."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2027-01-01T03:14:44+00:00",
-     "new": true,
-     "key": "f8ebe6eb58dd9ff8",
-     "title": "Anthropic to audit data practices after privacy incidents",
-     "summary": "Anthropic will audit its data practices and vendor relationships following privacy incidents."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2027-01-01T03:05:02+00:00",
-     "new": true,
-     "key": "9d7dd7197911e675",
-     "title": "Taiwan president responds to Trump remark on China",
-     "summary": "Taiwan’s president said Taiwan is Taiwan and China is China after a remark by Donald Trump."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2027-01-01T00:31:08+00:00",
-     "new": true,
-     "key": "c3cf08da823a5ead",
-     "title": "Russia and Ukraine trade accusations of truce violations",
-     "summary": "Russia and Ukraine marked the New Year after accusing each other of breaking their truce."
-    },
-    {
-     "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
-     "via": null,
-     "published": "2026-12-31T23:41:17+00:00",
-     "new": true,
-     "key": "4d52228c3f97c4aa",
-     "title": "Macron defends record in final New Year address",
-     "summary": "In his final New Year address, Emmanuel Macron defended his record and praised a spirit of resistance."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters (via Google News)",
-     "via": "Google News",
-     "published": "2026-12-31T23:47:38+00:00",
-     "new": true,
-     "key": "258bcb30399ea017",
-     "title": "S&P 500 rose in 2026 despite late-year losses",
-     "summary": "The S&P 500 advanced over 2026 despite losses in the final four months."
+     "key": "e044c17659b4afc6",
+     "title": "Kashmir avalanche kills more than 40",
+     "summary": "More than 40 people died and dozens were missing after an avalanche buried a village in Indian-administered Kashmir."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2027-01-01T06:01:23.927698+00:00",
-   "input_fingerprint": "sha256:95ed71ace5cfc8162539ec983afcf74930ad0d00a0c1f483b95d15372727630a",
-   "last_success_at": "2027-01-01T06:01:23.927698+00:00",
-   "error": "Source check failed: The Guardian World, Topic: AI, Topic: European Central Bank",
-   "candidate_count": 280,
-   "new_count": 10
+   "source_checked_at": "2027-01-01T12:01:30.606749+00:00",
+   "input_fingerprint": "sha256:25bebccd22dc2a9cf6cc8058219c6c457c81babf8bdba7be294cfc9db2bb582f",
+   "last_success_at": "2027-01-01T12:01:30.606749+00:00",
+   "error": "Source check failed: The Guardian World",
+   "candidate_count": 347,
+   "new_count": 5
   },
   "sport": {
    "briefing": [
     {
-     "text": "PSG’s winter transfer window is expected to feature several major dossiers, including Kenan Yildiz; the available report does not detail the club’s latest position.",
+     "text": "PSG’s stated aim is to keep Ousmane Dembélé and Khvicha Kvaratskhelia at the club long term; reporting says the plans are gaining confirmation.",
      "sources": [
       {
-       "key": "7a915dd74331ba97",
-       "title": "Yildiz et le PSG, l'avenir de Vinicius, l'OM... Ces gros dossiers qui vont animer le mercato d'hiver - RMC Sport",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON2VCR0d2NDBYaGQxSXNKNU5TVjVpaGt6bmtpUnEzcUhMVjZuV1RQS2k2Ul85SUkwSzBEU1hWZHQ4cFJjSXhLZDJwcGt2YU52TzFOcFAyRUs2V0hMRURsRkVEOGdicTdlUzByTXhKcTRXWGJkT2hYeXBNQ2FmalM1LXRUaE00dzJwRWZRanExdlpyVVI3U3ZBYjNkU1Y3aE10bTVhbEk4NkkwVmoyRkhvb1RxRk9Sb3RNaGh2alpFZnVVX3ljTHdoVkM0U3lWRjN0NFNMTTYzWUVHQjRoZkJGU014dVJCV1NBWFlHRWJiWjVaY0JGR3c?oc=5",
-       "source": "RMC Sport",
+       "key": "9b9fa0834eb5cca8",
+       "title": "Déjà deux bonnes nouvelles qui se confirment en 2027",
+       "url": "https://www.culturepsg.com/news/mercato/deja-deux-bonnes-nouvelles-qui-se-confirment-en-2027/62046",
+       "source": "CulturePSG",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Luis Enrique says he wants to keep evolving PSG in 2027, making the team’s next phase a key storyline as the new year begins.",
+     "sources": [
+      {
+       "key": "dfcb831a60e6b537",
+       "title": "Luis Enrique veut encore faire « changer » son PSG en 2027",
+       "url": "https://www.culturepsg.com/news/club/luis-enrique-veut-encore-faire-changer-son-psg-en-2027/62045",
+       "source": "CulturePSG",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "France and Spain are already looking ahead to their Nations League meeting, with Spain’s coach describing the matchup as a demanding test.",
+     "sources": [
+      {
+       "key": "525dd072312c457d",
+       "title": "Ligue des nations. « Un adversaire du calibre de la France, ça te remet dedans » : le sélectionneur de l’Espagne pense déjà au choc - Ouest-France",
+       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORWU1R0NGR2N3ek5sbUVPNHRpSzBlc0dDYXJnMloxM1Q4RlduRzZqMEVQbDNaZ3B2SGN3b253NEFURGFUcml5NzRXMWhtZlIxWWF6QlZac09QNEhxbHd4ZzNBbnFqT2RYczItdXEtb3ViMkdiU1lKQVhmOW8wNmtYcDE0MUdUX2lnNDd2MWtwU2dCeno5RHA2cUpNbXJDb1BoQlJ1VnI1c2ZmRXBNWnJyMVBidGlFbERTR19XdnRXdzczM09WeHA2UjJ4dnl4bWNWNjNUSC1vR3ZQT1pfMC1rQnhCSnB5M3FrZHUtMEpOazgxQlc3cDNMeV9RN1laaFhkUEhxNlRROVRhNWtHTmkyYXVUSG9qcVJVdHVPRmM3cE9WQlpTaUhQeTZZdTkwaTdEd2lISmJUTWZqaGNLTy1ZaUxn?oc=5",
+       "source": "Ouest-France",
+       "via": "Google News"
+      },
+      {
+       "key": "46411b218b0e20c8",
+       "title": "«Le meilleur est à venir» : l’Espagne et Luis de La Fuente impatients à l’idée de retrouver les Bleus de Zidane - Le Figaro",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQT0MtRENrZTJJMld4aTZwNjlrbmdvOWVsbGU3VlpQYkM4LWdaRnJ3dlRNdHA4NjRDYS1Fc1pVV3pyUWZOVEhZdDlFWHhGR2JxZkx5UHJiYWlYQm9KdHZqTGpGTkxVTGtld3UtSzV0V3J0am54VU9WUmQtMXduMTF5cl9GQ1REM3NWVDRwdHR2UllmTDk2cll3V3JLVGF5LWpIa2pQR2NJdDhWb04waVp3XzRFY0FKb3N2eTdwa0lMQ3o3bnRMX3MzRGFrVXQ1SkswcUdoLXFaVWp6alVOaWduTXFKTTh6QlFjMENXWVFKeGNFeXlLV3dWZDZNdUhkeXpWMXdYTg?oc=5",
+       "source": "Le Figaro",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "A separate report points to an unexpected possible destination for PSG goalkeeper Lucas Chevalier, though the candidate summary gives no further details.",
+     "text": "FIFA has updated its player-status and transfer regulations following the Lassana Diarra ruling, a notable change to the rules governing transfers.",
      "sources": [
       {
-       "key": "cfb45e37f7b44ac2",
-       "title": "PSG : une destination inattendue se dessine pour Lucas Chevalier ! - Football365",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkt5ZVRNVnZLQlhEWFVjN0oxYjJJU0VWYTEtVjRETjZGUUV2NS1TcVFhY0xvc0g1SDNCMjBxaWx1WkVKS2d6UGR6ZVN4dWlsb1J5MURkXzdtRmNXM3lHa2hVSTZxTEE4SnVrWWdyazRlYi10b1lZY0N0UmtYNWFiYWlyNlo5TmJEcTNGNElxOFcxLVBJeVV2YjFoNFAzc1NHc3B6SEd3?oc=5",
-       "source": "Football365",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "PSG enter 2027 with the prospect of chasing a third consecutive Champions League title, one of the year’s standout sporting storylines.",
-     "sources": [
-      {
-       "key": "a2b47346a62f08fa",
-       "title": "Les 10 événements marquants de 2027 : le PSG va-t-il réaliser la passe de trois en Ligue des champions ?",
-       "url": "https://www.lequipe.fr/Football/Actualites/Les-10-evenements-marquants-de-2027-le-psg-va-t-il-realiser-la-passe-de-trois-en-ligue-des-champions/1754053#at_medium=RSS_feeds",
+       "key": "2beb85b065a9b67a",
+       "title": "Transferts : après l'arrêt Lassana Diarra, la FIFA fait évoluer sa réglementation en faveur des joueurs",
+       "url": "https://www.lequipe.fr/Football/Article/Transferts-apres-l-arret-lassana-diarra-la-fifa-fait-evoluer-sa-reglementation-en-faveur-des-joueurs/1754069#at_medium=RSS_feeds",
        "source": "L'Équipe",
        "via": null
       }
@@ -1003,196 +957,214 @@
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON2VCR0d2NDBYaGQxSXNKNU5TVjVpaGt6bmtpUnEzcUhMVjZuV1RQS2k2Ul85SUkwSzBEU1hWZHQ4cFJjSXhLZDJwcGt2YU52TzFOcFAyRUs2V0hMRURsRkVEOGdicTdlUzByTXhKcTRXWGJkT2hYeXBNQ2FmalM1LXRUaE00dzJwRWZRanExdlpyVVI3U3ZBYjNkU1Y3aE10bTVhbEk4NkkwVmoyRkhvb1RxRk9Sb3RNaGh2alpFZnVVX3ljTHdoVkM0U3lWRjN0NFNMTTYzWUVHQjRoZkJGU014dVJCV1NBWFlHRWJiWjVaY0JGR3c?oc=5",
-     "source": "RMC Sport",
-     "feed_name": "Team: PSG",
-     "via": "Google News",
-     "published": "2026-12-31T21:35:00+00:00",
+     "url": "https://www.culturepsg.com/news/mercato/deja-deux-bonnes-nouvelles-qui-se-confirment-en-2027/62046",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2027-01-01T11:30:00+00:00",
      "new": true,
-     "key": "7a915dd74331ba97",
-     "title": "PSG and the major winter transfer dossiers",
-     "summary": "RMC Sport identifies Kenan Yildiz and other major cases among the dossiers set to animate the winter transfer window."
+     "key": "9b9fa0834eb5cca8",
+     "title": "PSG aims to keep Dembélé and Kvaratskhelia long term",
+     "summary": "PSG intends to retain Ousmane Dembélé and Khvicha Kvaratskhelia, with reports indicating the plans are being confirmed."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkt5ZVRNVnZLQlhEWFVjN0oxYjJJU0VWYTEtVjRETjZGUUV2NS1TcVFhY0xvc0g1SDNCMjBxaWx1WkVKS2d6UGR6ZVN4dWlsb1J5MURkXzdtRmNXM3lHa2hVSTZxTEE4SnVrWWdyazRlYi10b1lZY0N0UmtYNWFiYWlyNlo5TmJEcTNGNElxOFcxLVBJeVV2YjFoNFAzc1NHc3B6SEd3?oc=5",
-     "source": "Football365",
-     "feed_name": "Team: PSG",
-     "via": "Google News",
-     "published": "2027-01-01T05:10:59+00:00",
+     "url": "https://www.culturepsg.com/news/club/luis-enrique-veut-encore-faire-changer-son-psg-en-2027/62045",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2027-01-01T10:18:00+00:00",
      "new": true,
-     "key": "cfb45e37f7b44ac2",
-     "title": "An unexpected destination emerges for Lucas Chevalier",
-     "summary": "Football365 reports that an unexpected destination is taking shape for PSG goalkeeper Lucas Chevalier."
+     "key": "dfcb831a60e6b537",
+     "title": "Luis Enrique wants to keep evolving PSG in 2027",
+     "summary": "Luis Enrique has outlined his intention to continue changing PSG as the club begins 2027."
     },
     {
-     "url": "https://www.lequipe.fr/Football/Actualites/Les-10-evenements-marquants-de-2027-le-psg-va-t-il-realiser-la-passe-de-trois-en-ligue-des-champions/1754053#at_medium=RSS_feeds",
+     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORWU1R0NGR2N3ek5sbUVPNHRpSzBlc0dDYXJnMloxM1Q4RlduRzZqMEVQbDNaZ3B2SGN3b253NEFURGFUcml5NzRXMWhtZlIxWWF6QlZac09QNEhxbHd4ZzNBbnFqT2RYczItdXEtb3ViMkdiU1lKQVhmOW8wNmtYcDE0MUdUX2lnNDd2MWtwU2dCeno5RHA2cUpNbXJDb1BoQlJ1VnI1c2ZmRXBNWnJyMVBidGlFbERTR19XdnRXdzczM09WeHA2UjJ4dnl4bWNWNjNUSC1vR3ZQT1pfMC1rQnhCSnB5M3FrZHUtMEpOazgxQlc3cDNMeV9RN1laaFhkUEhxNlRROVRhNWtHTmkyYXVUSG9qcVJVdHVPRmM3cE9WQlpTaUhQeTZZdTkwaTdEd2lISmJUTWZqaGNLTy1ZaUxn?oc=5",
+     "source": "Ouest-France",
+     "feed_name": "Team: équipe de France football",
+     "via": "Google News",
+     "published": "2027-01-01T11:56:29+00:00",
+     "new": true,
+     "key": "525dd072312c457d",
+     "title": "Spain already anticipating France clash in Nations League",
+     "summary": "Spain’s coach says facing France will provide a high-calibre challenge in the Nations League."
+    },
+    {
+     "url": "https://www.lequipe.fr/Football/Article/Transferts-apres-l-arret-lassana-diarra-la-fifa-fait-evoluer-sa-reglementation-en-faveur-des-joueurs/1754069#at_medium=RSS_feeds",
      "source": "L'Équipe",
      "feed_name": "L'Équipe",
      "via": null,
-     "published": "2027-01-01T05:45:00+00:00",
+     "published": "2027-01-01T11:04:00+00:00",
      "new": true,
-     "key": "a2b47346a62f08fa",
-     "title": "Can PSG win a third consecutive Champions League?",
-     "summary": "L’Équipe highlights whether double reigning champions PSG can secure a third straight Champions League title in 2027."
+     "key": "2beb85b065a9b67a",
+     "title": "FIFA changes player-transfer regulations after Diarra ruling",
+     "summary": "FIFA has introduced a revised player-status and transfer regulation more than two years after the Lassana Diarra ruling."
     }
    ],
    "reviewed_count": 35,
    "state": "healthy",
-   "source_checked_at": "2027-01-01T06:01:23.927698+00:00",
-   "input_fingerprint": "sha256:5390548c99d5fdb6dfb2268185eacfa4511e62903a731885f2771793a6172869",
-   "last_success_at": "2027-01-01T06:01:23.927698+00:00",
-   "candidate_count": 232,
-   "new_count": 3
+   "source_checked_at": "2027-01-01T12:01:30.606749+00:00",
+   "input_fingerprint": "sha256:9e7f76385daad92496778305728a04028cc84f63e12be9e414470ba3ecc01425",
+   "last_success_at": "2027-01-01T12:01:30.606749+00:00",
+   "candidate_count": 250,
+   "new_count": 4
   },
   "finance": {
    "briefing": [
     {
-     "text": "Oil rose amid speculation about possible US action against Iran, while Trump said no action was imminent; the development is a geopolitical risk for energy markets.",
+     "text": "AI oversight is tightening on both sides of the Pacific: new laws in New York and Illinois require rapid reporting of safety breaches, while China has urged developers to control extreme risks.",
      "sources": [
       {
-       "key": "5e074ac047e10f4b",
-       "title": "Trump says ‘nothing imminent’ on Iran",
-       "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+       "key": "9b4f7b8553a565b7",
+       "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+       "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
        "source": "FT",
        "via": null
-      }
-     ]
-    },
-    {
-     "text": "The dollar reached its highest level since March 2025, a notable signal for currency markets and international portfolios.",
-     "sources": [
+      },
       {
-       "key": "a6638fe9644da94f",
-       "title": "Dollar Extends Rally to Reach Highest Level Since March 2025 - Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVM0dS1DTTBWMEtjTlItSWtDSm5ZOEdGU0hSZ1VySXBFNlc0X1Q3RzBSVlg0aFVJQzV0VEZNS0pvMEF1Y1U0Z2EwV3Y4UzJYU3NldGdLcDZ3QUZUdGVnbHl4ZUJhZV96alZ2R2FVX3Z0eFNLRGpwcDRSRURpTV9BMnhvMkpaMnBScjJpeWthWVJxX3QzajNJT2RkelJxeGdUcjhNVmZqWThRLWF1S1V6Sg?oc=5",
-       "source": "Bloomberg.com",
+       "key": "31b33f71e9a23025",
+       "title": "China calls on AI developers to ‘control extreme risks’ - Financial Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3I2elpzLURqMEtoVlVheVF1V0hEME54VFlWRVp2b1h1U2dwV0lCVlZ2U3dIbDdPSmEwRk11YWV3bU1xMU96cHJya3RfM1RUX0l5cE9Yd3Z4VGVVN09FaXMxd2x1YmwtRFd5WTU1cW0zbUJDdTQ4OU9OZ00xX1F5NVlHZG8?oc=5",
+       "source": "Financial Times",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Anthropic will audit its data practices and vendor relationships following privacy incidents, putting scrutiny on AI firms’ data governance.",
+     "text": "A Chinese court has declared an Evergrande onshore unit bankrupt, another development in the property group’s prolonged distress.",
      "sources": [
       {
-       "key": "f8ebe6eb58dd9ff8",
-       "title": "Anthropic to audit data practices, vendor ties after privacy incidents - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+       "key": "6127bf7cd0fce5c8",
+       "title": "Chinese court declares Evergrande onshore unit bankrupt - Financial Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkc5WVdVNE1aSFI2ZVJkR3JtRW1yLXMyanJqZk9DcUVsSXk0WWFUS3JEalBCd3ZSS3N6QnFVMHhtb2ttWGc2VVQxWFZTWmRIMmk5ZkdZaTFqb3BUNlBVbG1vV2JjSTNJNV9Yd1RRaUtEcHZJdEktUU1Cb2Vwd3NleHlocDU?oc=5",
+       "source": "Financial Times",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "BYD recorded its weakest sales growth in six years as competition intensifies, a sign of mounting pressure in the electric-vehicle market.",
+     "sources": [
+      {
+       "key": "89ec9faa76fb24e4",
+       "title": "BYD posts weakest sales growth in six years as competition intensifies - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVfSzZVNzl6RV9iT0FGVnJpUDkxaWszUmNEY1gwbkEyMGl6MlhsZ1liVmg5VW5NQlFfUTYzY0VlcGU2Ym1SOG9kT21SUlNsNmQ1M2tELThadDdWcGxER1JudXphY0sxRnEtdU5DTm5YcGZjTXk1VV9pSnJ5eVR2OXB4dXRQcDhBamlSRHdxdXprelN5SmZQNml3NW9iRWJZaHYxZm9PSU1yT2NESFdneDRibWlpUEZFNUE?oc=5",
        "source": "Reuters",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "The S&P 500 finished 2026 higher despite losses in its final four months, providing a year-end counterpoint to the recent volatility described in market coverage.",
+     "text": "Trump’s tariffs are raising costs and weighing on demand for US auto suppliers, prompting some to look beyond the car industry.",
      "sources": [
       {
-       "key": "258bcb30399ea017",
-       "title": "S&P 500 advances for 2026 despite losses in final four months - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-       "source": "Reuters",
+       "key": "b316fa42d180468b",
+       "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+       "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "European defence-sector M&A is drawing higher bids amid the region’s rearmament, according to Les Echos.",
+     "sources": [
+      {
+       "key": "8503664b48b1b48a",
+       "title": "M&A : comment le réarmement européen fait grimper les enchères dans la défense - Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGVUeTU4eUU0OUFIRjJLMzBBX2FIandmWTBpY1VjemZZYWlvdUxERmkzWlJZYW5CUG44TVNYTmI0WWNfdmlJd3doZ1NvVkRFVTFHOEVlNkhRYXRudE9BT1VUNE5oaC1WaUlpVU9ZTkVLX3pDTnRaekFic0xSS2h3Y3ZEaWNnWXRydzEtdkgzbEhBRU83VFEzTWN1YzdOUWE2QXNRR3U4bEpReGpWWDF4ZFBIdGdhQXlGTHNkOWNWR1VNZEJH?oc=5",
+       "source": "Les Echos",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "A Financial Times poll suggests economists see younger workers as especially exposed to AI disruption, with over-investment and cyberattacks also flagged as growth risks.",
+     "text": "The UN tax chief is pushing for a global agreement on digital services, a proposal with potential implications for multinational businesses.",
      "sources": [
       {
-       "key": "330681b50f6c1bcb",
-       "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
-       "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-       "source": "FT",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "Swiss financial-sector unemployment hit a record, with the Credit Suisse collapse and AI adoption contributing to a reshaped jobs market.",
-     "sources": [
-      {
-       "key": "a4a0c9f61132cafe",
-       "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
-       "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
-       "source": "FT",
-       "via": null
+       "key": "02b41ec0351f27d1",
+       "title": "UN tax chief pushes for global deal on digital services - Financial Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTRLT0VNNHJVYm1zc2dIclIzdk5Fa1ZubW1wSnVUenU3LUVOd2h3YnRrcnhoX3pGSWJRLVlkakhVU0ltWUt4cmp3Tmlld3JYdFRkRGFTX2gxVFBYWnU3XzJRY1EzYmlkZUN1b2huOGFGakd4dkk5UFNGdl9YSHFKWXEybHE?oc=5",
+       "source": "Financial Times",
+       "via": "Google News"
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+     "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
      "source": "FT",
      "feed_name": "FT",
      "via": null,
-     "published": "2027-01-01T02:55:23+00:00",
+     "published": "2027-01-01T11:17:08+00:00",
      "new": true,
-     "key": "5e074ac047e10f4b",
-     "title": "Trump says no Iran action is imminent",
-     "summary": "Oil prices rose amid speculation about possible US strikes, while Trump said nothing was imminent."
+     "key": "9b4f7b8553a565b7",
+     "title": "AI giants must rapidly report safety breaches under new US state laws",
+     "summary": "New York and Illinois laws require rapid reporting of AI safety breaches as US lawmakers consider tighter industry rules."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVM0dS1DTTBWMEtjTlItSWtDSm5ZOEdGU0hSZ1VySXBFNlc0X1Q3RzBSVlg0aFVJQzV0VEZNS0pvMEF1Y1U0Z2EwV3Y4UzJYU3NldGdLcDZ3QUZUdGVnbHl4ZUJhZV96alZ2R2FVX3Z0eFNLRGpwcDRSRURpTV9BMnhvMkpaMnBScjJpeWthWVJxX3QzajNJT2RkelJxeGdUcjhNVmZqWThRLWF1S1V6Sg?oc=5",
-     "source": "Bloomberg.com",
-     "feed_name": "Bloomberg (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkc5WVdVNE1aSFI2ZVJkR3JtRW1yLXMyanJqZk9DcUVsSXk0WWFUS3JEalBCd3ZSS3N6QnFVMHhtb2ttWGc2VVQxWFZTWmRIMmk5ZkdZaTFqb3BUNlBVbG1vV2JjSTNJNV9Yd1RRaUtEcHZJdEktUU1Cb2Vwd3NleHlocDU?oc=5",
+     "source": "Financial Times",
+     "feed_name": "FT (via Google News)",
      "via": "Google News",
-     "published": "2026-12-31T18:54:30+00:00",
+     "published": "2027-01-01T08:16:17+00:00",
      "new": true,
-     "key": "a6638fe9644da94f",
-     "title": "Dollar reaches highest level since March 2025",
-     "summary": "The dollar extended its rally to its highest level since March 2025."
+     "key": "6127bf7cd0fce5c8",
+     "title": "Chinese court declares Evergrande onshore unit bankrupt",
+     "summary": "A Chinese court has declared an onshore unit of Evergrande bankrupt."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVfSzZVNzl6RV9iT0FGVnJpUDkxaWszUmNEY1gwbkEyMGl6MlhsZ1liVmg5VW5NQlFfUTYzY0VlcGU2Ym1SOG9kT21SUlNsNmQ1M2tELThadDdWcGxER1JudXphY0sxRnEtdU5DTm5YcGZjTXk1VV9pSnJ5eVR2OXB4dXRQcDhBamlSRHdxdXprelN5SmZQNml3NW9iRWJZaHYxZm9PSU1yT2NESFdneDRibWlpUEZFNUE?oc=5",
      "source": "Reuters",
      "feed_name": "Reuters Business (via Google News)",
      "via": "Google News",
-     "published": "2027-01-01T03:14:44+00:00",
+     "published": "2027-01-01T10:47:52+00:00",
      "new": true,
-     "key": "f8ebe6eb58dd9ff8",
-     "title": "Anthropic to audit data practices and vendor ties",
-     "summary": "Anthropic will audit its data practices and vendor relationships after privacy incidents."
+     "key": "89ec9faa76fb24e4",
+     "title": "BYD posts weakest sales growth in six years",
+     "summary": "BYD reported its weakest sales growth in six years as competition intensified."
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-     "source": "Reuters",
-     "feed_name": "Reuters Business (via Google News)",
+     "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2027-01-01T11:00:09+00:00",
+     "new": true,
+     "key": "b316fa42d180468b",
+     "title": "US auto suppliers seek a future beyond the car industry as tariffs bite",
+     "summary": "Rising costs and fears of weaker demand are pushing US auto suppliers to seek business beyond the car industry."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGVUeTU4eUU0OUFIRjJLMzBBX2FIandmWTBpY1VjemZZYWlvdUxERmkzWlJZYW5CUG44TVNYTmI0WWNfdmlJd3doZ1NvVkRFVTFHOEVlNkhRYXRudE9BT1VUNE5oaC1WaUlpVU9ZTkVLX3pDTnRaekFic0xSS2h3Y3ZEaWNnWXRydzEtdkgzbEhBRU83VFEzTWN1YzdOUWE2QXNRR3U4bEpReGpWWDF4ZFBIdGdhQXlGTHNkOWNWR1VNZEJH?oc=5",
+     "source": "Les Echos",
+     "feed_name": "Les Echos Finance",
      "via": "Google News",
-     "published": "2026-12-31T23:47:38+00:00",
+     "published": "2027-01-01T10:30:10+00:00",
      "new": true,
-     "key": "258bcb30399ea017",
-     "title": "S&P 500 rose in 2026 despite late-year losses",
-     "summary": "The S&P 500 advanced for 2026 despite losses in its final four months."
+     "key": "8503664b48b1b48a",
+     "title": "European rearmament drives up defence M&A bids",
+     "summary": "European rearmament is driving higher bids in defence-sector mergers and acquisitions."
     },
     {
-     "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2027-01-01T05:00:19+00:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTRLT0VNNHJVYm1zc2dIclIzdk5Fa1ZubW1wSnVUenU3LUVOd2h3YnRrcnhoX3pGSWJRLVlkakhVU0ltWUt4cmp3Tmlld3JYdFRkRGFTX2gxVFBYWnU3XzJRY1EzYmlkZUN1b2huOGFGakd4dkk5UFNGdl9YSHFKWXEybHE?oc=5",
+     "source": "Financial Times",
+     "feed_name": "FT (via Google News)",
+     "via": "Google News",
+     "published": "2027-01-01T05:01:04+00:00",
      "new": true,
-     "key": "330681b50f6c1bcb",
-     "title": "Economists see AI risks to jobs and growth",
-     "summary": "A Financial Times poll found economists expect major economies to withstand AI job disruption in 2027, while identifying risks from over-investment and cyberattacks."
-    },
-    {
-     "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2027-01-01T05:00:09+00:00",
-     "new": true,
-     "key": "a4a0c9f61132cafe",
-     "title": "Swiss financial-sector unemployment reaches record high",
-     "summary": "The Credit Suisse collapse and AI adoption are reshaping employment in Switzerland’s financial sector."
+     "key": "02b41ec0351f27d1",
+     "title": "UN tax chief pushes for global deal on digital services",
+     "summary": "The UN tax chief is pushing for a global agreement on digital services."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2027-01-01T06:01:23.927698+00:00",
-   "input_fingerprint": "sha256:05c9fcbaadaf839a7f9a1669c9d81014e87176ef42c2ab13b1e88aaf47a0c5cc",
-   "last_success_at": "2027-01-01T06:01:23.927698+00:00",
-   "error": "Source check failed: Les Echos Finance, CoinDesk",
+   "source_checked_at": "2027-01-01T12:01:30.606749+00:00",
+   "input_fingerprint": "sha256:1ca561065aa1630c62e10fa52bc031c8f0ea8dfec36896449a08d57ba32a300d",
+   "last_success_at": "2027-01-01T12:01:30.606749+00:00",
+   "error": "Source check failed: Bloomberg (via Google News), CoinDesk",
    "tickers": [
     {
      "symbol": "ZURN.SW",
@@ -1241,10 +1213,10 @@
     {
      "symbol": "MEUD.PA",
      "label": "Stoxx Europe 600 (Amundi)",
-     "price": 328.35,
-     "change_pct": 0.18,
+     "price": 326.45,
+     "change_pct": -0.58,
      "currency": "EUR",
-     "as_of": "2026-12-29T23:00:00+00:00",
+     "as_of": "2026-12-30T23:00:00+00:00",
      "comparison_basis": "prior_daily_close",
      "session": "regular",
      "quote_source": "yfinance"
@@ -1285,8 +1257,8 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 49147.42,
-     "change_pct": -1.58,
+     "price": 49426.11,
+     "change_pct": 0.21,
      "currency": "USD",
      "as_of": "2027-01-01T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1296,8 +1268,8 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1592.9,
-     "change_pct": -0.1,
+     "price": 1612.92,
+     "change_pct": 0.96,
      "currency": "USD",
      "as_of": "2027-01-01T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1305,12 +1277,62 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 196,
+   "candidate_count": 151,
    "new_count": 6
   },
   "media": {
    "briefing": "",
    "items": [
+    {
+     "title": "⚽ 27 choses à suivre en 2027...",
+     "url": "https://www.youtube.com/watch?v=NRxkYjCjMK8",
+     "source": "Wiloo",
+     "kind": "video",
+     "published": "2026-12-31T23:00:26+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "4afd0b46e60fac36"
+    },
+    {
+     "title": "This Happens Every Time",
+     "url": "https://www.youtube.com/watch?v=Vr_MO31nc1Y",
+     "source": "Crypto Currently",
+     "kind": "video",
+     "published": "2026-12-31T20:18:43+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "54bf293896146552"
+    },
+    {
+     "title": "Russia's Kharkiv Plan Backfired",
+     "url": "https://www.youtube.com/watch?v=yu8tFXZZMBU",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-31T18:00:08+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "7aa1e77952e4f2a0"
+    },
+    {
+     "title": "The Case for Striking Cuba Doesn't Add Up",
+     "url": "https://www.youtube.com/watch?v=iNFSfw3Yl7k",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-30T18:00:25+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "31c5cd5ce7f5e3b2"
+    },
+    {
+     "title": "Russia Can No Longer Protect Its Mediterranean Fleet: Ukraine Strikes In Libya | VisualPolitik EN",
+     "url": "https://www.youtube.com/watch?v=AZXa1tIihF8",
+     "source": "VisualPolitik EN",
+     "kind": "video",
+     "published": "2026-12-29T18:51:48+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "5bb29ad320275145"
+    },
     {
      "title": "#510 — Intelligence Beyond Our Own",
      "url": "https://wakingup.libsyn.com/510-intelligence-beyond-our-own",
@@ -1320,14 +1342,24 @@
      "duration_s": 872,
      "new": false,
      "key": "d6806d538e2e9205"
+    },
+    {
+     "title": "⚽ Le grand bilan de 2026...",
+     "url": "https://www.youtube.com/watch?v=GYdeVOPQ_5s",
+     "source": "Wiloo",
+     "kind": "video",
+     "published": "2026-12-29T12:11:48+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "05688f213f35ef51"
     }
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2027-01-01T06:01:23.927698+00:00",
-   "candidate_count": 1,
+   "source_checked_at": "2027-01-01T12:01:30.606749+00:00",
+   "candidate_count": 7,
    "new_count": 0
   }
  },
- "scheduled_slot": "2027-01-01T06:00:00.000Z"
+ "scheduled_slot": "2027-01-01T12:00:00.000Z"
 }
