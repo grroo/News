@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "edition_id": "ed-20270102T060123002281Z",
- "generated_at": "2027-01-02T06:01:23.002281+00:00",
- "generated_local": "Sat 02 Jan 2027, 07:01",
- "source_checked_at": "2027-01-02T06:01:23.002281+00:00",
+ "edition_id": "ed-20270102T120126730232Z",
+ "generated_at": "2027-01-02T12:01:26.730232+00:00",
+ "generated_local": "Sat 02 Jan 2027, 13:01",
+ "source_checked_at": "2027-01-02T12:01:26.730232+00:00",
  "timezone": "Europe/Rome",
  "schedule": {
   "timezone": "Europe/Rome",
@@ -17,14 +17,14 @@
  },
  "trigger": "scheduled",
  "request_ids": [
-  "run-2027-01-02T06:01:23.002281+00:00"
+  "run-2027-01-02T12:01:26.730232+00:00"
  ],
  "quality": {
   "overall": "degraded"
  },
  "refresh": {
   "outcome": "generated",
-  "completed_at": "2027-01-02T06:01:23.002281+00:00"
+  "completed_at": "2027-01-02T12:01:26.730232+00:00"
  },
  "mode": "llm",
  "model": "gpt-6-luna",
@@ -33,10 +33,10 @@
    "name": "BBC World",
    "section": "news",
    "status": "ok",
-   "item_count": 41,
+   "item_count": 42,
    "reason": null,
    "failure": null,
-   "parsed_count": 41,
+   "parsed_count": 42,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -184,19 +184,14 @@
   {
    "name": "Topic: reinsurance",
    "section": "news",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "HTTP 429",
-   "failure": "http",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null,
-   "diagnostic": {
-    "status_code": 429,
-    "content_type": "text/html; charset=UTF-8",
-    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
-   }
+   "cache": "refreshed"
   },
   {
    "name": "Topic: European Central Bank",
@@ -213,23 +208,28 @@
   {
    "name": "Topic: Milano",
    "section": "news",
-   "status": "ok",
-   "item_count": 111,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 111,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "Team: PSG",
    "section": "sport",
    "status": "ok",
-   "item_count": 101,
+   "item_count": 106,
    "reason": null,
    "failure": null,
-   "parsed_count": 101,
+   "parsed_count": 106,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -278,14 +278,19 @@
   {
    "name": "Team: Team Vitality Counter-Strike",
    "section": "sport",
-   "status": "ok",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
   },
   {
    "name": "CulturePSG",
@@ -423,10 +428,10 @@
    "name": "Bitcoin",
    "section": "finance",
    "status": "ok",
-   "item_count": 20,
+   "item_count": 19,
    "reason": null,
    "failure": null,
-   "parsed_count": 20,
+   "parsed_count": 19,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -447,10 +452,10 @@
    "name": "FT",
    "section": "finance",
    "status": "ok",
-   "item_count": 9,
+   "item_count": 11,
    "reason": null,
    "failure": null,
-   "parsed_count": 9,
+   "parsed_count": 11,
    "dropped_future": 0,
    "dropped_freshness": 0,
    "cache": "refreshed"
@@ -530,14 +535,19 @@
   {
    "name": "Les Echos Finance",
    "section": "finance",
-   "status": "fallback",
-   "item_count": 100,
-   "reason": null,
-   "failure": null,
-   "parsed_count": 100,
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": "refreshed"
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/html",
+    "body_prefix": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;services&#46;lesechos&#"
+   }
   },
   {
    "name": "CoinDesk",
@@ -559,14 +569,14 @@
   {
    "name": "Wiloo",
    "section": "media",
-   "status": "unavailable",
-   "item_count": 0,
-   "reason": "RetryError",
-   "failure": "transport",
-   "parsed_count": 0,
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
    "dropped_future": 0,
    "dropped_freshness": 0,
-   "cache": null
+   "cache": "refreshed"
   },
   {
    "name": "Crypto Currently",
@@ -719,9 +729,9 @@
   "attempts": 3,
   "unknown": false,
   "unreported_cost": false,
-  "est_cost_usd": 0.002073,
-  "est_month_usd": 0.19,
-  "forecast_month_usd": 0.19,
+  "est_cost_usd": 0.002003,
+  "est_month_usd": 0.18,
+  "forecast_month_usd": 0.18,
   "forecast_basis": "3 editions/day x 30, labelled forecast",
   "sections": [
    {
@@ -729,60 +739,60 @@
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 6121,
+    "latency_ms": 6674,
     "unknown": false,
     "provider_request_ids": [
-     "resp_01a7e4c15ccfa4ed016b3892bb873c87d0a9121d148deee850"
+     "resp_0746fdd31371d10a016b38e71ec7dc87d0902de690f951f182"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3644,
-    "output_tokens": 619,
-    "reasoning_tokens": 164
+    "cache_write_tokens": 3223,
+    "output_tokens": 567,
+    "reasoning_tokens": 298
    },
    {
     "section": "sport",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 3365,
+    "latency_ms": 3063,
     "unknown": false,
     "provider_request_ids": [
-     "resp_001c97ce0c317553016b3892c1ce7087d29facb9ab1d72035e"
+     "resp_08e0ba967f1867f6016b38e724f3b487d0b83538ddfbca8929"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3730,
-    "output_tokens": 283,
-    "reasoning_tokens": 0
+    "cache_write_tokens": 3679,
+    "output_tokens": 374,
+    "reasoning_tokens": 191
    },
    {
     "section": "finance",
     "provider": "openai",
     "model": "gpt-6-luna",
     "attempts": 1,
-    "latency_ms": 4763,
+    "latency_ms": 4139,
     "unknown": false,
     "provider_request_ids": [
-     "resp_0f9fba1b1deec427016b3892c47d0087d1aca30a0e2078fb9e"
+     "resp_046f7fe82fb133b6016b38e727ed9c87d09dea14c89a891992"
     ],
     "input_tokens": 3,
     "cached_input_tokens": 0,
-    "cache_write_tokens": 3283,
-    "output_tokens": 578,
-    "reasoning_tokens": 160
+    "cache_write_tokens": 3050,
+    "output_tokens": 574,
+    "reasoning_tokens": 239
    }
   ],
   "input_tokens": 9,
   "cached_input_tokens": 0,
-  "cache_write_tokens": 10657,
-  "output_tokens": 1480,
-  "reasoning_tokens": 324,
+  "cache_write_tokens": 9952,
+  "output_tokens": 1515,
+  "reasoning_tokens": 728,
   "recorded_month_to_date": {
    "month_utc": "2027-01",
-   "recorded_runs": 6,
-   "attempts": 18,
-   "known_cost_usd": 0.012729,
+   "recorded_runs": 7,
+   "attempts": 21,
+   "known_cost_usd": 0.014732,
    "unknown_cost_runs": 0,
    "coverage": "committed runs only; token-priced lower bound, not an invoice"
   }
@@ -791,75 +801,51 @@
   "news": {
    "briefing": [
     {
-     "text": "The Iran conflict has sharply escalated: the US and Israel are conducting heavy strikes, with Washington saying it is targeting Iran’s leadership and nuclear capabilities. Iranian officials say the country will defend itself; reports about senior leaders’ deaths remain unconfirmed in the supplied coverage.",
+     "text": "US-Israeli strikes on Iran have triggered a wider wave of hostilities across the Gulf, with explosions reported in several countries; the situation is developing rapidly.",
      "sources": [
       {
-       "key": "25a91e5390cb7b27",
-       "title": "EN DIRECT, Iran : ​les Etats-Unis et Israël bombardent massivement l’Iran, disant viser le Guide suprême et les capacités nucléaires de Téhéran",
-       "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
-       "source": "Le Monde",
+       "key": "74c69e453201d5a7",
+       "title": "How fresh attacks on Iran by US and Israel have unfolded",
+       "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
        "via": null
-      },
+      }
+     ]
+    },
+    {
+     "text": "Italy is seeking an extraordinary EU leaders’ meeting on Iran, while Rome has voiced concern and called for restraint.",
+     "sources": [
       {
-       "key": "d7506babcb7c9b90",
-       "title": "Teheran, 'l'Iran è unito, ci difenderemo fino all'ultimo respiro'",
-       "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/teheran-liran-e-unito-ci-difenderemo-fino-allultimo-respiro_f658065e-3ef4-400c-88eb-22d37e87e1c6.html",
+       "key": "b2860a9579cf869b",
+       "title": "Meloni chiede a Costa una riunione straordinaria dei leader Ue sull'Iran",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/meloni-chiede-a-costa-una-riunione-straordinaria-dei-leader-ue-sulliran_91b2e284-582e-4f3b-b5e8-09843c772a7f.html",
        "source": "ANSA Top News",
        "via": null
       },
       {
-       "key": "9c62c3173753b8ee",
-       "title": "Axios, 'per Israele Khamenei è stato ucciso, ma non è ancora confermato'",
-       "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/axios-per-israele-khamenei-e-stato-ucciso-ma-non-e-ancora-confermato_931c5ae4-02e7-4efd-ad59-865e2271e118.html",
+       "key": "3cec247358c50852",
+       "title": "Palazzo Chigi sull'Iran, governo preoccupato, appello a moderazione contro escalation",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/palazzo-chigi-sulliran-governo-preoccupato-appello-a-moderazione-contro-escalation_f11baa2b-4596-4424-9396-90450c1bc7b2.html",
        "source": "ANSA Top News",
        "via": null
       }
      ]
     },
     {
-     "text": "France has passed its 2027 budget through a compromise, ending the immediate parliamentary deadlock but leaving fiscal uncertainty ahead of the presidential election.",
+     "text": "The crisis is disrupting Gulf air travel: flights from Rome’s Fiumicino airport to the Middle East have been cancelled, alongside wider delays and cancellations in Gulf airports.",
      "sources": [
       {
-       "key": "14d98589aa8bef84",
-       "title": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
-       "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
-       "source": "Le Monde",
+       "key": "465204f83b637449",
+       "title": "Cancellati 17 voli da Fiumicino verso il medio oriente",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/cancellati-17-voli-da-fiumicino-verso-il-medio-oriente_946b312a-c3ae-4d89-b7bb-5b601c303012.html",
+       "source": "ANSA Top News",
        "via": null
-      }
-     ]
-    },
-    {
-     "text": "Solvay’s closed Salindres chemical plant is still releasing PFAS into water, and the company is resisting state-prescribed measures to stop the discharges on cost grounds.",
-     "sources": [
+      },
       {
-       "key": "6d43f5baaeacee44",
-       "title": "A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS",
-       "url": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html",
-       "source": "Le Monde",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "A WSJ report flags backlash over AI companies’ handling of user data, a growing business and governance risk for firms deploying AI.",
-     "sources": [
-      {
-       "key": "9ba1711365d6d387",
-       "title": "AI Companies Face Backlash Over Mishandling of User Data - WSJ",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREprdlZMcHV4NU5tc0dYU0o3Mk5RWUx6RWlWdDZhRVpRSHpUMXoxTTYxRnJlUklhcmladlF5c0d2Z01OZ2RMOTlBdndkVHQxUUhSRDFOSUx2OXVOeG1KbzlPWUkxQ2NnaXY4YXdJcmhIQ3JFWHh4Q1NfR0F2NkNiVWx1b3F4RV8zdTZEaFFkam5hTnJPSWg3RA?oc=5",
-       "source": "WSJ",
-       "via": "Google News"
-      }
-     ]
-    },
-    {
-     "text": "Le Monde attributes the 2026 cryptocurrency slump to concerns about cryptographic security, US deregulation, AI competition and a scandal; the supplied summary gives no market figures.",
-     "sources": [
-      {
-       "key": "4b3cbdc91790f9ef",
-       "title": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
-       "url": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
-       "source": "Le Monde",
+       "key": "2cc6672b3066c954",
+       "title": "Caos voli in molti scali nel Golfo, ritardi e cancellazioni",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/caos-voli-in-molti-scali-nel-golfo-ritardi-e-cancellazioni_5c0b8784-5106-4a74-9a19-92373c616ac8.html",
+       "source": "ANSA Top News",
        "via": null
       }
      ]
@@ -867,236 +853,161 @@
    ],
    "items": [
     {
-     "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
+     "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "feed_name": "BBC World",
      "via": null,
-     "published": "2027-01-02T05:19:02+00:00",
+     "published": "2027-01-02T11:15:04+00:00",
      "new": true,
-     "key": "25a91e5390cb7b27",
-     "title": "US and Israel launch heavy strikes on Iran",
-     "summary": "The US and Israel are carrying out heavy strikes in Iran, saying they are targeting the supreme leader and the country’s nuclear capabilities."
+     "key": "74c69e453201d5a7",
+     "title": "How fresh attacks on Iran by US and Israel have unfolded",
+     "summary": "US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, with explosions reported in several countries."
     },
     {
-     "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/meloni-chiede-a-costa-una-riunione-straordinaria-dei-leader-ue-sulliran_91b2e284-582e-4f3b-b5e8-09843c772a7f.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
      "via": null,
-     "published": "2027-01-02T04:30:12+00:00",
+     "published": "2027-01-02T11:21:03+00:00",
      "new": true,
-     "key": "14d98589aa8bef84",
-     "title": "France passes 2027 budget amid continuing uncertainty",
-     "summary": "Prime Minister Sébastien Lecornu secured passage of the budget through a compromise, but uncertainty remains ahead of the presidential election."
+     "key": "b2860a9579cf869b",
+     "title": "Meloni seeks extraordinary EU leaders’ meeting on Iran",
+     "summary": "Italy’s prime minister has asked European Council President António Costa to convene an extraordinary leaders’ meeting on Iran."
     },
     {
-     "url": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/cancellati-17-voli-da-fiumicino-verso-il-medio-oriente_946b312a-c3ae-4d89-b7bb-5b601c303012.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
      "via": null,
-     "published": "2027-01-02T05:00:11+00:00",
+     "published": "2027-01-02T11:42:46+00:00",
      "new": true,
-     "key": "6d43f5baaeacee44",
-     "title": "Closed Solvay plant continues PFAS pollution",
-     "summary": "The former Solvay chemical plant at Salindres continues to pollute water with PFAS as the company resists state-ordered measures on cost grounds."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREprdlZMcHV4NU5tc0dYU0o3Mk5RWUx6RWlWdDZhRVpRSHpUMXoxTTYxRnJlUklhcmladlF5c0d2Z01OZ2RMOTlBdndkVHQxUUhSRDFOSUx2OXVOeG1KbzlPWUkxQ2NnaXY4YXdJcmhIQ3JFWHh4Q1NfR0F2NkNiVWx1b3F4RV8zdTZEaFFkam5hTnJPSWg3RA?oc=5",
-     "source": "WSJ",
-     "feed_name": "Topic: AI",
-     "via": "Google News",
-     "published": "2027-01-02T04:22:00+00:00",
-     "new": true,
-     "key": "9ba1711365d6d387",
-     "title": "AI companies face backlash over user data",
-     "summary": "The Wall Street Journal reports backlash over AI companies’ handling of user data."
-    },
-    {
-     "url": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
-     "source": "Le Monde",
-     "feed_name": "Le Monde",
-     "via": null,
-     "published": "2027-01-02T05:30:04+00:00",
-     "new": true,
-     "key": "4b3cbdc91790f9ef",
-     "title": "What drove the 2026 cryptocurrency slump",
-     "summary": "Le Monde cites cryptographic security concerns, US deregulation, AI competition and a scandal among factors behind the cryptocurrency downturn."
+     "key": "465204f83b637449",
+     "title": "17 flights cancelled from Rome Fiumicino to the Middle East",
+     "summary": "Eight departing and nine arriving flights were cancelled at Fiumicino, with no reported airport disruption."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2027-01-02T06:01:23.002281+00:00",
-   "input_fingerprint": "sha256:ce5b262ad5151307f6b39be42046abe84c492e98235035c15ceb04e6ff7ca5e8",
-   "last_success_at": "2027-01-02T06:01:23.002281+00:00",
-   "error": "Source check failed: Reuters (via Google News), The Guardian World, Topic: insurance industry, Topic: Zurich Insurance, Topic: reinsurance",
-   "candidate_count": 208,
-   "new_count": 5
+   "source_checked_at": "2027-01-02T12:01:26.730232+00:00",
+   "input_fingerprint": "sha256:0181f573105f667990be5018d30621f11bf5fb6dbe91009390179b02d7dbab2a",
+   "last_success_at": "2027-01-02T12:01:26.730232+00:00",
+   "error": "Source check failed: Reuters (via Google News), The Guardian World, Topic: insurance industry, Topic: Zurich Insurance, Topic: Milano",
+   "candidate_count": 140,
+   "new_count": 3
   },
   "sport": {
    "briefing": [
     {
-     "text": "PSG head to Lens with at least six players expected to be unavailable, a significant constraint ahead of the Ligue 1 restart.",
+     "text": "PSG travel to Lens with a group of 20 outfield players available, according to CulturePSG, ahead of Sunday’s Ligue 1 match.",
      "sources": [
       {
-       "key": "1f63d38c4c72f4ec",
-       "title": "Au moins 6 absents pour Lens/PSG",
-       "url": "https://www.culturepsg.com/news/match/au-moins-6-absents-pour-lens-psg/62049",
+       "key": "382ad049f64ba7a1",
+       "title": "Un groupe parisien plutôt complet à la veille de Lens/PSG",
+       "url": "https://www.culturepsg.com/news/match/un-groupe-parisien-plutot-complet-a-la-veille-de-lens-psg/62051",
        "source": "CulturePSG",
        "via": null
       }
      ]
     },
     {
-     "text": "Reports say Juventus is waiting for PSG to make an opening offer for Kenan Yildiz; the available summary does not confirm a bid has been submitted.",
+     "text": "CulturePSG reports that PSG’s first offer for Juventus forward Kenan Yildiz is expected soon; the transfer remains a developing story.",
      "sources": [
       {
-       "key": "271bdd3c1d8c21ff",
-       "title": "L'Italie en dit plus sur l'offre du PSG pour Yildiz",
-       "url": "https://www.culturepsg.com/news/mercato/l-italie-en-dit-plus-sur-l-offre-du-psg-pour-yildiz/62047",
+       "key": "f5b5fd847089e256",
+       "title": "Première offre du PSG imminente pour Yildiz",
+       "url": "https://www.culturepsg.com/news/mercato/premiere-offre-du-psg-imminente-pour-yildiz/62050",
        "source": "CulturePSG",
        "via": null
-      }
-     ]
-    },
-    {
-     "text": "Two new PSG transfer links have surfaced: Yankuba Minteh and Amad Diallo, though the candidate summaries provide little detail to assess either report.",
-     "sources": [
-      {
-       "key": "b5d295bd57c78592",
-       "title": "Mercato PSG : Yankuba Minteh, le coup inattendu de Campos ? - Foot Sur 7",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONURLMUUtcTljc1hycjZQU3FuMEVhRUcwbXdlSVF6T2pNMkptWHZaTEdyLUlTUWJCb2huSDVuRU5aRGkyTFh0TWZiclVUYlBWaHRRZHNHUmVVQWtCT29OM01CUmdhV1A2MldEWnJLTFlublFGN2s0UE5YN3RrX3RtRHVLNE5ja0owNVpEdEJ4aw?oc=5",
-       "source": "Foot Sur 7",
-       "via": "Google News"
-      },
-      {
-       "key": "f8cd0eb80659f4e8",
-       "title": "Mercato PSG - Les dirigeants parisiens connaissent le prix à payer pour Amad Diallo ! - MadeInFoot",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWElsamVmbGhaTFZoYWVKZTVsdTh2Vk5MeGI2V2FUVFIyZkR4bXh6SGRXU1Y1SWRXR2Q3eG91SkZydzN2ZUJZOC05OGN2NVctUkNvQkh4R1JiLTdRQkt1RThORHp0eUp3RW9lT3lwWFUzaDk1VG9UcmRyVnhyVEpBaUZLVld2eXB6cVRmbnpMYjB2WWY1Y01mWTFkekI3QVNqbXRfWlZtREdWbU5LbXVwT0dpRGg1S2NzNjNRRFRIa0lETlM4bDAzbjRCeXRydDZreTBfQy1LYzkxdw?oc=5",
-       "source": "MadeInFoot",
-       "via": "Google News"
       }
      ]
     }
    ],
    "items": [
     {
-     "url": "https://www.culturepsg.com/news/match/au-moins-6-absents-pour-lens-psg/62049",
+     "url": "https://www.culturepsg.com/news/match/un-groupe-parisien-plutot-complet-a-la-veille-de-lens-psg/62051",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2027-01-01T17:53:52+00:00",
-     "new": false,
-     "key": "1f63d38c4c72f4ec",
-     "title": "At least six PSG absentees expected for Lens match",
-     "summary": "At least six players are expected to miss PSG's Ligue 1 match against Lens."
+     "published": "2027-01-02T10:37:08+00:00",
+     "new": true,
+     "key": "382ad049f64ba7a1",
+     "title": "PSG have a full group available ahead of Lens",
+     "summary": "PSG have 20 outfield players in the squad ahead of their Sunday Ligue 1 trip to Lens."
     },
     {
-     "url": "https://www.culturepsg.com/news/mercato/l-italie-en-dit-plus-sur-l-offre-du-psg-pour-yildiz/62047",
+     "url": "https://www.culturepsg.com/news/mercato/premiere-offre-du-psg-imminente-pour-yildiz/62050",
      "source": "CulturePSG",
      "feed_name": "CulturePSG",
      "via": null,
-     "published": "2027-01-01T12:30:00+00:00",
-     "new": false,
-     "key": "271bdd3c1d8c21ff",
-     "title": "Juventus awaits PSG offer for Kenan Yildiz",
-     "summary": "Juventus is reportedly waiting for PSG's first offer for Kenan Yildiz."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONURLMUUtcTljc1hycjZQU3FuMEVhRUcwbXdlSVF6T2pNMkptWHZaTEdyLUlTUWJCb2huSDVuRU5aRGkyTFh0TWZiclVUYlBWaHRRZHNHUmVVQWtCT29OM01CUmdhV1A2MldEWnJLTFlublFGN2s0UE5YN3RrX3RtRHVLNE5ja0owNVpEdEJ4aw?oc=5",
-     "source": "Foot Sur 7",
-     "feed_name": "Team: PSG",
-     "via": "Google News",
-     "published": "2027-01-02T05:33:00+00:00",
+     "published": "2027-01-02T10:19:58+00:00",
      "new": true,
-     "key": "b5d295bd57c78592",
-     "title": "PSG linked with Yankuba Minteh",
-     "summary": "A report identifies Yankuba Minteh as a possible unexpected PSG transfer target."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWElsamVmbGhaTFZoYWVKZTVsdTh2Vk5MeGI2V2FUVFIyZkR4bXh6SGRXU1Y1SWRXR2Q3eG91SkZydzN2ZUJZOC05OGN2NVctUkNvQkh4R1JiLTdRQkt1RThORHp0eUp3RW9lT3lwWFUzaDk1VG9UcmRyVnhyVEpBaUZLVld2eXB6cVRmbnpMYjB2WWY1Y01mWTFkekI3QVNqbXRfWlZtREdWbU5LbXVwT0dpRGg1S2NzNjNRRFRIa0lETlM4bDAzbjRCeXRydDZreTBfQy1LYzkxdw?oc=5",
-     "source": "MadeInFoot",
-     "feed_name": "Team: PSG",
-     "via": "Google News",
-     "published": "2027-01-01T21:30:00+00:00",
-     "new": true,
-     "key": "f8cd0eb80659f4e8",
-     "title": "PSG reportedly learn Amad Diallo's price",
-     "summary": "A report says PSG's leadership now knows the price requested for Amad Diallo."
+     "key": "f5b5fd847089e256",
+     "title": "PSG’s first offer for Yildiz expected soon",
+     "summary": "Italian media cited by CulturePSG say PSG’s first offer for Juventus forward Kenan Yildiz is expected soon."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2027-01-02T06:01:23.002281+00:00",
-   "input_fingerprint": "sha256:650631916e57cd4c545279f40a5e0f868253bbde691aa935114494cf023570db",
-   "last_success_at": "2027-01-02T06:01:23.002281+00:00",
-   "error": "Source check failed: Team: Champions League",
-   "candidate_count": 184,
+   "source_checked_at": "2027-01-02T12:01:26.730232+00:00",
+   "input_fingerprint": "sha256:9e4edc1d7826bb3d67cb1c849688cd965c80ac4748d5b870c1d7573e054f686b",
+   "last_success_at": "2027-01-02T12:01:26.730232+00:00",
+   "error": "Source check failed: Team: Champions League, Team: Team Vitality Counter-Strike",
+   "candidate_count": 209,
    "new_count": 2
   },
   "finance": {
    "briefing": [
     {
-     "text": "The US-Israeli strikes on Iran mark a sharp escalation, putting Middle East risk back at the centre of the geopolitical outlook for markets.",
+     "text": "The US-Israeli attack on Iran and Tehran’s retaliation are the dominant market risk; escalation could unsettle energy prices and broader risk sentiment.",
      "sources": [
       {
-       "key": "9b87e944391c10e2",
-       "title": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+       "key": "72ea05b3045998cc",
+       "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+       "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Energy and shipping risks are already tangible: QatarEnergy has suspended port operations, while US military support for Hormuz transit has reportedly been suspended.",
+     "sources": [
+      {
+       "key": "03c4317def839d0f",
+       "title": "QatarEnergy Suspends Port Operations After Iranian Threat - Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3BEdjBCbXpka0oyQ1U5VnZDaVltVTZQdmtxZUItaml0Yklvczl5cjZib0FWUHhQSlBwWjl3Z0tYRG1OZXRreUpOcUFpX3BYdFZPUjdDX1QyNXRvQ29NQnpHVHc4Wk9JZWJDTTR3NkR0ajhKQ2hyeU1iZk8wWW1wYnV5Yk5odnBYbHBwZ1hsTmNGeXZhVjhzeWUzYlpwUHUzM09Xd3R5dU9kV0Zh?oc=5",
+       "source": "Bloomberg.com",
+       "via": "Google News"
+      },
+      {
+       "key": "1b0e0c63e97c22b7",
+       "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
        "source": "Reuters",
        "via": "Google News"
       }
      ]
     },
     {
-     "text": "Bitcoin’s New Year recovery was erased after the strikes, adding to the pressure reflected in today’s steep decline in your holdings.",
+     "text": "Gulf air travel is being disrupted, with Emirates and other carriers cancelling dozens of flights during the holiday period.",
      "sources": [
       {
-       "key": "2d81529ac448b006",
-       "title": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
-       "url": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-       "source": "Bitcoin",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "The FT reports that the US critical-minerals reserve has struggled to secure import deals, suggesting limited near-term impact on metals markets despite supply-security concerns.",
-     "sources": [
-      {
-       "key": "c3e6632d9e813db6",
-       "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
-       "url": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+       "key": "6a7acf6dbc51dd0d",
+       "title": "Attacks severely disrupt Gulf air travel",
+       "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
        "source": "FT",
        "via": null
       }
      ]
     },
     {
-     "text": "Brussels is preparing an AI-era copyright review, a consequential regulatory development for publishers and other rights holders as businesses pursue AI-related gains.",
+     "text": "The FT flags inflation, debt and AI as potential sources of market turbulence in 2027, though the item provides no specific market forecast.",
      "sources": [
       {
-       "key": "d10beda0b88cd1f8",
-       "title": "Brussels set to shake up EU copyright laws for the age of AI",
-       "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
-       "source": "FT",
-       "via": null
-      },
-      {
-       "key": "906249336af3bfcb",
-       "title": "Penguin Random House owner targets AI earnings boost",
-       "url": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
-       "source": "FT",
-       "via": null
-      }
-     ]
-    },
-    {
-     "text": "Western companies face a tougher China environment, with domestic rivals gaining ground amid weak demand and more selective consumers.",
-     "sources": [
-      {
-       "key": "43386e39f9decec8",
-       "title": "Western brands confront new reality in China",
-       "url": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
-       "source": "FT",
+       "key": "bfcf4bd7bab2c6f2",
+       "title": "The wall of worries ahead for markets in 2027",
+       "url": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf?syn-25a6b1a6=1",
+       "source": "FT Markets",
        "via": null
       }
      ]
@@ -1104,78 +1015,67 @@
    ],
    "items": [
     {
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+     "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2027-01-02T09:38:19+00:00",
+     "new": true,
+     "key": "72ea05b3045998cc",
+     "title": "US and Israel launch strikes against Iran",
+     "summary": "Iran retaliated against Israel and Gulf countries after the Supreme Leader was targeted."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3BEdjBCbXpka0oyQ1U5VnZDaVltVTZQdmtxZUItaml0Yklvczl5cjZib0FWUHhQSlBwWjl3Z0tYRG1OZXRreUpOcUFpX3BYdFZPUjdDX1QyNXRvQ29NQnpHVHc4Wk9JZWJDTTR3NkR0ajhKQ2hyeU1iZk8wWW1wYnV5Yk5odnBYbHBwZ1hsTmNGeXZhVjhzeWUzYlpwUHUzM09Xd3R5dU9kV0Zh?oc=5",
+     "source": "Bloomberg.com",
+     "feed_name": "Bloomberg (via Google News)",
+     "via": "Google News",
+     "published": "2027-01-02T09:06:58+00:00",
+     "new": true,
+     "key": "03c4317def839d0f",
+     "title": "QatarEnergy suspends port operations after Iranian threat",
+     "summary": "QatarEnergy suspended port operations after an Iranian threat."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
      "source": "Reuters",
      "feed_name": "Reuters Business (via Google News)",
      "via": "Google News",
-     "published": "2027-01-02T04:23:43+00:00",
+     "published": "2027-01-02T08:22:12+00:00",
      "new": true,
-     "key": "9b87e944391c10e2",
-     "title": "US and Israel launch airstrikes against Iran",
-     "summary": "The US and Israel launched airstrikes against Iran in a major escalation of the conflict."
+     "key": "1b0e0c63e97c22b7",
+     "title": "US military suspends Hormuz transit support for shipping companies",
+     "summary": "The US military reportedly suspended transit support for shipping companies in the Strait of Hormuz."
     },
     {
-     "url": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-     "source": "Bitcoin",
-     "feed_name": "Bitcoin",
-     "via": null,
-     "published": "2027-01-01T23:36:23+00:00",
-     "new": true,
-     "key": "2d81529ac448b006",
-     "title": "Iran strikes erase Bitcoin’s New Year recovery",
-     "summary": "Bitcoin fell as US-Israeli strikes on Iran erased its New Year gains."
-    },
-    {
-     "url": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+     "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
      "source": "FT",
      "feed_name": "FT",
      "via": null,
-     "published": "2027-01-02T05:00:21+00:00",
+     "published": "2027-01-02T11:06:48+00:00",
      "new": true,
-     "key": "c3e6632d9e813db6",
-     "title": "Trump’s $12bn critical-minerals scheme struggles to land import deals",
-     "summary": "Project Vault has had limited impact on metals markets despite concerns over strategic supplies."
+     "key": "6a7acf6dbc51dd0d",
+     "title": "Attacks severely disrupt Gulf air travel",
+     "summary": "Emirates and other carriers cancelled dozens of flights during the holiday season."
     },
     {
-     "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
+     "url": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf?syn-25a6b1a6=1",
+     "source": "FT Markets",
+     "feed_name": "FT Markets",
      "via": null,
-     "published": "2027-01-02T05:00:10+00:00",
+     "published": "2027-01-02T05:00:30+00:00",
      "new": true,
-     "key": "d10beda0b88cd1f8",
-     "title": "EU set to review copyright rules for the age of AI",
-     "summary": "The European Commission is planning a copyright-law review to address rights holders’ interests in the AI era."
-    },
-    {
-     "url": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2027-01-02T05:00:10+00:00",
-     "new": true,
-     "key": "43386e39f9decec8",
-     "title": "Western brands confront a tougher reality in China",
-     "summary": "Multinationals face stronger domestic competition, a sluggish economy and more discerning customers in China."
-    },
-    {
-     "url": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
-     "source": "FT",
-     "feed_name": "FT",
-     "via": null,
-     "published": "2027-01-02T05:00:20+00:00",
-     "new": true,
-     "key": "906249336af3bfcb",
-     "title": "Penguin Random House owner targets AI earnings boost",
-     "summary": "Bertelsmann’s outgoing chief executive expects AI to deliver significant cost savings."
+     "key": "bfcf4bd7bab2c6f2",
+     "title": "The wall of worries ahead for markets in 2027",
+     "summary": "The FT identifies inflation, AI and debt as potential sources of market turbulence in 2027."
     }
    ],
    "reviewed_count": 35,
    "state": "degraded",
-   "source_checked_at": "2027-01-02T06:01:23.002281+00:00",
-   "input_fingerprint": "sha256:1ad5afe4767ab71954073f9dc527afa0f57bce6cd6d869fbd0eb526505f112a4",
-   "last_success_at": "2027-01-02T06:01:23.002281+00:00",
-   "error": "Source check failed: CoinDesk",
+   "source_checked_at": "2027-01-02T12:01:26.730232+00:00",
+   "input_fingerprint": "sha256:40b833dc8cb7721a5acbfbb8645decd5a61ea119204f9b11166ac3ec57ee53ce",
+   "last_success_at": "2027-01-02T12:01:26.730232+00:00",
+   "error": "Source check failed: Les Echos Finance, CoinDesk",
    "tickers": [
     {
      "symbol": "ZURN.SW",
@@ -1268,8 +1168,8 @@
     {
      "symbol": "BTC-USD",
      "label": "Bitcoin",
-     "price": 46796.89,
-     "change_pct": -5.12,
+     "price": 47091.04,
+     "change_pct": -0.54,
      "currency": "USD",
      "as_of": "2027-01-02T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1279,8 +1179,8 @@
     {
      "symbol": "ETH-USD",
      "label": "Ethereum",
-     "price": 1524.62,
-     "change_pct": -4.57,
+     "price": 1529.71,
+     "change_pct": -1.23,
      "currency": "USD",
      "as_of": "2027-01-02T00:00:00+00:00",
      "comparison_basis": "prior_daily_close",
@@ -1288,12 +1188,22 @@
      "quote_source": "yfinance"
     }
    ],
-   "candidate_count": 120,
-   "new_count": 6
+   "candidate_count": 127,
+   "new_count": 5
   },
   "media": {
    "briefing": "",
    "items": [
+    {
+     "title": "😳 C'est la passe du siècle...",
+     "url": "https://www.youtube.com/shorts/YQbFAtSPSiI",
+     "source": "Wiloo",
+     "kind": "video",
+     "published": "2027-01-01T17:31:40+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "ef3493058a97a76e"
+    },
     {
      "title": "#511 — Doomsday Prepping for Your Mind",
      "url": "https://wakingup.libsyn.com/511-doomsday-prepping-for-your-mind",
@@ -1303,6 +1213,16 @@
      "duration_s": 1051,
      "new": false,
      "key": "f9c75767b9e6a59d"
+    },
+    {
+     "title": "⚽ 27 choses à suivre en 2027...",
+     "url": "https://www.youtube.com/watch?v=NRxkYjCjMK8",
+     "source": "Wiloo",
+     "kind": "video",
+     "published": "2026-12-31T23:00:26+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "4afd0b46e60fac36"
     },
     {
      "title": "This Happens Every Time",
@@ -1337,10 +1257,10 @@
    ],
    "reviewed_count": 0,
    "state": "skipped",
-   "source_checked_at": "2027-01-02T06:01:23.002281+00:00",
-   "candidate_count": 4,
+   "source_checked_at": "2027-01-02T12:01:26.730232+00:00",
+   "candidate_count": 6,
    "new_count": 0
   }
  },
- "scheduled_slot": "2027-01-02T06:00:00.000Z"
+ "scheduled_slot": "2027-01-02T12:00:00.000Z"
 }
