@@ -1,0 +1,1266 @@
+{
+ "schema_version": 2,
+ "edition_id": "ed-20270102T120126730232Z",
+ "generated_at": "2027-01-02T12:01:26.730232+00:00",
+ "generated_local": "Sat 02 Jan 2027, 13:01",
+ "source_checked_at": "2027-01-02T12:01:26.730232+00:00",
+ "timezone": "Europe/Rome",
+ "schedule": {
+  "timezone": "Europe/Rome",
+  "hours": [
+   7,
+   13,
+   19
+  ],
+  "minute": 0,
+  "grace_minutes": 45
+ },
+ "trigger": "scheduled",
+ "request_ids": [
+  "run-2027-01-02T12:01:26.730232+00:00"
+ ],
+ "quality": {
+  "overall": "degraded"
+ },
+ "refresh": {
+  "outcome": "generated",
+  "completed_at": "2027-01-02T12:01:26.730232+00:00"
+ },
+ "mode": "llm",
+ "model": "gpt-6-luna",
+ "feed_health": [
+  {
+   "name": "BBC World",
+   "section": "news",
+   "status": "ok",
+   "item_count": 42,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 42,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
+  },
+  {
+   "name": "The Guardian World",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/plain; charset=utf-8",
+    "body_prefix": "Forbidden"
+   }
+  },
+  {
+   "name": "Le Monde",
+   "section": "news",
+   "status": "ok",
+   "item_count": 16,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 16,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "ANSA Top News",
+   "section": "news",
+   "status": "ok",
+   "item_count": 10,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 10,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere della Sera",
+   "section": "news",
+   "status": "ok",
+   "item_count": 69,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 69,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere Esteri",
+   "section": "news",
+   "status": "ok",
+   "item_count": 49,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 49,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Corriere Economia",
+   "section": "news",
+   "status": "ok",
+   "item_count": 23,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 23,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: AI",
+   "section": "news",
+   "status": "ok",
+   "item_count": 104,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 104,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: insurance industry",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
+  },
+  {
+   "name": "Topic: Zurich Insurance",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
+  },
+  {
+   "name": "Topic: reinsurance",
+   "section": "news",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: European Central Bank",
+   "section": "news",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Topic: Milano",
+   "section": "news",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
+  },
+  {
+   "name": "Team: PSG",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 106,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 106,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: équipe de France football",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: XV de France rugby",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Team: Champions League",
+   "section": "sport",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
+  },
+  {
+   "name": "Team: Team Vitality Counter-Strike",
+   "section": "sport",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=UTF-8",
+    "body_prefix": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   }
+  },
+  {
+   "name": "CulturePSG",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 50,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 50,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "L'Équipe",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 50,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 50,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "HLTV",
+   "section": "sport",
+   "status": "ok",
+   "item_count": 10,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 10,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Zurich Insurance",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 16,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 16,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "S&P 500 (iShares Core)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "S&P 500 Equal Weight (Xtrackers)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "MSCI ACWI (SPDR)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Stoxx Europe 600 (Amundi)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "MSCI EM IMI (iShares)",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Smart Grid (First Trust)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 1,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 1,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "PPFB",
+   "section": "finance",
+   "status": "empty",
+   "item_count": 0,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Bitcoin",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 19,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 19,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Ethereum",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 20,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 20,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 11,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 11,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT Markets",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 25,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 25,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "FT (via Google News)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Reuters Business (via Google News)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Bloomberg (via Google News)",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "CNBC Markets",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 30,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 30,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Il Sole 24 Ore Finanza",
+   "section": "finance",
+   "status": "ok",
+   "item_count": 9,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 9,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Les Echos Finance",
+   "section": "finance",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 403",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 403,
+    "content_type": "text/html",
+    "body_prefix": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;services&#46;lesechos&#"
+   }
+  },
+  {
+   "name": "CoinDesk",
+   "section": "finance",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "HTTP 429",
+   "failure": "http",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null,
+   "diagnostic": {
+    "status_code": 429,
+    "content_type": "text/html; charset=utf-8",
+    "body_prefix": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam"
+   }
+  },
+  {
+   "name": "Wiloo",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Crypto Currently",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "VisualPolitik EN",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Preston Stewart",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Marques Brownlee",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The Christo Files",
+   "section": "media",
+   "status": "ok",
+   "item_count": 15,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 15,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Making Sense with Sam Harris",
+   "section": "media",
+   "status": "ok",
+   "item_count": 528,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 528,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The DeFi Report",
+   "section": "media",
+   "status": "ok",
+   "item_count": 52,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 52,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Lex Fridman Podcast",
+   "section": "media",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "response exceeds 2000000 bytes",
+   "failure": "oversize",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Bankless",
+   "section": "media",
+   "status": "unavailable",
+   "item_count": 0,
+   "reason": "response exceeds 2000000 bytes",
+   "failure": "oversize",
+   "parsed_count": 0,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": null
+  },
+  {
+   "name": "Podcast de CulturePSG",
+   "section": "media",
+   "status": "ok",
+   "item_count": 552,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 552,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "Dwarkesh Podcast",
+   "section": "media",
+   "status": "ok",
+   "item_count": 151,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 151,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  },
+  {
+   "name": "The Daily Gwei",
+   "section": "media",
+   "status": "ok",
+   "item_count": 100,
+   "reason": null,
+   "failure": null,
+   "parsed_count": 100,
+   "dropped_future": 0,
+   "dropped_freshness": 0,
+   "cache": "refreshed"
+  }
+ ],
+ "usage": {
+  "price_table_version": "2026-09-23",
+  "calls": 3,
+  "attempts": 3,
+  "unknown": false,
+  "unreported_cost": false,
+  "est_cost_usd": 0.002003,
+  "est_month_usd": 0.18,
+  "forecast_month_usd": 0.18,
+  "forecast_basis": "3 editions/day x 30, labelled forecast",
+  "sections": [
+   {
+    "section": "news",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 6674,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_0746fdd31371d10a016b38e71ec7dc87d0902de690f951f182"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3223,
+    "output_tokens": 567,
+    "reasoning_tokens": 298
+   },
+   {
+    "section": "sport",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 3063,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_08e0ba967f1867f6016b38e724f3b487d0b83538ddfbca8929"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3679,
+    "output_tokens": 374,
+    "reasoning_tokens": 191
+   },
+   {
+    "section": "finance",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempts": 1,
+    "latency_ms": 4139,
+    "unknown": false,
+    "provider_request_ids": [
+     "resp_046f7fe82fb133b6016b38e727ed9c87d09dea14c89a891992"
+    ],
+    "input_tokens": 3,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 3050,
+    "output_tokens": 574,
+    "reasoning_tokens": 239
+   }
+  ],
+  "input_tokens": 9,
+  "cached_input_tokens": 0,
+  "cache_write_tokens": 9952,
+  "output_tokens": 1515,
+  "reasoning_tokens": 728,
+  "recorded_month_to_date": {
+   "month_utc": "2027-01",
+   "recorded_runs": 7,
+   "attempts": 21,
+   "known_cost_usd": 0.014732,
+   "unknown_cost_runs": 0,
+   "coverage": "committed runs only; token-priced lower bound, not an invoice"
+  }
+ },
+ "sections": {
+  "news": {
+   "briefing": [
+    {
+     "text": "US-Israeli strikes on Iran have triggered a wider wave of hostilities across the Gulf, with explosions reported in several countries; the situation is developing rapidly.",
+     "sources": [
+      {
+       "key": "74c69e453201d5a7",
+       "title": "How fresh attacks on Iran by US and Israel have unfolded",
+       "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Italy is seeking an extraordinary EU leaders’ meeting on Iran, while Rome has voiced concern and called for restraint.",
+     "sources": [
+      {
+       "key": "b2860a9579cf869b",
+       "title": "Meloni chiede a Costa una riunione straordinaria dei leader Ue sull'Iran",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/meloni-chiede-a-costa-una-riunione-straordinaria-dei-leader-ue-sulliran_91b2e284-582e-4f3b-b5e8-09843c772a7f.html",
+       "source": "ANSA Top News",
+       "via": null
+      },
+      {
+       "key": "3cec247358c50852",
+       "title": "Palazzo Chigi sull'Iran, governo preoccupato, appello a moderazione contro escalation",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/palazzo-chigi-sulliran-governo-preoccupato-appello-a-moderazione-contro-escalation_f11baa2b-4596-4424-9396-90450c1bc7b2.html",
+       "source": "ANSA Top News",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "The crisis is disrupting Gulf air travel: flights from Rome’s Fiumicino airport to the Middle East have been cancelled, alongside wider delays and cancellations in Gulf airports.",
+     "sources": [
+      {
+       "key": "465204f83b637449",
+       "title": "Cancellati 17 voli da Fiumicino verso il medio oriente",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/cancellati-17-voli-da-fiumicino-verso-il-medio-oriente_946b312a-c3ae-4d89-b7bb-5b601c303012.html",
+       "source": "ANSA Top News",
+       "via": null
+      },
+      {
+       "key": "2cc6672b3066c954",
+       "title": "Caos voli in molti scali nel Golfo, ritardi e cancellazioni",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/caos-voli-in-molti-scali-nel-golfo-ritardi-e-cancellazioni_5c0b8784-5106-4a74-9a19-92373c616ac8.html",
+       "source": "ANSA Top News",
+       "via": null
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "feed_name": "BBC World",
+     "via": null,
+     "published": "2027-01-02T11:15:04+00:00",
+     "new": true,
+     "key": "74c69e453201d5a7",
+     "title": "How fresh attacks on Iran by US and Israel have unfolded",
+     "summary": "US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, with explosions reported in several countries."
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/meloni-chiede-a-costa-una-riunione-straordinaria-dei-leader-ue-sulliran_91b2e284-582e-4f3b-b5e8-09843c772a7f.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2027-01-02T11:21:03+00:00",
+     "new": true,
+     "key": "b2860a9579cf869b",
+     "title": "Meloni seeks extraordinary EU leaders’ meeting on Iran",
+     "summary": "Italy’s prime minister has asked European Council President António Costa to convene an extraordinary leaders’ meeting on Iran."
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/cancellati-17-voli-da-fiumicino-verso-il-medio-oriente_946b312a-c3ae-4d89-b7bb-5b601c303012.html",
+     "source": "ANSA Top News",
+     "feed_name": "ANSA Top News",
+     "via": null,
+     "published": "2027-01-02T11:42:46+00:00",
+     "new": true,
+     "key": "465204f83b637449",
+     "title": "17 flights cancelled from Rome Fiumicino to the Middle East",
+     "summary": "Eight departing and nine arriving flights were cancelled at Fiumicino, with no reported airport disruption."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2027-01-02T12:01:26.730232+00:00",
+   "input_fingerprint": "sha256:0181f573105f667990be5018d30621f11bf5fb6dbe91009390179b02d7dbab2a",
+   "last_success_at": "2027-01-02T12:01:26.730232+00:00",
+   "error": "Source check failed: Reuters (via Google News), The Guardian World, Topic: insurance industry, Topic: Zurich Insurance, Topic: Milano",
+   "candidate_count": 140,
+   "new_count": 3
+  },
+  "sport": {
+   "briefing": [
+    {
+     "text": "PSG travel to Lens with a group of 20 outfield players available, according to CulturePSG, ahead of Sunday’s Ligue 1 match.",
+     "sources": [
+      {
+       "key": "382ad049f64ba7a1",
+       "title": "Un groupe parisien plutôt complet à la veille de Lens/PSG",
+       "url": "https://www.culturepsg.com/news/match/un-groupe-parisien-plutot-complet-a-la-veille-de-lens-psg/62051",
+       "source": "CulturePSG",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "CulturePSG reports that PSG’s first offer for Juventus forward Kenan Yildiz is expected soon; the transfer remains a developing story.",
+     "sources": [
+      {
+       "key": "f5b5fd847089e256",
+       "title": "Première offre du PSG imminente pour Yildiz",
+       "url": "https://www.culturepsg.com/news/mercato/premiere-offre-du-psg-imminente-pour-yildiz/62050",
+       "source": "CulturePSG",
+       "via": null
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.culturepsg.com/news/match/un-groupe-parisien-plutot-complet-a-la-veille-de-lens-psg/62051",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2027-01-02T10:37:08+00:00",
+     "new": true,
+     "key": "382ad049f64ba7a1",
+     "title": "PSG have a full group available ahead of Lens",
+     "summary": "PSG have 20 outfield players in the squad ahead of their Sunday Ligue 1 trip to Lens."
+    },
+    {
+     "url": "https://www.culturepsg.com/news/mercato/premiere-offre-du-psg-imminente-pour-yildiz/62050",
+     "source": "CulturePSG",
+     "feed_name": "CulturePSG",
+     "via": null,
+     "published": "2027-01-02T10:19:58+00:00",
+     "new": true,
+     "key": "f5b5fd847089e256",
+     "title": "PSG’s first offer for Yildiz expected soon",
+     "summary": "Italian media cited by CulturePSG say PSG’s first offer for Juventus forward Kenan Yildiz is expected soon."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2027-01-02T12:01:26.730232+00:00",
+   "input_fingerprint": "sha256:9e4edc1d7826bb3d67cb1c849688cd965c80ac4748d5b870c1d7573e054f686b",
+   "last_success_at": "2027-01-02T12:01:26.730232+00:00",
+   "error": "Source check failed: Team: Champions League, Team: Team Vitality Counter-Strike",
+   "candidate_count": 209,
+   "new_count": 2
+  },
+  "finance": {
+   "briefing": [
+    {
+     "text": "The US-Israeli attack on Iran and Tehran’s retaliation are the dominant market risk; escalation could unsettle energy prices and broader risk sentiment.",
+     "sources": [
+      {
+       "key": "72ea05b3045998cc",
+       "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+       "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "Energy and shipping risks are already tangible: QatarEnergy has suspended port operations, while US military support for Hormuz transit has reportedly been suspended.",
+     "sources": [
+      {
+       "key": "03c4317def839d0f",
+       "title": "QatarEnergy Suspends Port Operations After Iranian Threat - Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3BEdjBCbXpka0oyQ1U5VnZDaVltVTZQdmtxZUItaml0Yklvczl5cjZib0FWUHhQSlBwWjl3Z0tYRG1OZXRreUpOcUFpX3BYdFZPUjdDX1QyNXRvQ29NQnpHVHc4Wk9JZWJDTTR3NkR0ajhKQ2hyeU1iZk8wWW1wYnV5Yk5odnBYbHBwZ1hsTmNGeXZhVjhzeWUzYlpwUHUzM09Xd3R5dU9kV0Zh?oc=5",
+       "source": "Bloomberg.com",
+       "via": "Google News"
+      },
+      {
+       "key": "1b0e0c63e97c22b7",
+       "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports - Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+       "source": "Reuters",
+       "via": "Google News"
+      }
+     ]
+    },
+    {
+     "text": "Gulf air travel is being disrupted, with Emirates and other carriers cancelling dozens of flights during the holiday period.",
+     "sources": [
+      {
+       "key": "6a7acf6dbc51dd0d",
+       "title": "Attacks severely disrupt Gulf air travel",
+       "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+       "source": "FT",
+       "via": null
+      }
+     ]
+    },
+    {
+     "text": "The FT flags inflation, debt and AI as potential sources of market turbulence in 2027, though the item provides no specific market forecast.",
+     "sources": [
+      {
+       "key": "bfcf4bd7bab2c6f2",
+       "title": "The wall of worries ahead for markets in 2027",
+       "url": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf?syn-25a6b1a6=1",
+       "source": "FT Markets",
+       "via": null
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2027-01-02T09:38:19+00:00",
+     "new": true,
+     "key": "72ea05b3045998cc",
+     "title": "US and Israel launch strikes against Iran",
+     "summary": "Iran retaliated against Israel and Gulf countries after the Supreme Leader was targeted."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3BEdjBCbXpka0oyQ1U5VnZDaVltVTZQdmtxZUItaml0Yklvczl5cjZib0FWUHhQSlBwWjl3Z0tYRG1OZXRreUpOcUFpX3BYdFZPUjdDX1QyNXRvQ29NQnpHVHc4Wk9JZWJDTTR3NkR0ajhKQ2hyeU1iZk8wWW1wYnV5Yk5odnBYbHBwZ1hsTmNGeXZhVjhzeWUzYlpwUHUzM09Xd3R5dU9kV0Zh?oc=5",
+     "source": "Bloomberg.com",
+     "feed_name": "Bloomberg (via Google News)",
+     "via": "Google News",
+     "published": "2027-01-02T09:06:58+00:00",
+     "new": true,
+     "key": "03c4317def839d0f",
+     "title": "QatarEnergy suspends port operations after Iranian threat",
+     "summary": "QatarEnergy suspended port operations after an Iranian threat."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+     "source": "Reuters",
+     "feed_name": "Reuters Business (via Google News)",
+     "via": "Google News",
+     "published": "2027-01-02T08:22:12+00:00",
+     "new": true,
+     "key": "1b0e0c63e97c22b7",
+     "title": "US military suspends Hormuz transit support for shipping companies",
+     "summary": "The US military reportedly suspended transit support for shipping companies in the Strait of Hormuz."
+    },
+    {
+     "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+     "source": "FT",
+     "feed_name": "FT",
+     "via": null,
+     "published": "2027-01-02T11:06:48+00:00",
+     "new": true,
+     "key": "6a7acf6dbc51dd0d",
+     "title": "Attacks severely disrupt Gulf air travel",
+     "summary": "Emirates and other carriers cancelled dozens of flights during the holiday season."
+    },
+    {
+     "url": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf?syn-25a6b1a6=1",
+     "source": "FT Markets",
+     "feed_name": "FT Markets",
+     "via": null,
+     "published": "2027-01-02T05:00:30+00:00",
+     "new": true,
+     "key": "bfcf4bd7bab2c6f2",
+     "title": "The wall of worries ahead for markets in 2027",
+     "summary": "The FT identifies inflation, AI and debt as potential sources of market turbulence in 2027."
+    }
+   ],
+   "reviewed_count": 35,
+   "state": "degraded",
+   "source_checked_at": "2027-01-02T12:01:26.730232+00:00",
+   "input_fingerprint": "sha256:40b833dc8cb7721a5acbfbb8645decd5a61ea119204f9b11166ac3ec57ee53ce",
+   "last_success_at": "2027-01-02T12:01:26.730232+00:00",
+   "error": "Source check failed: Les Echos Finance, CoinDesk",
+   "tickers": [
+    {
+     "symbol": "ZURN.SW",
+     "label": "Zurich Insurance",
+     "price": 699.2,
+     "change_pct": 0.03,
+     "currency": "CHF",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "SXR8.DE",
+     "label": "S&P 500 (iShares Core)",
+     "price": 755.94,
+     "change_pct": 0.61,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "XDEW.DE",
+     "label": "S&P 500 Equal Weight (Xtrackers)",
+     "price": 115.04,
+     "change_pct": 0.7,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "SPYY.DE",
+     "label": "MSCI ACWI (SPDR)",
+     "price": 295.0,
+     "change_pct": 0.6,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "MEUD.PA",
+     "label": "Stoxx Europe 600 (Amundi)",
+     "price": 326.45,
+     "change_pct": -0.58,
+     "currency": "EUR",
+     "as_of": "2026-12-30T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "AYEM.DE",
+     "label": "MSCI EM IMI (iShares)",
+     "price": 8.67,
+     "change_pct": 0.78,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "GRID.DE",
+     "label": "Smart Grid (First Trust)",
+     "price": 52.98,
+     "change_pct": 0.38,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "PPFB.DE",
+     "label": "PPFB",
+     "price": 64.5,
+     "change_pct": -0.48,
+     "currency": "EUR",
+     "as_of": "2026-12-29T23:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "BTC-USD",
+     "label": "Bitcoin",
+     "price": 47091.04,
+     "change_pct": -0.54,
+     "currency": "USD",
+     "as_of": "2027-01-02T00:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    },
+    {
+     "symbol": "ETH-USD",
+     "label": "Ethereum",
+     "price": 1529.71,
+     "change_pct": -1.23,
+     "currency": "USD",
+     "as_of": "2027-01-02T00:00:00+00:00",
+     "comparison_basis": "prior_daily_close",
+     "session": "regular",
+     "quote_source": "yfinance"
+    }
+   ],
+   "candidate_count": 127,
+   "new_count": 5
+  },
+  "media": {
+   "briefing": "",
+   "items": [
+    {
+     "title": "😳 C'est la passe du siècle...",
+     "url": "https://www.youtube.com/shorts/YQbFAtSPSiI",
+     "source": "Wiloo",
+     "kind": "video",
+     "published": "2027-01-01T17:31:40+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "ef3493058a97a76e"
+    },
+    {
+     "title": "#511 — Doomsday Prepping for Your Mind",
+     "url": "https://wakingup.libsyn.com/511-doomsday-prepping-for-your-mind",
+     "source": "Making Sense with Sam Harris",
+     "kind": "podcast",
+     "published": "2027-01-01T17:30:00+00:00",
+     "duration_s": 1051,
+     "new": false,
+     "key": "f9c75767b9e6a59d"
+    },
+    {
+     "title": "⚽ 27 choses à suivre en 2027...",
+     "url": "https://www.youtube.com/watch?v=NRxkYjCjMK8",
+     "source": "Wiloo",
+     "kind": "video",
+     "published": "2026-12-31T23:00:26+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "4afd0b46e60fac36"
+    },
+    {
+     "title": "This Happens Every Time",
+     "url": "https://www.youtube.com/watch?v=Vr_MO31nc1Y",
+     "source": "Crypto Currently",
+     "kind": "video",
+     "published": "2026-12-31T20:18:43+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "54bf293896146552"
+    },
+    {
+     "title": "Russia's Kharkiv Plan Backfired",
+     "url": "https://www.youtube.com/watch?v=yu8tFXZZMBU",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-31T18:00:08+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "7aa1e77952e4f2a0"
+    },
+    {
+     "title": "The Case for Striking Cuba Doesn't Add Up",
+     "url": "https://www.youtube.com/watch?v=iNFSfw3Yl7k",
+     "source": "Preston Stewart",
+     "kind": "video",
+     "published": "2026-12-30T18:00:25+00:00",
+     "duration_s": null,
+     "new": false,
+     "key": "31c5cd5ce7f5e3b2"
+    }
+   ],
+   "reviewed_count": 0,
+   "state": "skipped",
+   "source_checked_at": "2027-01-02T12:01:26.730232+00:00",
+   "candidate_count": 6,
+   "new_count": 0
+  }
+ },
+ "scheduled_slot": "2027-01-02T12:00:00.000Z"
+}
